@@ -4,7 +4,7 @@ An interactive research database of REITs and alternative investment funds (priv
 
 Built by Sam Warren, a finance student at Michigan State University, with Claude (AI) writing the code. I designed what the tool does, chose the funds and measures, set the rules for how numbers are checked, and tested the results.
 
-**Live version:** add the share link here
+**Live demo:** https://sammy-warren18.github.io/reit-alts-research/ (the AI features only work in the Claude version)
 
 ## What it does
 
