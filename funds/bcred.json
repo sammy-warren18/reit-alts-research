@@ -1,0 +1,389 @@
+{
+ "key": "bcred",
+ "short": "BCRED",
+ "name": "Blackstone Private Credit Fund",
+ "kind": "Private credit fund (a non-traded BDC) sold through financial advisors",
+ "asof": "September 30, 2026",
+ "filed": "November 2026",
+ "docs": {
+  "q": {
+   "title": "BCRED Form 10-Q, Q3 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1803498/000180349826000063/R2.htm",
+   "kind": "sec"
+  },
+  "l": {
+   "title": "BCRED Form 8-K portfolio commentary, November 3, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001803498/000180349826000059/bcred-20261103.htm",
+   "kind": "sec"
+  },
+  "n": {
+   "title": "BNN Bloomberg, September 3, 2026",
+   "url": "https://www.bnnbloomberg.ca/business/company-news/2026/09/03/blackstone-private-credit-fund-maintains-5-cap-as-redemption-requests-remain-high",
+   "kind": "news"
+  }
+ },
+ "facts": {
+  "nav": {
+   "label": "Net assets",
+   "show": "$41.1 billion",
+   "num": 41130440,
+   "find": "41,130,440",
+   "doc": "q",
+   "where": "Balance sheet, total net assets",
+   "plain": "What the fund owns minus what it owes. This is the investors' slice."
+  },
+  "nav_ye": {
+   "label": "Net assets, December 31, 2025",
+   "show": "$47.6 billion",
+   "num": 47612086,
+   "find": "47,612,086",
+   "doc": "q",
+   "where": "Balance sheet",
+   "plain": "Net assets at the end of last year."
+  },
+  "nav_chg": {
+   "label": "Drop in net assets since year end",
+   "calc": "1-nav/nav_ye",
+   "fmt": "pct1",
+   "plain": "How much the investors' slice has shrunk this year."
+  },
+  "navps": {
+   "label": "NAV per share, Class I",
+   "show": "$23.51",
+   "num": 23.51,
+   "find": "23.51",
+   "doc": "q",
+   "where": "Balance sheet",
+   "plain": "NAV divided by shares. There is no stock price, so this is the price investors buy and sell at."
+  },
+  "navps_ye": {
+   "label": "NAV per share, December 31, 2025",
+   "show": "$24.79",
+   "num": 24.79,
+   "find": "24.79",
+   "doc": "q",
+   "where": "Balance sheet",
+   "plain": "Value of one share at the end of last year."
+  },
+  "ps_chg": {
+   "label": "Drop in NAV per share since year end",
+   "calc": "1-navps/navps_ye",
+   "fmt": "pct1",
+   "plain": "How much one share's value has fallen this year, before payouts."
+  },
+  "sh": {
+   "label": "Shares outstanding",
+   "show": "1.75 billion",
+   "num": 1749148293,
+   "find": "1,749,148,293",
+   "doc": "q",
+   "where": "Balance sheet",
+   "plain": "Number of shares across all classes."
+  },
+  "inv": {
+   "label": "Investments at fair value",
+   "show": "$75.6 billion",
+   "num": 75568564,
+   "find": "75,568,564",
+   "doc": "q",
+   "where": "Balance sheet",
+   "plain": "Current estimated value of all loans and other investments."
+  },
+  "assets": {
+   "label": "Total assets",
+   "show": "$79.1 billion",
+   "num": 79133867,
+   "find": "79,133,867",
+   "doc": "q",
+   "where": "Balance sheet",
+   "plain": "Everything the fund owns."
+  },
+  "debt": {
+   "label": "Debt",
+   "show": "$34.2 billion",
+   "num": 34158983,
+   "find": "34,158,983",
+   "doc": "q",
+   "where": "Balance sheet",
+   "plain": "Money the fund has borrowed."
+  },
+  "tl": {
+   "label": "Total liabilities",
+   "show": "$38.0 billion",
+   "num": 38003427,
+   "find": "38,003,427",
+   "doc": "q",
+   "where": "Balance sheet",
+   "plain": "Everything the fund owes."
+  },
+  "oth": {
+   "label": "Other liabilities",
+   "calc": "tl-debt",
+   "fmt": "k_bn",
+   "plain": "Bills, payables and other claims besides borrowing."
+  },
+  "rate": {
+   "label": "Annualized distribution rate, Class I",
+   "show": "9.2%",
+   "num": 0.092,
+   "find": "9.2% annualized distribution rate",
+   "doc": "l",
+   "where": "Portfolio commentary",
+   "plain": "A year of payouts as a share of NAV. Think of it as the fund's yield."
+  },
+  "retq": {
+   "label": "Total return in Q3, Class I",
+   "show": "1.7%",
+   "num": 0.017,
+   "find": "1.7% total net return (Class I)",
+   "doc": "l",
+   "where": "Portfolio commentary",
+   "plain": "Income plus change in value for the quarter, after fees."
+  },
+  "lev": {
+   "label": "Debt to equity",
+   "show": "0.85x",
+   "num": 0.85,
+   "find": "conservative leverage of 0.85x",
+   "doc": "l",
+   "where": "Supplemental statistics",
+   "plain": "Dollars borrowed for each dollar of investor money, as the fund measures it."
+  },
+  "na": {
+   "label": "Loans on non-accrual, at cost",
+   "show": "2.7%",
+   "num": 0.027,
+   "find": "non-accruals were 2.7% at cost",
+   "doc": "l",
+   "where": "Portfolio commentary",
+   "plain": "Loans where the fund has stopped counting interest because payment is doubtful."
+  },
+  "na_fv": {
+   "label": "Loans on non-accrual, at fair value",
+   "show": "1.7%",
+   "num": 0.017,
+   "find": "non-accruals were 2.7% at cost",
+   "doc": "l",
+   "where": "Portfolio commentary",
+   "plain": "The same loans at today's estimated value, which is lower than what was lent."
+  },
+  "req_usd": {
+   "label": "Withdrawal requests in Q3",
+   "show": "$4.3 billion",
+   "num": 4.3,
+   "find": "$4.3 billion submitted",
+   "doc": "l",
+   "where": "Liquidity, footnote",
+   "plain": "Money investors asked to take out in the quarter."
+  },
+  "fill": {
+   "label": "Share of requested money paid within about ninety days",
+   "show": "about 75%",
+   "num": 0.75,
+   "find": "fulfilling approximately 75% of requested capital",
+   "doc": "l",
+   "where": "Liquidity",
+   "plain": "The fund's own figure for investors who asked in the second or third quarter."
+  },
+  "cos": {
+   "label": "Portfolio companies",
+   "show": "629",
+   "num": 629,
+   "find": "broad exposure to 629 companies",
+   "doc": "l",
+   "where": "Portfolio commentary",
+   "plain": "How many businesses it lends to. More names means one default hurts less."
+  },
+  "ss": {
+   "label": "Senior secured share of debt investments",
+   "show": "97%",
+   "num": 97,
+   "find": "senior secured debt represented 97%",
+   "doc": "l",
+   "where": "Portfolio commentary",
+   "plain": "Loans backed by the borrower's assets and repaid first."
+  },
+  "ss_o": {
+   "label": "Other debt investments",
+   "calc": "100-ss",
+   "fmt": "int_pct",
+   "plain": "Everything that is not senior secured."
+  },
+  "fl": {
+   "label": "Floating rate share",
+   "show": "95%",
+   "num": 0.95,
+   "find": "Floating rate investments",
+   "doc": "l",
+   "where": "Supplemental statistics",
+   "plain": "Loans whose interest resets with market rates. Income falls when rates fall."
+  },
+  "liq": {
+   "label": "Available liquidity",
+   "show": "over $17 billion",
+   "num": 17,
+   "find": "over $17B of available liquidity",
+   "doc": "l",
+   "where": "Liquidity",
+   "plain": "Cash and borrowing capacity the fund can use right away."
+  },
+  "ltv": {
+   "label": "Average loan to value at underwriting",
+   "show": "41%",
+   "num": 0.41,
+   "find": "average loan-to-value of 41% at underwrite",
+   "doc": "l",
+   "where": "Portfolio commentary",
+   "plain": "Loan size compared with the borrower's value when the loan was made. Lower is safer."
+  },
+  "req_pct": {
+   "label": "Withdrawal requests as a share of shares, Q3",
+   "show": "about 10%",
+   "num": 10,
+   "find": "about 10 per cent",
+   "doc": "n",
+   "where": "News report",
+   "plain": "How much of the fund investors asked to take out."
+  },
+  "lim": {
+   "label": "Quarterly repurchase limit",
+   "show": "5%",
+   "num": 5,
+   "find": "repurchase 5 per cent",
+   "doc": "n",
+   "where": "News report",
+   "plain": "The customary most the fund buys back each quarter."
+  }
+ },
+ "checks": [
+  [
+   "Assets minus liabilities equals net assets",
+   "assets-tl",
+   "nav",
+   0
+  ],
+  [
+   "Net assets divided by shares matches NAV per share",
+   "nav*1000/sh",
+   "navps",
+   0.01
+  ],
+  [
+   "Dollar requests divided by net assets roughly match the reported share",
+   "req_usd*1e8/nav",
+   "req_pct",
+   1
+  ]
+ ],
+ "headline": "BCRED got about twice as many withdrawal requests as its limit, while its NAV fell",
+ "keys": [
+  "nav",
+  "navps",
+  "rate",
+  "na"
+ ],
+ "happened": [
+  "Investors asked to withdraw {req_usd} this quarter, about {req_pct} of shares, against the customary {lim} limit.",
+  "Net assets fell {nav_chg} since year end to {nav}, and NAV per share fell {ps_chg} to {navps}.",
+  "Class I shares still returned {retq} in the quarter.",
+  "Loans on non-accrual were {na} of the portfolio at cost."
+ ],
+ "build": [
+  [
+   "What it owns",
+   "assets"
+  ],
+  [
+   "Owed to lenders",
+   "debt"
+  ],
+  [
+   "Other liabilities",
+   "oth"
+  ],
+  [
+   "Left for investors",
+   "nav"
+  ]
+ ],
+ "mix_title": "What it lends",
+ "mix_note": "Share of debt investments",
+ "mix": [
+  [
+   "Senior secured",
+   "ss"
+  ],
+  [
+   "Everything else",
+   "ss_o"
+  ]
+ ],
+ "panels": [
+  [
+   "Can investors get out?",
+   "Partly. Requests were about {req_pct} of shares against a {lim} limit. The fund says it paid about {fill} of requested money within roughly ninety days, and it had {liq} of liquidity."
+  ],
+  [
+   "Is the payout covered?",
+   "The payout rate is {rate}. The figures used here do not include net investment income, so coverage is not shown."
+  ],
+  [
+   "How risky are the loans?",
+   "It lends to {cos} companies, {ss} senior secured and {fl} floating rate. Average loan to value at underwriting was {ltv}. Debt is {lev} of equity."
+  ]
+ ],
+ "asks": [
+  [
+   "Why can't everyone get their money back?",
+   "Private loans don't trade daily, so the fund limits buybacks, usually to {lim} a quarter. Requests this quarter were about {req_pct}, so investors got part of what they asked for. The fund had {liq} of liquidity."
+  ],
+  [
+   "Why is NAV per share falling?",
+   "NAV per share fell {ps_chg} since year end to {navps}. The figures used here don't break down why, but non-accruals at {na} of cost show some loans are struggling."
+  ],
+  [
+   "How much debt does the fund use?",
+   "Debt is {lev} of equity. On the balance sheet, it owes {debt} against {assets} of assets."
+  ]
+ ],
+ "row": {
+  "ticker": "BCRED",
+  "type": "Private credit",
+  "focus": "Loans to large companies",
+  "status": "Capped",
+  "note": "Requests ran about twice the limit, and NAV per share fell this year.",
+  "size": "nav/1e6",
+  "pay": "rate*100",
+  "m": {
+   "size": "{nav} net assets",
+   "navps": "{navps}, Class I",
+   "pay": "{rate} of NAV, Class I",
+   "lev": "{lev} debt to equity",
+   "exit": "Requests about {req_pct} of shares, limit {lim}",
+   "cover": "Class I returned {retq} in the quarter",
+   "risk": "Non-accruals {na} at cost, {na_fv} at fair value"
+  },
+  "req": {
+   "v": "req_pct",
+   "lim": "lim",
+   "fact": "req_pct"
+  }
+ },
+ "whatif": {
+  "unit": 1000,
+  "value": "inv",
+  "own": "assets",
+  "loss": {
+   "na": "na"
+  },
+  "exit": {
+   "cap": 5,
+   "label": "Share of shares asking to leave this quarter",
+   "max": 25,
+   "start": 10,
+   "step": 0.5,
+   "unit": "%",
+   "note": "The usual limit is {lim} a quarter. This quarter's requests were about {req_pct}."
+  }
+ }
+}

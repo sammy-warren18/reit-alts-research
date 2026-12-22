@@ -1,0 +1,344 @@
+{
+ "key": "ocic",
+ "short": "OCIC",
+ "name": "Blue Owl Credit Income Corp.",
+ "kind": "Private credit fund (a non-traded BDC) sold through financial advisors",
+ "asof": "September 30, 2026",
+ "filed": "November 2026",
+ "docs": {
+  "bs": {
+   "title": "OCIC Form 10-Q, Q3 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812554/000181255426000060/R2.htm",
+   "kind": "sec"
+  },
+  "is": {
+   "title": "OCIC Form 10-Q, Q3 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812554/000181255426000060/R4.htm",
+   "kind": "sec"
+  },
+  "l": {
+   "title": "OCIC Form 8-K shareholder update, October 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001812554/000119312526411315/d136475dex991.htm",
+   "kind": "sec"
+  }
+ },
+ "facts": {
+  "nav": {
+   "label": "Net assets",
+   "show": "$18.0 billion",
+   "num": 17979173,
+   "find": "17,979,173",
+   "doc": "bs",
+   "where": "Balance sheet, total net assets",
+   "plain": "What the fund owns minus what it owes. This is the investors' slice."
+  },
+  "nav_ye": {
+   "label": "Net assets, December 31, 2025",
+   "show": "$19.8 billion",
+   "num": 19760273,
+   "find": "19,760,273",
+   "doc": "bs",
+   "where": "Balance sheet",
+   "plain": "Net assets at the end of last year."
+  },
+  "nav_chg": {
+   "label": "Drop in net assets since year end",
+   "calc": "1-nav/nav_ye",
+   "fmt": "pct1",
+   "plain": "How much the investors' slice has shrunk this year."
+  },
+  "navps": {
+   "label": "NAV per share, Class I",
+   "show": "$9.17",
+   "num": 9.17,
+   "find": "9.17",
+   "doc": "bs",
+   "where": "Balance sheet",
+   "plain": "NAV divided by shares. There is no stock price, so this is the price investors buy and sell at."
+  },
+  "navps_ye": {
+   "label": "NAV per share, December 31, 2025",
+   "show": "$9.34",
+   "num": 9.34,
+   "find": "9.34",
+   "doc": "bs",
+   "where": "Balance sheet",
+   "plain": "Value of one share at the end of last year."
+  },
+  "inv": {
+   "label": "Investments at fair value",
+   "show": "$35.1 billion",
+   "num": 35114107,
+   "find": "35,114,107",
+   "doc": "bs",
+   "where": "Balance sheet",
+   "plain": "Current estimated value of all loans and other investments."
+  },
+  "assets": {
+   "label": "Total assets",
+   "show": "$36.4 billion",
+   "num": 36376906,
+   "find": "36,376,906",
+   "doc": "bs",
+   "where": "Balance sheet",
+   "plain": "Everything the fund owns."
+  },
+  "debt": {
+   "label": "Debt",
+   "show": "$16.8 billion",
+   "num": 16789517,
+   "find": "16,789,517",
+   "doc": "bs",
+   "where": "Balance sheet",
+   "plain": "Money the fund has borrowed."
+  },
+  "tl": {
+   "label": "Total liabilities",
+   "show": "$18.4 billion",
+   "num": 18397733,
+   "find": "18,397,733",
+   "doc": "bs",
+   "where": "Balance sheet",
+   "plain": "Everything the fund owes."
+  },
+  "oth": {
+   "label": "Other liabilities",
+   "calc": "tl-debt",
+   "fmt": "k_bn",
+   "plain": "Bills, payables and other claims besides borrowing."
+  },
+  "de": {
+   "label": "Debt to net assets",
+   "calc": "debt/nav",
+   "fmt": "x2",
+   "plain": "Dollars borrowed for each dollar of investor money, from the balance sheet."
+  },
+  "nii": {
+   "label": "Net investment income, Q3",
+   "show": "$429.5 million",
+   "num": 429547,
+   "find": "429,547",
+   "doc": "is",
+   "where": "Statements of Operations",
+   "plain": "Interest and fees earned, minus interest paid and other costs."
+  },
+  "nii_py": {
+   "label": "Net investment income, Q3 2025",
+   "show": "$421.3 million",
+   "num": 421272,
+   "find": "421,272",
+   "doc": "is",
+   "where": "Statements of Operations",
+   "plain": "The same measure a year earlier."
+  },
+  "nii_chg": {
+   "label": "Change in net investment income from a year ago",
+   "calc": "nii/nii_py-1",
+   "fmt": "pct1",
+   "plain": "How much more the fund earned from lending than a year earlier."
+  },
+  "req_usd": {
+   "label": "Withdrawal requests in Q3",
+   "show": "$3.1 billion",
+   "num": 3.1,
+   "find": "$3.1 billion",
+   "doc": "l",
+   "where": "Shareholder update",
+   "plain": "Money investors asked to take out in the quarter's tender."
+  },
+  "req_pct": {
+   "label": "Withdrawal requests as a share of shares, Q3",
+   "show": "16.8%",
+   "num": 16.8,
+   "find": "16.8%",
+   "doc": "l",
+   "where": "Shareholder update",
+   "plain": "How much of the fund investors asked to take out."
+  },
+  "req_q2": {
+   "label": "Withdrawal requests, Q2",
+   "show": "18.8%",
+   "num": 18.8,
+   "find": "18.8%",
+   "doc": "l",
+   "where": "Shareholder update",
+   "plain": "Requests in the second quarter."
+  },
+  "req_q1": {
+   "label": "Withdrawal requests, Q1",
+   "show": "21.9%",
+   "num": 21.9,
+   "find": "21.9%",
+   "doc": "l",
+   "where": "Shareholder update",
+   "plain": "Requests in the first quarter."
+  },
+  "lim": {
+   "label": "Quarterly tender offer",
+   "show": "5%",
+   "num": 5,
+   "find": "fulfill its 5% tender offer",
+   "doc": "l",
+   "where": "Shareholder update",
+   "plain": "How much of the fund it offers to buy back each quarter."
+  },
+  "fillp": {
+   "label": "Share of each request paid",
+   "show": "about 30%",
+   "num": 30,
+   "find": "approximately 30% of total shares tendered",
+   "doc": "l",
+   "where": "Shareholder update",
+   "plain": "Every investor who asked got the same share of their request."
+  },
+  "liq": {
+   "label": "Available liquidity, August 31",
+   "show": "$11.2 billion",
+   "num": 11.2,
+   "find": "$11.2B of available liquidity",
+   "doc": "l",
+   "where": "Shareholder update",
+   "plain": "Cash and borrowing capacity the fund can use right away."
+  },
+  "na": {
+   "label": "Loans on non-accrual, June 30",
+   "show": "0.2% of fair value",
+   "num": 0.002,
+   "find": "0.2%",
+   "doc": "l",
+   "where": "Shareholder update",
+   "plain": "Loans where the fund has stopped counting interest because payment is doubtful."
+  },
+  "rate": {
+   "label": "Annualized distribution rate, Class I",
+   "show": "9.20%",
+   "num": 0.092,
+   "find": "9.20%",
+   "doc": "l",
+   "where": "Shareholder update",
+   "plain": "A year of payouts as a share of NAV. Think of it as the fund's yield."
+  },
+  "fl": {
+   "label": "Floating rate share of debt",
+   "show": "98%",
+   "num": 0.98,
+   "find": "98%",
+   "doc": "l",
+   "where": "Shareholder update",
+   "plain": "Loans whose interest resets with market rates. Income falls when rates fall."
+  }
+ },
+ "checks": [
+  [
+   "Assets minus liabilities equals net assets",
+   "assets-tl",
+   "nav",
+   0
+  ],
+  [
+   "Five percent divided by requests matches the reported fill rate",
+   "100*lim/req_pct",
+   "fillp",
+   1
+  ]
+ ],
+ "headline": "OCIC got requests for more than three times its withdrawal limit, though fewer than earlier in the year",
+ "keys": [
+  "nav",
+  "navps",
+  "rate",
+  "req_pct"
+ ],
+ "happened": [
+  "Investors asked to withdraw {req_usd}, or {req_pct} of shares, against a {lim} tender. Each got about {fillp} of what they asked for.",
+  "Requests have eased from {req_q1} in the first quarter and {req_q2} in the second.",
+  "Net assets fell {nav_chg} since year end to {nav}, and NAV per share fell to {navps}.",
+  "Net investment income rose {nii_chg} from a year ago to {nii}."
+ ],
+ "build": [
+  [
+   "What it owns",
+   "assets"
+  ],
+  [
+   "Owed to lenders",
+   "debt"
+  ],
+  [
+   "Other liabilities",
+   "oth"
+  ],
+  [
+   "Left for investors",
+   "nav"
+  ]
+ ],
+ "panels": [
+  [
+   "Can investors get out?",
+   "Only in part. Requests were {req_pct} of shares against a {lim} tender, so investors received about {fillp} of their request. The fund had {liq} of liquidity at the end of August."
+  ],
+  [
+   "Is the payout covered?",
+   "The payout rate is {rate}. Net investment income was {nii} for the quarter, up from {nii_py} a year ago. The figures used here do not give dividends paid, so coverage is not calculated."
+  ],
+  [
+   "How risky are the loans?",
+   "Non-accruals were {na} at the end of June. Floating rate loans are {fl} of debt, so income falls when rates fall. Debt is about {de} of net assets."
+  ]
+ ],
+ "asks": [
+  [
+   "Why is the fund only paying part of each request?",
+   "It offers to buy back {lim} of shares each quarter, but requests came to {req_pct}. So each investor got about {fillp}, and can ask again next quarter."
+  ],
+  [
+   "Are withdrawals getting worse?",
+   "No, they are easing. Requests fell from {req_q1} in the first quarter to {req_q2} and then {req_pct}. They are still more than three times the limit."
+  ],
+  [
+   "Why did net assets fall if income grew?",
+   "Net investment income rose to {nii}, but net assets fell {nav_chg} since year end to {nav}. Buybacks shrink net assets even when income grows, and NAV per share also slipped, to {navps}."
+  ]
+ ],
+ "row": {
+  "ticker": "OCIC",
+  "type": "Private credit",
+  "focus": "Loans to large companies",
+  "status": "Capped",
+  "note": "Requests were over three times the limit, though easing each quarter.",
+  "size": "nav/1e6",
+  "pay": "rate*100",
+  "m": {
+   "size": "{nav} net assets",
+   "navps": "{navps}, Class I",
+   "pay": "{rate} of NAV, Class I",
+   "lev": "{de} debt to net assets",
+   "exit": "Requests {req_pct} of shares, limit {lim}",
+   "cover": "Net investment income of {nii} in the quarter",
+   "risk": "Non-accruals {na}"
+  },
+  "req": {
+   "v": "req_pct",
+   "lim": "lim",
+   "fact": "req_pct"
+  }
+ },
+ "whatif": {
+  "unit": 1000,
+  "value": "inv",
+  "own": "assets",
+  "loss": {
+   "na": null
+  },
+  "exit": {
+   "cap": 5,
+   "label": "Share of shares asking to leave this quarter",
+   "max": 25,
+   "start": 17,
+   "step": 0.5,
+   "unit": "%",
+   "note": "The tender is {lim} a quarter. This quarter's requests were {req_pct}."
+  }
+ }
+}

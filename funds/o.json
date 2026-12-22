@@ -1,0 +1,263 @@
+{
+ "key": "o",
+ "short": "Realty Income",
+ "name": "Realty Income",
+ "kind": "Net lease REIT that trades on the NYSE as O",
+ "asof": "September 30, 2026",
+ "filed": "November 2, 2026",
+ "docs": {
+  "pr": {
+   "title": "Realty Income Q3 2026 press release (Form 8-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm",
+   "kind": "sec"
+  }
+ },
+ "facts": {
+  "affo": {
+   "label": "AFFO per share, Q3",
+   "show": "$1.12",
+   "num": 1.12,
+   "find": "AFFO increased 3.7% to $1.12 per share",
+   "doc": "pr",
+   "where": "Company highlights",
+   "plain": "Adjusted funds from operations: a cash-style profit per share that leaves out depreciation and write-downs."
+  },
+  "affo_py": {
+   "label": "AFFO per share, Q3 2025",
+   "show": "$1.08",
+   "num": 1.08,
+   "find": "AFFO per share",
+   "doc": "pr",
+   "where": "Select financial results",
+   "plain": "The same measure a year earlier."
+  },
+  "g": {
+   "label": "AFFO growth from a year ago",
+   "calc": "affo/affo_py-1",
+   "fmt": "pct1",
+   "plain": "How much more cash profit per share than a year earlier."
+  },
+  "g_st": {
+   "label": "Stated AFFO growth",
+   "show": "3.7%",
+   "num": 0.037,
+   "find": "AFFO increased 3.7% to $1.12 per share",
+   "doc": "pr",
+   "where": "Company highlights",
+   "plain": "The growth rate as the company reported it."
+  },
+  "occ": {
+   "label": "Occupancy",
+   "show": "98.8%",
+   "num": 0.988,
+   "find": "portfolio occupancy was 98.8%",
+   "doc": "pr",
+   "where": "Real estate portfolio update",
+   "plain": "How much of its space has a tenant."
+  },
+  "props": {
+   "label": "Properties",
+   "show": "15,536",
+   "num": 15536,
+   "find": "owned or held interests in 15,536 properties",
+   "doc": "pr",
+   "where": "Real estate portfolio update",
+   "plain": "Number of buildings it owns or has a stake in."
+  },
+  "clients": {
+   "label": "Tenants",
+   "show": "1,842",
+   "num": 1842,
+   "find": "owned or held interests in 15,536 properties",
+   "doc": "pr",
+   "where": "Real estate portfolio update",
+   "plain": "Number of companies renting from it."
+  },
+  "inds": {
+   "label": "Industries",
+   "show": "96",
+   "num": 96,
+   "find": "owned or held interests in 15,536 properties",
+   "doc": "pr",
+   "where": "Real estate portfolio update",
+   "plain": "Number of industries its tenants are in."
+  },
+  "adiv": {
+   "label": "Annualized dividend per share",
+   "show": "$3.258",
+   "num": 3.258,
+   "find": "annualized dividend amount as of September 30",
+   "doc": "pr",
+   "where": "Dividend increase",
+   "plain": "The current monthly dividend, times twelve."
+  },
+  "qdiv": {
+   "label": "Dividends paid per share, Q3",
+   "show": "$0.813",
+   "num": 0.813,
+   "find": "increased 0.7% to $0.813",
+   "doc": "pr",
+   "where": "Dividend increase",
+   "plain": "Three monthly dividends paid in the quarter."
+  },
+  "payout": {
+   "label": "Dividends as a share of AFFO",
+   "calc": "qdiv/affo",
+   "fmt": "pct0",
+   "plain": "Below one hundred percent means cash profit covers the dividend with room to spare."
+  },
+  "nde": {
+   "label": "Net debt to adjusted EBITDAre",
+   "show": "5.4x",
+   "num": 5.4,
+   "find": "Net Debt/Annualized Pro Forma Adjusted EBITDAre",
+   "doc": "pr",
+   "where": "Adjusted EBITDAre table",
+   "plain": "Years of operating earnings it would take to repay its debt. Lower is safer."
+  },
+  "liq": {
+   "label": "Available liquidity",
+   "show": "$5.4 billion",
+   "num": 5390.3,
+   "find": "Total available liquidity at our Pro-Rata Share",
+   "doc": "pr",
+   "where": "Liquidity and capital markets",
+   "plain": "Cash and borrowing capacity it can use right away."
+  },
+  "inv": {
+   "label": "Investments, Q3",
+   "show": "$2.6 billion",
+   "num": 2566.4,
+   "find": "Total investments",
+   "doc": "pr",
+   "where": "Investment summary",
+   "plain": "Money put into new properties and loans in the quarter."
+  },
+  "yld": {
+   "label": "Initial cash yield on new investments",
+   "show": "6.8%",
+   "num": 0.068,
+   "find": "Total investments",
+   "doc": "pr",
+   "where": "Investment summary",
+   "plain": "First-year cash income divided by the price paid."
+  },
+  "imp": {
+   "label": "Impairments, Q3",
+   "show": "$111.6 million",
+   "num": 111.6,
+   "find": "Provisions for impairment of real estate",
+   "doc": "pr",
+   "where": "Statements of income",
+   "plain": "Write-downs on properties no longer expected to earn back their book value."
+  },
+  "imp_py": {
+   "label": "Impairments, Q3 2025",
+   "show": "$75.4 million",
+   "num": 75.4,
+   "find": "Provisions for impairment of real estate",
+   "doc": "pr",
+   "where": "Statements of income",
+   "plain": "The same measure a year earlier."
+  },
+  "g_lo": {
+   "label": "Full-year AFFO guidance, low end",
+   "show": "$4.45",
+   "num": 4.45,
+   "find": "AFFO per share | $4.45 - $4.46",
+   "doc": "pr",
+   "where": "Guidance",
+   "plain": "The bottom of management's forecast for the year."
+  },
+  "g_hi": {
+   "label": "Full-year AFFO guidance, high end",
+   "show": "$4.46",
+   "num": 4.46,
+   "find": "AFFO per share | $4.45 - $4.46",
+   "doc": "pr",
+   "where": "Guidance",
+   "plain": "The top of management's forecast for the year."
+  },
+  "recap": {
+   "label": "Rent recapture rate",
+   "show": "103.5%",
+   "num": 1.035,
+   "find": "Rent Recapture Rate of 103.5%",
+   "doc": "pr",
+   "where": "Company highlights",
+   "plain": "New rent on re-leased space compared with the old rent."
+  }
+ },
+ "checks": [
+  [
+   "Year-over-year AFFO growth matches the stated rate",
+   "affo/affo_py-1",
+   "g_st",
+   0.001
+  ],
+  [
+   "The annualized dividend is close to four times the quarter's payments",
+   "adiv",
+   "4*qdiv",
+   0.01
+  ]
+ ],
+ "headline": "Realty Income kept growing AFFO and stayed nearly fully leased",
+ "keys": [
+  "affo",
+  "occ",
+  "nde",
+  "adiv"
+ ],
+ "happened": [
+  "AFFO rose {g} from a year ago to {affo} a share, and guidance went up to {g_lo} to {g_hi}.",
+  "Occupancy held at {occ} across {props} properties.",
+  "It invested {inv} in the quarter, at an initial cash yield of {yld}.",
+  "Impairments rose to {imp} from {imp_py} a year earlier."
+ ],
+ "panels": [
+  [
+   "Can investors get out?",
+   "Yes, any trading day, by selling the stock on the New York Stock Exchange at the market price."
+  ],
+  [
+   "Is the payout covered?",
+   "Yes. The quarter's dividends of {qdiv} a share were about {payout} of AFFO of {affo}."
+  ],
+  [
+   "How strong is the balance sheet?",
+   "Net debt is {nde} adjusted EBITDAre, with {liq} of liquidity. Re-leased space rented at {recap} of the old rent."
+  ]
+ ],
+ "asks": [
+  [
+   "Why are there impairments if the business is growing?",
+   "Impairments are write-downs on specific properties, {imp} this quarter. They hit net income, but AFFO, which leaves them out, still grew {g}."
+  ],
+  [
+   "How diversified is it?",
+   "It owns {props} properties leased to {clients} tenants across {inds} industries."
+  ],
+  [
+   "Is the monthly dividend safe?",
+   "The quarter's dividends used about {payout} of AFFO, which leaves a cushion, and occupancy is {occ}."
+  ]
+ ],
+ "row": {
+  "ticker": "O",
+  "type": "Listed REIT",
+  "focus": "Stores and other single-tenant buildings",
+  "status": "Listed",
+  "note": "AFFO kept growing and occupancy stayed near full, though impairments rose.",
+  "size": null,
+  "pay": null,
+  "m": {
+   "size": "{props} properties",
+   "pay": "{adiv} a share, annualized",
+   "lev": "{nde} net debt to EBITDAre",
+   "exit": "Sell on the NYSE at the market price",
+   "cover": "AFFO of {affo} against {qdiv} of dividends",
+   "risk": "{occ} occupancy, {imp} of impairments"
+  }
+ }
+}

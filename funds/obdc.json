@@ -1,0 +1,314 @@
+{
+ "key": "obdc",
+ "short": "OBDC",
+ "name": "Blue Owl Capital Corporation",
+ "kind": "Private credit lender (a BDC) that trades on the NYSE as OBDC",
+ "asof": "September 30, 2026",
+ "filed": "November 2026",
+ "docs": {
+  "pr": {
+   "title": "OBDC Q3 2026 earnings release (Form 8-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm",
+   "kind": "sec"
+  }
+ },
+ "facts": {
+  "navps": {
+   "label": "NAV per share",
+   "show": "$14.32",
+   "num": 14.32,
+   "find": "Net asset value per share",
+   "doc": "pr",
+   "where": "Select Financial Highlights",
+   "plain": "What one share would be worth if the company sold everything at today's values and paid its debts."
+  },
+  "navps_q2": {
+   "label": "NAV per share, June 30",
+   "show": "$14.26",
+   "num": 14.26,
+   "find": "Net asset value per share",
+   "doc": "pr",
+   "where": "Select Financial Highlights",
+   "plain": "The same figure a quarter earlier."
+  },
+  "nav": {
+   "label": "Net assets",
+   "show": "$7.0 billion",
+   "num": 7014902,
+   "find": "Total Net Assets",
+   "doc": "pr",
+   "where": "Statements of Assets and Liabilities",
+   "plain": "What the company owns minus what it owes."
+  },
+  "inv": {
+   "label": "Investments at fair value",
+   "show": "$15.1 billion",
+   "num": 15095927,
+   "find": "Total investments at fair value",
+   "doc": "pr",
+   "where": "Portfolio composition",
+   "plain": "Current estimated value of all loans and stakes."
+  },
+  "cos": {
+   "label": "Portfolio companies",
+   "show": "233",
+   "num": 233,
+   "find": "investments in 233 portfolio companies",
+   "doc": "pr",
+   "where": "Portfolio composition",
+   "plain": "How many businesses it lends to."
+  },
+  "anii": {
+   "label": "Adjusted net investment income per share",
+   "show": "$0.33",
+   "num": 0.33,
+   "find": "Adjusted net investment income per share",
+   "doc": "pr",
+   "where": "Non-GAAP reconciliation",
+   "plain": "Lending profit per share, leaving out some one-time items."
+  },
+  "div": {
+   "label": "Dividends declared per share, Q3",
+   "show": "$0.32",
+   "num": 0.32,
+   "find": "Dividends declared totaled $0.32 per share",
+   "doc": "pr",
+   "where": "Highlights",
+   "plain": "Cash declared on each share for the quarter."
+  },
+  "base": {
+   "label": "Base dividend per share",
+   "show": "$0.31",
+   "num": 0.31,
+   "find": "Dividends declared totaled $0.32 per share",
+   "doc": "pr",
+   "where": "Highlights",
+   "plain": "The regular part of the dividend."
+  },
+  "sup": {
+   "label": "Supplemental dividend per share",
+   "show": "$0.01",
+   "num": 0.01,
+   "find": "Dividends declared totaled $0.32 per share",
+   "doc": "pr",
+   "where": "Highlights",
+   "plain": "An extra payout on top of the base dividend."
+  },
+  "cover": {
+   "label": "Adjusted income as a share of the dividend",
+   "calc": "anii/div",
+   "fmt": "pct0",
+   "plain": "Above one hundred percent means the quarter's lending profit covered the dividend."
+  },
+  "rate": {
+   "label": "Annualized dividend as a share of NAV",
+   "calc": "4*div/navps",
+   "fmt": "pct1",
+   "plain": "Four quarters of dividends divided by NAV per share. The yield on the stock price will differ."
+  },
+  "nde": {
+   "label": "Net debt to equity",
+   "show": "1.13x",
+   "num": 1.13,
+   "find": "Net debt-to-equity",
+   "doc": "pr",
+   "where": "Select Financial Highlights",
+   "plain": "Borrowing minus cash, for each dollar of investor money."
+  },
+  "na": {
+   "label": "Loans on non-accrual, at cost",
+   "show": "2.9%",
+   "num": 0.029,
+   "find": "Investments on non-accrual represented",
+   "doc": "pr",
+   "where": "Highlights",
+   "plain": "Loans where the company has stopped counting interest because payment is doubtful."
+  },
+  "na_fv": {
+   "label": "Loans on non-accrual, at fair value",
+   "show": "0.8%",
+   "num": 0.008,
+   "find": "Investments on non-accrual represented",
+   "doc": "pr",
+   "where": "Highlights",
+   "plain": "The same loans at today's estimated value."
+  },
+  "fl": {
+   "label": "First-lien loans at fair value",
+   "show": "$11.0 billion",
+   "num": 11017777,
+   "find": "First-lien senior secured debt investments",
+   "doc": "pr",
+   "where": "Portfolio composition",
+   "plain": "Loans repaid first if a borrower fails."
+  },
+  "fl_pct": {
+   "label": "First-lien share of the portfolio",
+   "show": "73.1%",
+   "num": 73.1,
+   "find": "First-lien senior secured debt investments",
+   "doc": "pr",
+   "where": "Portfolio composition",
+   "plain": "First-lien loans as a share of all investments."
+  },
+  "fl_o": {
+   "label": "Everything else",
+   "calc": "100-fl_pct",
+   "fmt": "num_pct1",
+   "plain": "Lower-ranked loans and equity stakes."
+  },
+  "yld": {
+   "label": "Average yield on accruing debt",
+   "show": "10.1%",
+   "num": 0.101,
+   "find": "Weighted average total yield of accruing debt",
+   "doc": "pr",
+   "where": "Portfolio composition",
+   "plain": "The average interest rate on loans that are paying."
+  },
+  "new": {
+   "label": "New investment commitments, Q3",
+   "show": "$891.1 million",
+   "num": 891104,
+   "find": "Total new investment commitments",
+   "doc": "pr",
+   "where": "Portfolio and investment activity",
+   "plain": "New lending agreed in the quarter."
+  },
+  "rep": {
+   "label": "Investments sold or repaid, Q3",
+   "show": "$633.9 million",
+   "num": 633889,
+   "find": "Total principal amount of investments sold or repaid",
+   "doc": "pr",
+   "where": "Portfolio and investment activity",
+   "plain": "Loans paid back or sold in the quarter."
+  },
+  "cash": {
+   "label": "Cash and restricted cash",
+   "show": "$373 million",
+   "num": 373,
+   "find": "As of September 30, 2026, the Company had $373 million",
+   "doc": "pr",
+   "where": "Liquidity and Capital Resources",
+   "plain": "Cash on hand."
+  },
+  "debtp": {
+   "label": "Debt outstanding (principal)",
+   "show": "$8.3 billion",
+   "num": 8300,
+   "find": "As of September 30, 2026, the Company had $373 million",
+   "doc": "pr",
+   "where": "Liquidity and Capital Resources",
+   "plain": "The face amount the company has to repay."
+  },
+  "undrawn": {
+   "label": "Undrawn borrowing capacity",
+   "show": "$3.2 billion",
+   "num": 3.2,
+   "find": "As of September 30, 2026, the Company had $373 million",
+   "doc": "pr",
+   "where": "Liquidity and Capital Resources",
+   "plain": "Credit it can still draw."
+  }
+ },
+ "checks": [
+  [
+   "Base and supplemental dividends add up to the total",
+   "base+sup",
+   "div",
+   0.001
+  ],
+  [
+   "Debt minus cash, divided by net assets, matches net debt to equity",
+   "(debtp-cash)/(nav/1000)",
+   "nde",
+   0.01
+  ],
+  [
+   "First-lien loans divided by the portfolio roughly match the stated share",
+   "100*fl/inv",
+   "fl_pct",
+   0.2
+  ]
+ ],
+ "headline": "Blue Owl Capital covered its dividend, and NAV per share edged up",
+ "keys": [
+  "navps",
+  "rate",
+  "cover",
+  "na"
+ ],
+ "happened": [
+  "Adjusted net investment income was {anii} a share, covering the {div} dividend.",
+  "NAV per share rose to {navps} from {navps_q2} last quarter.",
+  "It agreed to {new} of new lending, more than the {rep} that was sold or repaid.",
+  "Non-accruals were {na} at cost but {na_fv} at fair value, so those loans are already valued well below what was lent."
+ ],
+ "mix_title": "What it lends",
+ "mix_note": "Share of investments at fair value",
+ "mix": [
+  [
+   "First-lien loans",
+   "fl_pct"
+  ],
+  [
+   "Everything else",
+   "fl_o"
+  ]
+ ],
+ "panels": [
+  [
+   "Can investors get out?",
+   "Yes, any trading day, by selling the stock on the exchange, though the price can differ from NAV. The company had {cash} of cash and {undrawn} of undrawn borrowing."
+  ],
+  [
+   "Is the payout covered?",
+   "Yes this quarter. Adjusted income of {anii} covered {cover} of the {div} dividend, which includes a {sup} supplemental payment."
+  ],
+  [
+   "How risky are the loans?",
+   "It lends to {cos} companies, {fl_pct} first lien, at an average yield of {yld}. Net debt is {nde} of equity."
+  ]
+ ],
+ "asks": [
+  [
+   "Why is non-accrual so different at cost and fair value?",
+   "At cost, {na} of the portfolio is on non-accrual, but only {na_fv} at fair value. Those loans are already valued well below what was lent, so much of the expected loss is already in NAV."
+  ],
+  [
+   "Is the dividend safe?",
+   "This quarter, adjusted income of {anii} a share covered the {div} dividend. That is a thin cushion, so a dip in income could put the supplemental part at risk."
+  ],
+  [
+   "Is the company growing?",
+   "New commitments of {new} outpaced the {rep} sold or repaid, and the portfolio is {inv}."
+  ]
+ ],
+ "row": {
+  "ticker": "OBDC",
+  "type": "Listed private credit",
+  "focus": "Loans to mid-size and large companies",
+  "status": "Listed",
+  "note": "Earnings covered the dividend, and NAV per share edged up.",
+  "size": "nav/1e6",
+  "pay": "rate*100",
+  "m": {
+   "size": "{nav} net assets",
+   "navps": "{navps}",
+   "pay": "{rate} of NAV",
+   "lev": "{nde} net debt to equity",
+   "exit": "Sell on the NYSE at the market price",
+   "cover": "Adjusted income of {anii} against a {div} dividend",
+   "risk": "Non-accruals {na} at cost, {na_fv} at fair value"
+  }
+ },
+ "whatif": {
+  "unit": 1000,
+  "value": "inv",
+  "own": null,
+  "loss": {
+   "na": "na"
+  }
+ }
+}

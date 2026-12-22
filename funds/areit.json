@@ -1,0 +1,413 @@
+{
+ "key": "areit",
+ "short": "AREIT",
+ "name": "Ares Real Estate Income Trust",
+ "kind": "Real estate fund sold through financial advisors, not listed on an exchange",
+ "asof": "September 30, 2026",
+ "filed": "November 2026",
+ "docs": {
+  "q": {
+   "title": "AREIT Form 10-Q, Q3 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm",
+   "kind": "sec"
+  }
+ },
+ "facts": {
+  "nav": {
+   "label": "Net asset value",
+   "show": "$3.95 billion",
+   "num": 3953428,
+   "find": "Aggregate Fund NAV",
+   "doc": "q",
+   "where": "Net Asset Value",
+   "plain": "What the fund owns minus what it owes. This is the investors' slice."
+  },
+  "nav_ye": {
+   "label": "Net asset value, December 31, 2025",
+   "show": "$3.12 billion",
+   "num": 3122500,
+   "find": "3,122,500",
+   "doc": "q",
+   "where": "Net Asset Value",
+   "plain": "Total NAV at the end of last year."
+  },
+  "nav_gr": {
+   "label": "Growth in total NAV since year end",
+   "calc": "nav/nav_ye-1",
+   "fmt": "pct1",
+   "plain": "How much bigger the fund is this year, from new money, purchases and value changes."
+  },
+  "navps": {
+   "label": "NAV per share",
+   "show": "$8.28",
+   "num": 8.2841,
+   "find": "NAV Per Fund Interest",
+   "doc": "q",
+   "where": "Net Asset Value",
+   "plain": "NAV divided by shares. There is no stock price, so this is the price investors buy and sell at."
+  },
+  "navps_ye": {
+   "label": "NAV per share, December 31, 2025",
+   "show": "$8.04",
+   "num": 8.04,
+   "find": "8.04",
+   "doc": "q",
+   "where": "Performance",
+   "plain": "Value of one share at the end of last year."
+  },
+  "qdist": {
+   "label": "Distributions declared per share, Q3",
+   "show": "$0.106",
+   "num": 0.10616,
+   "find": "0.10616",
+   "doc": "q",
+   "where": "Distributions",
+   "plain": "Cash declared on each share for the quarter."
+  },
+  "rate": {
+   "label": "Yearly payout as a share of NAV",
+   "calc": "4*qdist/navps",
+   "fmt": "pct1",
+   "plain": "Four quarters of payouts divided by NAV per share. Think of it as the fund's yield."
+  },
+  "lev": {
+   "label": "Leverage ratio",
+   "show": "35%",
+   "num": 0.35,
+   "find": "We had leverage of 35%",
+   "doc": "q",
+   "where": "Liquidity and Capital Resources, Leverage",
+   "plain": "How much of the portfolio is paid for with borrowed money. The fund's target range starts at forty percent."
+  },
+  "occ": {
+   "label": "Share of space leased",
+   "show": "95%",
+   "num": 0.95,
+   "find": "consolidated portfolio was 95% leased",
+   "doc": "q",
+   "where": "Liquidity and Capital Resources",
+   "plain": "How much of the space has a tenant."
+  },
+  "props": {
+   "label": "Properties",
+   "show": "170",
+   "num": 170,
+   "find": "170",
+   "doc": "q",
+   "where": "Business overview",
+   "plain": "Number of properties the fund owns outright."
+  },
+  "acq": {
+   "label": "Property purchases this year",
+   "show": "$1.42 billion",
+   "num": 1419950,
+   "find": "Total 2026 acquisitions",
+   "doc": "q",
+   "where": "Note 2, Acquisitions",
+   "plain": "Money spent buying properties from January through September."
+  },
+  "red": {
+   "label": "Redemptions paid in Q3",
+   "show": "$24.5 million",
+   "num": 24493,
+   "find": "Redemptions of common stock (2,978)",
+   "doc": "q",
+   "where": "Statements of Equity",
+   "plain": "Money paid to investors who asked to leave. Every eligible request was met."
+  },
+  "req": {
+   "label": "Q3 redemptions as a share of NAV, approximate",
+   "calc": "100*red/nav",
+   "fmt": "num_pct1",
+   "plain": "Redemptions divided by September NAV. Approximate, because NAV moved during the quarter."
+  },
+  "lim_m": {
+   "label": "Monthly redemption limit",
+   "show": "2% of NAV",
+   "num": 2,
+   "find": "limited during each calendar month to 2%",
+   "doc": "q",
+   "where": "Share Redemption Program",
+   "plain": "The most the fund redeems in one month."
+  },
+  "d9": {
+   "label": "Total distributions, nine months",
+   "show": "$137.1 million",
+   "num": 137119,
+   "find": "137,119",
+   "doc": "q",
+   "where": "Distributions",
+   "plain": "All payouts for January through September, cash or reinvested."
+  },
+  "ocf": {
+   "label": "Distributions from operating cash flow, nine months",
+   "show": "$22.4 million",
+   "num": 22444,
+   "find": "Cash flows from operating activities",
+   "doc": "q",
+   "where": "Distributions, sources",
+   "plain": "The part of payouts covered by cash the business produced."
+  },
+  "oth": {
+   "label": "Distributions from other sources, nine months",
+   "show": "$87.8 million",
+   "num": 87753,
+   "find": "87,753",
+   "doc": "q",
+   "where": "Distributions, sources",
+   "plain": "The part of payouts funded some other way. The filing does not break this down."
+  },
+  "drip": {
+   "label": "Distributions reinvested, nine months",
+   "show": "$26.9 million",
+   "num": 26922,
+   "find": "26,922",
+   "doc": "q",
+   "where": "Distributions, sources",
+   "plain": "Payouts investors took as new shares instead of cash."
+  },
+  "cover": {
+   "label": "Distributions funded by operating cash flow, nine months",
+   "show": "16%",
+   "num": 0.16,
+   "find": "Cash flows from operating activities",
+   "doc": "q",
+   "where": "Distributions, sources",
+   "plain": "The share of payouts covered by cash the business produced."
+  },
+  "other_pct": {
+   "label": "Distributions funded by other sources, nine months",
+   "show": "64%",
+   "num": 0.64,
+   "find": "87,753",
+   "doc": "q",
+   "where": "Distributions, sources",
+   "plain": "The share of payouts from sources other than operations or reinvestment."
+  },
+  "ec": {
+   "label": "Average exit cap rate",
+   "show": "5.7%",
+   "num": 0.057,
+   "find": "Exit capitalization rate",
+   "doc": "q",
+   "where": "NAV valuation assumptions",
+   "plain": "Yearly property income divided by the assumed sale price. A higher cap rate means a lower value."
+  },
+  "dr": {
+   "label": "Average discount rate",
+   "show": "7.4%",
+   "num": 0.074,
+   "find": "Exit capitalization rate",
+   "doc": "q",
+   "where": "NAV valuation assumptions",
+   "plain": "The yearly return a buyer would demand."
+  },
+  "loss": {
+   "label": "Net loss, Q3",
+   "show": "$67.5 million",
+   "num": 67480,
+   "find": "(67,480)",
+   "doc": "q",
+   "where": "Statements of Operations",
+   "plain": "The accounting loss after depreciation. Real estate funds often show one even while collecting rent."
+  },
+  "rev": {
+   "label": "Total revenues, Q3",
+   "show": "$162.9 million",
+   "num": 162910,
+   "find": "162,910",
+   "doc": "q",
+   "where": "Statements of Operations",
+   "plain": "Rent and other income for the quarter."
+  },
+  "m1": {
+   "label": "Residential share of segment assets",
+   "show": "34.0%",
+   "num": 34.0,
+   "find": "Residential",
+   "doc": "q",
+   "where": "Segment information",
+   "plain": "Apartments and rental homes."
+  },
+  "m2": {
+   "label": "Industrial share of segment assets",
+   "show": "33.3%",
+   "num": 33.3,
+   "find": "Industrial",
+   "doc": "q",
+   "where": "Segment information",
+   "plain": "Warehouses."
+  },
+  "m3": {
+   "label": "Retail share of segment assets",
+   "show": "12.3%",
+   "num": 12.3,
+   "find": "Retail",
+   "doc": "q",
+   "where": "Segment information",
+   "plain": "Shopping centers and stores."
+  },
+  "m4": {
+   "label": "Data center share of segment assets",
+   "show": "8.5%",
+   "num": 8.5,
+   "find": "Data center",
+   "doc": "q",
+   "where": "Segment information",
+   "plain": "Data centers."
+  },
+  "m5": {
+   "label": "Debt and securities share of segment assets",
+   "show": "4.8%",
+   "num": 4.8,
+   "find": "Debt and securities",
+   "doc": "q",
+   "where": "Segment information",
+   "plain": "Real estate loans and securities."
+  },
+  "m6": {
+   "label": "Office share of segment assets",
+   "show": "4.0%",
+   "num": 4.0,
+   "find": "Office",
+   "doc": "q",
+   "where": "Segment information",
+   "plain": "Office buildings."
+  },
+  "m7": {
+   "label": "Other share of segment assets",
+   "show": "3.1%",
+   "num": 3.1,
+   "find": "Other",
+   "doc": "q",
+   "where": "Segment information",
+   "plain": "Everything else."
+  },
+  "m_rest": {
+   "label": "Debt, office and other",
+   "calc": "m5+m6+m7",
+   "fmt": "num_pct1",
+   "plain": "The three smallest segments added together."
+  }
+ },
+ "checks": [
+  [
+   "The three funding sources add up to total distributions",
+   "ocf+oth+drip",
+   "d9",
+   0
+  ],
+  [
+   "Operating cash flow divided by distributions matches the stated share",
+   "ocf/d9",
+   "cover",
+   0.005
+  ],
+  [
+   "Segment shares add up to the whole",
+   "m1+m2+m3+m4+m5+m6+m7",
+   "100",
+   0.01
+  ]
+ ],
+ "headline": "Ares REIT paid every request and grew, but operating cash flow covered little of its payout",
+ "keys": [
+  "nav",
+  "navps",
+  "rate",
+  "cover"
+ ],
+ "happened": [
+  "Investors redeemed {red} this quarter, and every eligible request was met.",
+  "The fund grew to {nav}, up {nav_gr} since year end, and bought {acq} of property this year.",
+  "NAV per share rose to {navps} from {navps_ye} at year end.",
+  "Operating cash flow covered only {cover} of distributions over nine months, with {other_pct} from other sources."
+ ],
+ "mix_title": "Where the money is",
+ "mix_note": "Share of segment assets",
+ "mix": [
+  [
+   "Residential",
+   "m1"
+  ],
+  [
+   "Industrial",
+   "m2"
+  ],
+  [
+   "Retail",
+   "m3"
+  ],
+  [
+   "Data centers",
+   "m4"
+  ],
+  [
+   "Debt, office, other",
+   "m_rest"
+  ]
+ ],
+ "panels": [
+  [
+   "Can investors get out?",
+   "Yes. Every eligible request was met. Redemptions are capped at {lim_m} a month, and this quarter's came to about {req}."
+  ],
+  [
+   "Is the payout covered?",
+   "Not by operations. Operating cash flow paid {ocf} of the {d9} distributed over nine months. Reinvestment covered {drip} and other sources {oth}."
+  ],
+  [
+   "How is the value set?",
+   "By forecasting property cash flows, with a {dr} discount rate and a {ec} exit cap rate on average. Debt is {lev}, below the fund's target range."
+  ]
+ ],
+ "asks": [
+  [
+   "Where is the rest of the payout coming from?",
+   "Over nine months, operating cash flow paid {ocf} of {d9} in distributions. Investors who reinvested took {drip} as new shares, and other sources covered {oth}. The filing does not break those other sources down."
+  ],
+  [
+   "Why is the fund growing so fast?",
+   "Total NAV rose {nav_gr} since year end to {nav}. The fund bought {acq} of property this year, and NAV per share also rose, to {navps}."
+  ],
+  [
+   "Is a net loss a problem?",
+   "The fund lost {loss} in the quarter on revenue of {rev}. Depreciation often causes accounting losses for real estate funds, so cash matters more, and here operating cash flow covered only {cover} of payouts."
+  ]
+ ],
+ "row": {
+  "ticker": "AREIT",
+  "type": "Private REIT",
+  "focus": "Apartments, warehouses and retail",
+  "status": "Open",
+  "note": "Paid every request and grew fast, but operations covered little of the payout.",
+  "size": "nav/1e6",
+  "pay": "rate*100",
+  "m": {
+   "size": "{nav} NAV",
+   "navps": "{navps}",
+   "pay": "About {rate} of NAV",
+   "lev": "{lev} leverage ratio",
+   "exit": "All eligible requests met, about {req} of NAV",
+   "cover": "{cover} from operating cash flow, nine months",
+   "risk": "Net loss of {loss} in the quarter"
+  },
+  "req": {
+   "v": "req",
+   "lim": null,
+   "fact": "req",
+   "limtext": "Monthly limit {lim_m}"
+  }
+ },
+ "whatif": {
+  "exit": {
+   "cap": 2,
+   "label": "Share of NAV asking to leave in one month",
+   "max": 8,
+   "start": 3,
+   "step": 0.5,
+   "unit": "%",
+   "note": "The limit is {lim_m} a month. Requests this quarter came to about {req} of NAV in total."
+  }
+ }
+}

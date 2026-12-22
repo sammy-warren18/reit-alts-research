@@ -1,0 +1,219 @@
+{
+ "key": "pld",
+ "short": "Prologis",
+ "name": "Prologis",
+ "kind": "Warehouse REIT that trades on the NYSE as PLD",
+ "asof": "September 30, 2026",
+ "filed": "October 15, 2026",
+ "docs": {
+  "pr": {
+   "title": "Prologis Q3 2026 press release (Form 8-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526422375/pld-ex99_2.htm",
+   "kind": "sec"
+  },
+  "ms": {
+   "title": "Prologis Q3 2026 press release (PR Newswire copy on Morningstar)",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261015sf72669/prologis-reports-third-quarter-2026-results",
+   "kind": "company"
+  }
+ },
+ "facts": {
+  "cffo": {
+   "label": "Core FFO per share, Q3",
+   "show": "$1.60",
+   "num": 1.6,
+   "find": "per diluted share was $1.60",
+   "doc": "pr",
+   "where": "Highlights",
+   "plain": "Funds from operations, adjusted: the REIT version of profit per share, leaving out depreciation and one-offs."
+  },
+  "cffo_py": {
+   "label": "Core FFO per share, Q3 2025",
+   "show": "$1.49",
+   "num": 1.49,
+   "find": "per diluted share was $1.60",
+   "doc": "pr",
+   "where": "Highlights",
+   "plain": "The same measure a year earlier."
+  },
+  "growth": {
+   "label": "Core FFO growth from a year ago",
+   "calc": "cffo/cffo_py-1",
+   "fmt": "pct1",
+   "plain": "How much more Prologis earned per share than a year earlier."
+  },
+  "occ": {
+   "label": "Average occupancy",
+   "show": "95.1%",
+   "num": 0.951,
+   "find": "Average Occupancy",
+   "doc": "pr",
+   "where": "Operating performance",
+   "plain": "How full the warehouses were, on average, during the quarter."
+  },
+  "ssnoi": {
+   "label": "Cash same store NOI growth",
+   "show": "5.9%",
+   "num": 0.059,
+   "find": "Cash Same Store NOI* Growth",
+   "doc": "pr",
+   "where": "Operating performance",
+   "plain": "Growth in cash income from buildings owned a year ago and today."
+  },
+  "rent": {
+   "label": "Net effective rent change",
+   "show": "38.0%",
+   "num": 0.38,
+   "find": "Net Effective Rent Change",
+   "doc": "pr",
+   "where": "Operating performance",
+   "plain": "How much higher rents on newly signed leases are than on the leases they replace."
+  },
+  "dmc": {
+   "label": "Debt as a share of market value",
+   "show": "23.9%",
+   "num": 0.239,
+   "find": "Debt as a percentage of total market capitalization",
+   "doc": "pr",
+   "where": "Balance sheet strength and liquidity",
+   "plain": "Debt compared with debt plus the value of all its stock."
+  },
+  "debitda": {
+   "label": "Debt to adjusted EBITDA",
+   "show": "4.5x",
+   "num": 4.5,
+   "find": "Debt-to-Adjusted EBITDA* was 4.5x",
+   "doc": "pr",
+   "where": "Balance sheet strength and liquidity",
+   "plain": "Years of operating earnings it would take to repay its debt. Lower is safer."
+  },
+  "liq": {
+   "label": "Available liquidity",
+   "show": "$8.8 billion",
+   "num": 8.8,
+   "find": "Total available liquidity was approximately $8.8 billion",
+   "doc": "pr",
+   "where": "Balance sheet strength and liquidity",
+   "plain": "Cash and borrowing capacity it can use right away."
+  },
+  "rint": {
+   "label": "Average interest rate on debt",
+   "show": "3.3%",
+   "num": 0.033,
+   "find": "weighted average interest rate on the company",
+   "doc": "pr",
+   "where": "Balance sheet strength and liquidity",
+   "plain": "What it pays on its borrowing, on average."
+  },
+  "term": {
+   "label": "Average debt term",
+   "show": "7.6 years",
+   "num": 7.6,
+   "find": "weighted average interest rate on the company",
+   "doc": "pr",
+   "where": "Balance sheet strength and liquidity",
+   "plain": "How long until its debt comes due, on average."
+  },
+  "g_lo": {
+   "label": "Full-year core FFO guidance, low end",
+   "show": "$6.25",
+   "num": 6.25,
+   "find": "Core FFO attributable to common stockholders/unitholders",
+   "doc": "pr",
+   "where": "Guidance",
+   "plain": "The bottom of management's forecast for the year."
+  },
+  "g_hi": {
+   "label": "Full-year core FFO guidance, high end",
+   "show": "$6.29",
+   "num": 6.29,
+   "find": "Core FFO attributable to common stockholders/unitholders",
+   "doc": "pr",
+   "where": "Guidance",
+   "plain": "The top of management's forecast for the year."
+  },
+  "div": {
+   "label": "Dividends per share, Q3",
+   "show": "$1.07",
+   "num": 1.07,
+   "find": "1.07",
+   "doc": "ms",
+   "where": "Financial results table",
+   "plain": "Cash paid on each share for the quarter."
+  },
+  "payout": {
+   "label": "Dividend as a share of core FFO",
+   "calc": "div/cffo",
+   "fmt": "pct0",
+   "plain": "Below one hundred percent means earnings cover the dividend with room to spare."
+  },
+  "eq": {
+   "label": "Total stockholders' equity",
+   "show": "$55.9 billion",
+   "num": 55909034,
+   "find": "55,909,034",
+   "doc": "ms",
+   "where": "Balance sheet",
+   "plain": "Book value of what shareholders own. The stock market values it differently."
+  }
+ },
+ "checks": [],
+ "headline": "Prologis grew earnings per share and kept its warehouses nearly full",
+ "keys": [
+  "cffo",
+  "occ",
+  "debitda",
+  "div"
+ ],
+ "happened": [
+  "Core FFO rose {growth} from a year ago to {cffo} a share.",
+  "Average occupancy was {occ}, and net effective rents on leases signed were up {rent} from the old ones.",
+  "It narrowed its full-year core FFO guidance to {g_lo} to {g_hi} a share.",
+  "It called shareholder approval of its SEGRO deal an important milestone toward combining the two companies."
+ ],
+ "panels": [
+  [
+   "Can investors get out?",
+   "Yes, any trading day, by selling the stock on the New York Stock Exchange at the market price."
+  ],
+  [
+   "Is the payout covered?",
+   "Comfortably. The quarter's {div} dividend was about {payout} of core FFO of {cffo} a share."
+  ],
+  [
+   "How strong is the balance sheet?",
+   "Debt is {debitda} adjusted EBITDA and {dmc} of market value, at an average rate of {rint}. Liquidity was {liq}."
+  ]
+ ],
+ "asks": [
+  [
+   "Why are rents rising so much on new leases?",
+   "Net effective rents on leases signed were {rent} above the old ones, which suggests many older leases are below today's market rents. Same store cash NOI grew {ssnoi}."
+  ],
+  [
+   "What does the SEGRO deal mean?",
+   "The release calls shareholder approval an important milestone toward combining the two companies and lists the deal as a risk. The figures used here don't give its price or terms."
+  ],
+  [
+   "How much debt does it carry?",
+   "Debt is {debitda} adjusted EBITDA and {dmc} of market value, with an average rate of {rint} and about {term} to maturity."
+  ]
+ ],
+ "row": {
+  "ticker": "PLD",
+  "type": "Listed REIT",
+  "focus": "Warehouses",
+  "status": "Listed",
+  "note": "Core FFO grew and occupancy stayed high, with modest debt.",
+  "size": "eq/1e6",
+  "pay": null,
+  "m": {
+   "size": "{eq} stockholders' equity",
+   "pay": "{div} a share for the quarter",
+   "lev": "{debitda} debt to adjusted EBITDA",
+   "exit": "Sell on the NYSE at the market price",
+   "cover": "Core FFO of {cffo} against a {div} dividend",
+   "risk": "{occ} average occupancy"
+  }
+ }
+}

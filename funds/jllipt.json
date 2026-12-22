@@ -1,0 +1,392 @@
+{
+ "key": "jllipt",
+ "short": "JLLIPT",
+ "name": "JLL Income Property Trust",
+ "kind": "Real estate fund sold through financial advisors, not listed on an exchange",
+ "asof": "September 30, 2026",
+ "filed": "November 5, 2026",
+ "docs": {
+  "q": {
+   "title": "JLLIPT Form 10-Q, Q3 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm",
+   "kind": "sec"
+  },
+  "cw": {
+   "title": "Crowdfunded Wealth summary of the 10-Q",
+   "url": "https://www.crowdfundedwealth.com/articles/jll-income-property-trust-10-q-q3-2026-nav-repurchases",
+   "kind": "site"
+  }
+ },
+ "facts": {
+  "nav": {
+   "label": "Net asset value",
+   "show": "$2.27 billion",
+   "num": 2273217,
+   "find": "2,273,217",
+   "doc": "q",
+   "where": "NAV reconciliation table",
+   "plain": "What the fund owns minus what it owes. This is the investors' slice."
+  },
+  "nav_ye": {
+   "label": "Net asset value, December 31, 2025",
+   "show": "$2.39 billion",
+   "num": 2387828,
+   "find": "2,387,828",
+   "doc": "q",
+   "where": "NAV reconciliation table",
+   "plain": "Total NAV at the end of last year."
+  },
+  "nav_chg": {
+   "label": "Drop in total NAV since year end",
+   "calc": "1-nav/nav_ye",
+   "fmt": "pct1",
+   "plain": "How much the whole fund has shrunk this year. Withdrawals shrink it even when share prices hold."
+  },
+  "navps": {
+   "label": "NAV per share, Class A",
+   "show": "$11.27",
+   "num": 11.27,
+   "find": "11.27",
+   "doc": "cw",
+   "where": "NAV per share by class",
+   "plain": "NAV divided by shares. There is no stock price, so this is the price investors buy and sell at."
+  },
+  "div": {
+   "label": "Monthly distribution per share",
+   "show": "$0.0525",
+   "num": 0.0525,
+   "find": "0.0525",
+   "doc": "q",
+   "where": "Distributions",
+   "plain": "Cash paid on each share every month."
+  },
+  "rate": {
+   "label": "Yearly payout as a share of NAV",
+   "calc": "12*div/navps",
+   "fmt": "pct1",
+   "plain": "Twelve monthly payouts divided by NAV per share. Think of it as the fund's yield."
+  },
+  "lev": {
+   "label": "Leverage ratio",
+   "show": "32%",
+   "num": 0.32,
+   "find": "leverage ratio was 32%",
+   "doc": "q",
+   "where": "Liquidity and Capital Resources",
+   "plain": "How much of the portfolio is paid for with borrowed money. The fund's target range is thirty to fifty percent."
+  },
+  "occ": {
+   "label": "Stabilized occupancy",
+   "show": "96%",
+   "num": 0.96,
+   "find": "96%",
+   "doc": "q",
+   "where": "Properties",
+   "plain": "How full the buildings are, leaving out new ones still filling up."
+  },
+  "props": {
+   "label": "Properties",
+   "show": "132",
+   "num": 132,
+   "find": "132",
+   "doc": "q",
+   "where": "Properties table",
+   "plain": "Number of properties the fund owns outright."
+  },
+  "p_ind": {
+   "label": "Industrial properties",
+   "show": "67",
+   "num": 67,
+   "find": "67",
+   "doc": "q",
+   "where": "Properties table, by sector",
+   "plain": "Warehouses and similar buildings."
+  },
+  "p_res": {
+   "label": "Residential properties",
+   "show": "21",
+   "num": 21,
+   "find": "21",
+   "doc": "q",
+   "where": "Properties table, by sector",
+   "plain": "Apartments and other rental homes."
+  },
+  "p_hc": {
+   "label": "Healthcare properties",
+   "show": "27",
+   "num": 27,
+   "find": "27",
+   "doc": "q",
+   "where": "Properties table, by sector",
+   "plain": "Medical office buildings and similar."
+  },
+  "p_ret": {
+   "label": "Retail properties",
+   "show": "16",
+   "num": 16,
+   "find": "16",
+   "doc": "q",
+   "where": "Properties table, by sector",
+   "plain": "Shopping centers and stores."
+  },
+  "p_oth": {
+   "label": "Other properties",
+   "show": "1",
+   "num": 1,
+   "find": "Other",
+   "doc": "q",
+   "where": "Properties table, by sector",
+   "plain": "Everything else."
+  },
+  "s1": {
+   "label": "Industrial share of square feet",
+   "show": "59%",
+   "num": 59,
+   "find": "59%",
+   "doc": "q",
+   "where": "Properties, sector allocation",
+   "plain": "Warehouses as a share of the fund's floor space."
+  },
+  "s2": {
+   "label": "Residential share of square feet",
+   "show": "28%",
+   "num": 28,
+   "find": "28%",
+   "doc": "q",
+   "where": "Properties, sector allocation",
+   "plain": "Rental homes as a share of the fund's floor space."
+  },
+  "s3": {
+   "label": "Healthcare share of square feet",
+   "show": "6%",
+   "num": 6,
+   "find": "6%",
+   "doc": "q",
+   "where": "Properties, sector allocation",
+   "plain": "Healthcare buildings as a share of the fund's floor space."
+  },
+  "s4": {
+   "label": "Retail share of square feet",
+   "show": "7%",
+   "num": 7,
+   "find": "7%",
+   "doc": "q",
+   "where": "Properties, sector allocation",
+   "plain": "Retail as a share of the fund's floor space."
+  },
+  "rep": {
+   "label": "Withdrawal requests paid in Q3",
+   "show": "$75.0 million",
+   "num": 75004,
+   "find": "repurchased 100% of requests",
+   "doc": "q",
+   "where": "Share repurchases",
+   "plain": "Money paid to investors who asked to leave. The fund paid every request."
+  },
+  "lim": {
+   "label": "Q3 repurchase limit",
+   "show": "$115.5 million",
+   "num": 115493,
+   "find": "115,493",
+   "doc": "q",
+   "where": "Share repurchases",
+   "plain": "The most the fund would buy back in the quarter."
+  },
+  "lim4": {
+   "label": "Q4 repurchase limit",
+   "show": "$113.7 million",
+   "num": 113661,
+   "find": "113,661",
+   "doc": "q",
+   "where": "Share repurchases",
+   "plain": "Next quarter's limit, set at five percent of September NAV."
+  },
+  "cap_pct": {
+   "label": "Quarterly repurchase limit",
+   "show": "5% of NAV",
+   "num": 5,
+   "find": "113,661",
+   "doc": "q",
+   "where": "Share repurchases",
+   "plain": "The most the fund buys back each quarter, measured against the prior quarter's NAV."
+  },
+  "used": {
+   "label": "Share of the quarterly limit used",
+   "calc": "rep/lim",
+   "fmt": "pct0",
+   "plain": "Requests divided by the limit. Below one hundred percent means everyone got paid in full."
+  },
+  "req": {
+   "label": "Q3 requests as a share of NAV",
+   "calc": "cap_pct*rep/lim",
+   "fmt": "num_pct1",
+   "plain": "Requests as a share of the fund, worked out from the limit, which equals five percent of NAV."
+  },
+  "ret": {
+   "label": "Total return in Q3, Class M-I",
+   "show": "1.49%",
+   "num": 1.49,
+   "find": "1.49%",
+   "doc": "q",
+   "where": "Performance",
+   "plain": "Income plus change in value for the quarter."
+  },
+  "ret_inc": {
+   "label": "Income part of the Q3 return",
+   "show": "1.40%",
+   "num": 1.4,
+   "find": "1.40% of income return",
+   "doc": "q",
+   "where": "Performance",
+   "plain": "The part of the return paid out of rent."
+  },
+  "ret_app": {
+   "label": "Appreciation part of the Q3 return",
+   "show": "0.09%",
+   "num": 0.09,
+   "find": "0.09% related to appreciation",
+   "doc": "q",
+   "where": "Performance",
+   "plain": "The part from higher property values."
+  },
+  "ec": {
+   "label": "Exit cap rate",
+   "show": "5.7%",
+   "num": 0.057,
+   "find": "Exit capitalization rate",
+   "doc": "q",
+   "where": "NAV valuation assumptions",
+   "plain": "Yearly property income divided by the assumed sale price. A higher cap rate means a lower value."
+  },
+  "dr": {
+   "label": "Discount rate",
+   "show": "7.3%",
+   "num": 0.073,
+   "find": "Exit capitalization rate",
+   "doc": "q",
+   "where": "NAV valuation assumptions",
+   "plain": "The yearly return a buyer would demand. A higher rate makes future rent worth less today."
+  }
+ },
+ "checks": [
+  [
+   "Five percent of September NAV equals the stated next-quarter limit",
+   "0.05*nav",
+   "lim4",
+   1
+  ],
+  [
+   "Properties by sector add up to the total",
+   "p_ind+p_res+p_hc+p_ret+p_oth",
+   "props",
+   0
+  ],
+  [
+   "Income and appreciation add up to the quarter's return",
+   "ret_inc+ret_app",
+   "ret",
+   0.001
+  ],
+  [
+   "Sector shares of square feet add up to the whole",
+   "s1+s2+s3+s4",
+   "100",
+   0
+  ]
+ ],
+ "headline": "JLL paid every withdrawal request, while the fund's total value slipped this year",
+ "keys": [
+  "nav",
+  "navps",
+  "ret",
+  "rate"
+ ],
+ "happened": [
+  "Investors asked to withdraw {rep}, and the fund paid all of it, using {used} of its {lim} quarterly limit.",
+  "Class M-I shares returned {ret} for the quarter: {ret_inc} from income and {ret_app} from higher property values.",
+  "Total NAV is down {nav_chg} since year end, to {nav}.",
+  "Debt is {lev} of the portfolio, near the low end of the fund's target range."
+ ],
+ "mix_title": "What it owns",
+ "mix_note": "Share of square feet",
+ "mix": [
+  [
+   "Industrial",
+   "s1"
+  ],
+  [
+   "Residential",
+   "s2"
+  ],
+  [
+   "Retail",
+   "s4"
+  ],
+  [
+   "Healthcare",
+   "s3"
+  ]
+ ],
+ "panels": [
+  [
+   "Can investors get out?",
+   "Yes. Every request was paid this quarter. The limit is {cap_pct} a quarter, which works out to {lim4} next quarter."
+  ],
+  [
+   "Is the payout covered?",
+   "The fund pays {div} a share each month, about {rate} a year on NAV. The quarter's return was mostly income, but the filing text used here does not split payouts by source."
+  ],
+  [
+   "How is the value set?",
+   "By forecasting each property's cash flow, using a {dr} discount rate and a {ec} exit cap rate across the portfolio. Debt is {lev} of the portfolio."
+  ]
+ ],
+ "asks": [
+  [
+   "Why is total NAV falling if every request is paid?",
+   "Paying requests means money leaves the fund. Total NAV is down {nav_chg} since year end to {nav}, even though the fund met every request, including {rep} this quarter."
+  ],
+  [
+   "How much of the return comes from income?",
+   "Most of it. The quarter's {ret} return was {ret_inc} income and {ret_app} from property values. The filing text used here does not show what share of payouts came from operating cash flow."
+  ],
+  [
+   "How much of the fund is warehouses?",
+   "Industrial is {s1} of the square footage and residential {s2}. Of the fund's {props} properties, {p_ind} are industrial."
+  ]
+ ],
+ "row": {
+  "ticker": "JLLIPT",
+  "type": "Private REIT",
+  "focus": "Warehouses, apartments and healthcare",
+  "status": "Open",
+  "note": "Paid every request, but total NAV has slipped since year end.",
+  "size": "nav/1e6",
+  "pay": "rate*100",
+  "m": {
+   "size": "{nav} NAV",
+   "navps": "{navps}, Class A",
+   "pay": "About {rate} of NAV",
+   "lev": "{lev} leverage ratio",
+   "exit": "All requests met, {used} of the quarterly limit",
+   "cover": "Quarter's return of {ret}, mostly income",
+   "risk": "Total NAV down {nav_chg} since year end"
+  },
+  "req": {
+   "v": "req",
+   "lim": "cap_pct",
+   "fact": "req"
+  }
+ },
+ "whatif": {
+  "exit": {
+   "cap": 5,
+   "label": "Share of NAV asking to leave this quarter",
+   "max": 15,
+   "start": 8,
+   "step": 0.5,
+   "unit": "%",
+   "note": "The limit is {cap_pct} a quarter. This quarter's requests came to about {req}."
+  }
+ }
+}

@@ -1,94 +1,534 @@
 {
- "key": "arcc", "short": "Ares Capital", "name": "Ares Capital Corporation",
+ "key": "arcc",
+ "short": "Ares Capital",
+ "name": "Ares Capital Corporation",
  "kind": "Private credit lender (a BDC) that trades on Nasdaq as ARCC",
- "asof": "September 30, 2026", "filed": "October 27, 2026",
+ "asof": "September 30, 2026",
+ "filed": "October 27, 2026",
  "docs": {
-  "bs": {"title": "ARCC Form 10-Q, Q3 2026, balance sheet", "url": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R2.htm"},
-  "is": {"title": "ARCC Form 10-Q, Q3 2026, income statement", "url": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R4.htm"},
-  "pr": {"title": "ARCC Q3 2026 earnings release (PR Newswire copy on Finviz)", "url": "https://finviz.com/news/408476/ares-capital-corporation-announces-september-30-2026-financial-results-and-declares-fourth-quarter-2026-dividend-of-048-per-share-dividend-declarations"}
+  "bs": {
+   "title": "ARCC Form 10-Q, Q3 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R2.htm",
+   "kind": "sec"
+  },
+  "is": {
+   "title": "ARCC Form 10-Q, Q3 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R4.htm",
+   "kind": "sec"
+  },
+  "pr": {
+   "title": "ARCC Q3 2026 earnings release (Form 8-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001287750/000162828026067382/arccq3-2026exhibit991.htm",
+   "kind": "sec"
+  }
  },
  "facts": {
-  "nav": {"label": "Net asset value (stockholders' equity)", "show": "$13.9 billion", "num": 13946, "find": "13,946", "doc": "bs", "where": "Balance Sheet, total stockholders' equity", "plain": "What the company owns minus what it owes. This is the investors' slice."},
-  "navps": {"label": "NAV per share", "show": "$19.31", "num": 19.31, "find": "19.31", "doc": "bs", "where": "Balance Sheet", "plain": "NAV divided by shares. ARCC also has a stock price, which can sit above or below this."},
-  "navps_ye": {"label": "NAV per share, December 31, 2025", "show": "$19.94", "num": 19.94, "find": "19.94", "doc": "bs", "where": "Balance Sheet", "plain": "Value of one share at the end of last year."},
-  "nav_chg": {"label": "Drop in NAV per share this year", "calc": "navps/navps_ye-1", "fmt": "pct_abs", "plain": "How much the value of one share has fallen since year end, before counting dividends."},
-  "shares": {"label": "Shares outstanding, millions", "show": "722 million", "num": 722, "find": "722", "doc": "bs", "where": "Balance Sheet", "plain": "Number of shares at quarter end."},
-  "core": {"label": "Core EPS, Q3 2026", "show": "$0.46", "num": 0.46, "find": "0.46", "doc": "pr", "where": "Operating Results table", "plain": "Profit per share leaving out gains and losses on the value of loans. It shows what the lending itself earned."},
-  "core_py": {"label": "Core EPS, Q3 2025", "show": "$0.50", "num": 0.50, "find": "0.50", "doc": "pr", "where": "Operating Results table", "plain": "The same measure a year earlier."},
-  "gaap": {"label": "GAAP earnings per share, Q3 2026", "show": "$0.44", "num": 0.44, "find": "0.44", "doc": "is", "where": "Income Statement", "plain": "Official profit per share, including changes in the value of loans."},
-  "div": {"label": "Quarterly dividend per share", "show": "$0.48", "num": 0.48, "find": "0.48", "doc": "pr", "where": "Operating Results table", "plain": "Cash paid on each share for the quarter. The next dividend was declared at the same amount."},
-  "cover": {"label": "Core EPS as a share of the dividend", "calc": "core/div", "fmt": "pct0", "plain": "Below 100% means the quarter's lending profit did not fully cover the dividend."},
-  "rate": {"label": "Annualized dividend as a share of NAV", "calc": "4*div/navps", "fmt": "pct1", "plain": "Four quarterly dividends divided by NAV per share. The yield on the stock price will be different."},
-  "nii": {"label": "Net investment income, Q3 2026", "show": "$328 million", "num": 328, "find": "328", "doc": "is", "where": "Income Statement", "plain": "Interest and fees collected, minus interest paid, fees and other costs."},
-  "wavg": {"label": "Average shares in the quarter, millions", "show": "720 million", "num": 720, "find": "720", "doc": "is", "where": "Income Statement", "plain": "Used to turn total profit into profit per share."},
-  "niips": {"label": "Net investment income per share", "show": "$0.46", "num": 0.46, "find": "0.46", "doc": "pr", "where": "Operating Results table", "plain": "Net investment income divided by average shares."},
-  "port": {"label": "Investments at fair value", "show": "$29.2 billion", "num": 29212.6, "find": "29,21", "doc": "bs", "where": "Balance Sheet", "plain": "Current estimated value of all loans and stakes."},
-  "cos": {"label": "Portfolio companies", "show": "636", "num": 636, "find": "636", "doc": "pr", "where": "Portfolio Information table", "plain": "How many businesses it lends to or owns part of. More names means one default hurts less."},
-  "na": {"label": "Loans on non-accrual, at cost", "show": "2.4%", "num": 0.024, "find": "2.4%", "doc": "pr", "where": "Portfolio quality discussion", "plain": "Loans where the lender has stopped counting interest because payment is doubtful. The private credit version of bad loans."},
-  "na_ye": {"label": "Loans on non-accrual at cost, December 31, 2025", "show": "1.8%", "num": 0.018, "find": "1.8%", "doc": "pr", "where": "Portfolio quality discussion", "plain": "The same measure at the end of last year."},
-  "grade": {"label": "Average portfolio grade", "show": "3.1", "num": 3.1, "find": "3.1", "doc": "pr", "where": "Portfolio quality discussion", "plain": "Ares scores each investment from 1 to 4, where 4 is least risky and 3 means performing as expected."},
-  "yld": {"label": "Average yield on debt investments, at cost", "show": "10.6%", "num": 0.106, "find": "10.6%", "doc": "pr", "where": "Portfolio Information table", "plain": "The average interest rate its borrowers pay."},
-  "float": {"label": "Floating-rate share of portfolio", "show": "70%", "num": 0.70, "find": "70%", "doc": "pr", "where": "Portfolio Information table", "plain": "Loans whose interest resets with market rates. When rates fall, income falls."},
-  "new": {"label": "New commitments, Q3", "show": "$2.1 billion", "num": 2109, "find": "2,109", "doc": "pr", "where": "Portfolio Activity table", "plain": "New lending agreed in the quarter."},
-  "exit": {"label": "Commitments exited, Q3", "show": "$2.5 billion", "num": 2473, "find": "2,473", "doc": "pr", "where": "Portfolio Activity table", "plain": "Loans repaid or sold in the quarter."},
-  "lev": {"label": "Debt to equity", "show": "1.11x", "num": 1.11, "find": "1.11", "doc": "pr", "where": "Balance sheet table", "plain": "Dollars borrowed for each dollar of investor money. This is not the same formula as the leverage percentage used by the real estate funds."},
-  "prin": {"label": "Debt owed (principal)", "show": "$15.5 billion", "num": 15500, "find": "$15.5 billion", "doc": "pr", "where": "Liquidity and Capital Resources", "plain": "The face amount the company has to repay. The balance sheet shows a slightly lower accounting value."},
-  "liq": {"label": "Available borrowings", "show": "$6.9 billion", "num": 6.9, "find": "$6.9 billion", "doc": "pr", "where": "Liquidity and Capital Resources", "plain": "Credit it can still draw, subject to limits in its loan agreements."},
-  "m1": {"label": "First lien loans", "show": "58%", "num": 58, "find": "58", "doc": "pr", "where": "Asset class table", "plain": "First in line to be repaid if a borrower fails. The safest type here."},
-  "m2": {"label": "Second lien loans", "show": "4%", "num": 4, "find": "4", "doc": "pr", "where": "Asset class table", "plain": "Second in line to be repaid."},
-  "x1": {"label": "Senior direct lending certificates", "show": "4%", "num": 4, "find": "Subordinated certificates", "doc": "pr", "where": "Asset class table", "plain": "A stake in a joint lending program."},
-  "x2": {"label": "Senior subordinated loans", "show": "7%", "num": 7, "find": "Senior subordinated loans", "doc": "pr", "where": "Asset class table", "plain": "Repaid after the lien loans, so they pay a higher rate."},
-  "x3": {"label": "Preferred equity", "show": "8%", "num": 8, "find": "Preferred equity", "doc": "pr", "where": "Asset class table", "plain": "Sits between debt and ordinary ownership."},
-  "m3": {"label": "Ivy Hill Asset Management", "show": "10%", "num": 10, "find": "Ivy Hill Asset Management", "doc": "pr", "where": "Asset class table", "plain": "A loan manager that Ares Capital owns."},
-  "x4": {"label": "Other equity", "show": "9%", "num": 9, "find": "Other equity", "doc": "pr", "where": "Asset class table", "plain": "Ownership stakes in companies."},
-  "m4": {"label": "Subordinated debt and certificates", "calc": "x1+x2", "fmt": "int_pct", "plain": "The two lower-ranked debt lines added together."},
-  "m5": {"label": "Preferred and other equity", "calc": "x3+x4", "fmt": "int_pct", "plain": "The two ownership lines added together."},
-  "own": {"label": "Total assets", "show": "$30.6 billion", "num": 30596, "find": "30,596", "doc": "bs", "where": "Balance Sheet", "plain": "Everything the company owns."},
-  "owe": {"label": "Debt on the balance sheet", "show": "$15.1 billion", "num": 15124, "find": "15,124", "doc": "bs", "where": "Balance Sheet", "plain": "Borrowed money at its accounting value."},
-  "tl": {"label": "Total liabilities", "show": "$16.65 billion", "num": 16650, "find": "16,650", "doc": "bs", "where": "Balance Sheet", "plain": "Everything the company owes."},
-  "oth": {"label": "Other liabilities", "calc": "tl-owe", "fmt": "m_bn", "plain": "Fees, trades not yet settled and other bills."},
-  "rl_pr": {"label": "Net realized losses in the earnings release", "show": "$52 million", "num": 52, "find": "(52)", "doc": "pr", "where": "Operating Results table", "plain": "Losses locked in by selling or restructuring, including early debt repayment."},
-  "rl_is": {"label": "Net realized losses in the 10-Q", "show": "$50 million", "num": 50, "find": "(50)", "doc": "is", "where": "Income Statement", "plain": "Losses locked in by selling or restructuring investments."},
-  "rl_ext": {"label": "Loss on early debt repayment", "show": "$2 million", "num": 2, "find": "extinguishment of debt", "doc": "is", "where": "Income Statement", "plain": "Cost of retiring its own debt early. The 10-Q lists it on a separate line."}
+  "nav": {
+   "label": "Net asset value (stockholders' equity)",
+   "show": "$13.9 billion",
+   "num": 13946,
+   "find": "13,946",
+   "doc": "bs",
+   "where": "Balance Sheet, total stockholders' equity",
+   "plain": "What the company owns minus what it owes. This is the investors' slice."
+  },
+  "navps": {
+   "label": "NAV per share",
+   "show": "$19.31",
+   "num": 19.31,
+   "find": "19.31",
+   "doc": "bs",
+   "where": "Balance Sheet",
+   "plain": "NAV divided by shares. ARCC also has a stock price, which can sit above or below this."
+  },
+  "navps_ye": {
+   "label": "NAV per share, December 31, 2025",
+   "show": "$19.94",
+   "num": 19.94,
+   "find": "19.94",
+   "doc": "bs",
+   "where": "Balance Sheet",
+   "plain": "Value of one share at the end of last year."
+  },
+  "nav_chg": {
+   "label": "Drop in NAV per share this year",
+   "calc": "navps/navps_ye-1",
+   "fmt": "pct_abs",
+   "plain": "How much the value of one share has fallen since year end, before counting dividends."
+  },
+  "shares": {
+   "label": "Shares outstanding, millions",
+   "show": "722 million",
+   "num": 722,
+   "find": "722",
+   "doc": "bs",
+   "where": "Balance Sheet",
+   "plain": "Number of shares at quarter end."
+  },
+  "core": {
+   "label": "Core EPS, Q3 2026",
+   "show": "$0.46",
+   "num": 0.46,
+   "find": "Core EPS",
+   "doc": "pr",
+   "where": "Operating Results table",
+   "plain": "Profit per share leaving out gains and losses on the value of loans. It shows what the lending itself earned."
+  },
+  "core_py": {
+   "label": "Core EPS, Q3 2025",
+   "show": "$0.50",
+   "num": 0.5,
+   "find": "Core EPS",
+   "doc": "pr",
+   "where": "Operating Results table",
+   "plain": "The same measure a year earlier."
+  },
+  "gaap": {
+   "label": "GAAP earnings per share, Q3 2026",
+   "show": "$0.44",
+   "num": 0.44,
+   "find": "0.44",
+   "doc": "is",
+   "where": "Income Statement",
+   "plain": "Official profit per share, including changes in the value of loans."
+  },
+  "div": {
+   "label": "Quarterly dividend per share",
+   "show": "$0.48",
+   "num": 0.48,
+   "find": "Dividends declared and payable",
+   "doc": "pr",
+   "where": "Operating Results table",
+   "plain": "Cash paid on each share for the quarter. The next dividend was declared at the same amount."
+  },
+  "cover": {
+   "label": "Core EPS as a share of the dividend",
+   "calc": "core/div",
+   "fmt": "pct0",
+   "plain": "Below 100% means the quarter's lending profit did not fully cover the dividend."
+  },
+  "rate": {
+   "label": "Annualized dividend as a share of NAV",
+   "calc": "4*div/navps",
+   "fmt": "pct1",
+   "plain": "Four quarterly dividends divided by NAV per share. The yield on the stock price will be different."
+  },
+  "nii": {
+   "label": "Net investment income, Q3 2026",
+   "show": "$328 million",
+   "num": 328,
+   "find": "328",
+   "doc": "is",
+   "where": "Income Statement",
+   "plain": "Interest and fees collected, minus interest paid, fees and other costs."
+  },
+  "wavg": {
+   "label": "Average shares in the quarter, millions",
+   "show": "720 million",
+   "num": 720,
+   "find": "720",
+   "doc": "is",
+   "where": "Income Statement",
+   "plain": "Used to turn total profit into profit per share."
+  },
+  "niips": {
+   "label": "Net investment income per share",
+   "show": "$0.46",
+   "num": 0.46,
+   "find": "Net investment income",
+   "doc": "pr",
+   "where": "Operating Results table",
+   "plain": "Net investment income divided by average shares."
+  },
+  "port": {
+   "label": "Investments at fair value",
+   "show": "$29.2 billion",
+   "num": 29212.6,
+   "find": "29,21",
+   "doc": "bs",
+   "where": "Balance Sheet",
+   "plain": "Current estimated value of all loans and stakes."
+  },
+  "cos": {
+   "label": "Portfolio companies",
+   "show": "636",
+   "num": 636,
+   "find": "Number of portfolio company investments",
+   "doc": "pr",
+   "where": "Portfolio Information table",
+   "plain": "How many businesses it lends to or owns part of. More names means one default hurts less."
+  },
+  "na": {
+   "label": "Loans on non-accrual, at cost",
+   "show": "2.4%",
+   "num": 0.024,
+   "find": "represented 2.4% of the total investments at amortized cost",
+   "doc": "pr",
+   "where": "Portfolio quality discussion",
+   "plain": "Loans where the lender has stopped counting interest because payment is doubtful. The private credit version of bad loans."
+  },
+  "na_ye": {
+   "label": "Loans on non-accrual at cost, December 31, 2025",
+   "show": "1.8%",
+   "num": 0.018,
+   "find": "represented 2.4% of the total investments at amortized cost",
+   "doc": "pr",
+   "where": "Portfolio quality discussion",
+   "plain": "The same measure at the end of last year."
+  },
+  "grade": {
+   "label": "Average portfolio grade",
+   "show": "3.1",
+   "num": 3.1,
+   "find": "weighted average grade of the portfolio at fair value was 3.1",
+   "doc": "pr",
+   "where": "Portfolio quality discussion",
+   "plain": "Ares scores each investment from 1 to 4, where 4 is least risky and 3 means performing as expected."
+  },
+  "yld": {
+   "label": "Average yield on debt investments, at cost",
+   "show": "10.6%",
+   "num": 0.106,
+   "find": "At amortized cost",
+   "doc": "pr",
+   "where": "Portfolio Information table",
+   "plain": "The average interest rate its borrowers pay."
+  },
+  "float": {
+   "label": "Floating-rate share of portfolio",
+   "show": "70%",
+   "num": 0.7,
+   "find": "Percentage of floating rate securities",
+   "doc": "pr",
+   "where": "Portfolio Information table",
+   "plain": "Loans whose interest resets with market rates. When rates fall, income falls."
+  },
+  "new": {
+   "label": "New commitments, Q3",
+   "show": "$2.1 billion",
+   "num": 2109,
+   "find": "Gross commitments",
+   "doc": "pr",
+   "where": "Portfolio Activity table",
+   "plain": "New lending agreed in the quarter."
+  },
+  "exit": {
+   "label": "Commitments exited, Q3",
+   "show": "$2.5 billion",
+   "num": 2473,
+   "find": "Exits of commitments",
+   "doc": "pr",
+   "where": "Portfolio Activity table",
+   "plain": "Loans repaid or sold in the quarter."
+  },
+  "lev": {
+   "label": "Debt to equity",
+   "show": "1.11x",
+   "num": 1.11,
+   "find": "Debt/equity ratio",
+   "doc": "pr",
+   "where": "Balance sheet table",
+   "plain": "Dollars borrowed for each dollar of investor money. This is not the same formula as the leverage percentage used by the real estate funds."
+  },
+  "prin": {
+   "label": "Debt owed (principal)",
+   "show": "$15.5 billion",
+   "num": 15500,
+   "find": "in total aggregate principal amount of debt outstanding",
+   "doc": "pr",
+   "where": "Liquidity and Capital Resources",
+   "plain": "The face amount the company has to repay. The balance sheet shows a slightly lower accounting value."
+  },
+  "liq": {
+   "label": "Available borrowings",
+   "show": "$6.9 billion",
+   "num": 6.9,
+   "find": "available for additional borrowings",
+   "doc": "pr",
+   "where": "Liquidity and Capital Resources",
+   "plain": "Credit it can still draw, subject to limits in its loan agreements."
+  },
+  "m1": {
+   "label": "First lien loans",
+   "show": "58%",
+   "num": 58,
+   "find": "First lien senior secured loans",
+   "doc": "pr",
+   "where": "Asset class table",
+   "plain": "First in line to be repaid if a borrower fails. The safest type here."
+  },
+  "m2": {
+   "label": "Second lien loans",
+   "show": "4%",
+   "num": 4,
+   "find": "Second lien senior secured loans",
+   "doc": "pr",
+   "where": "Asset class table",
+   "plain": "Second in line to be repaid."
+  },
+  "x1": {
+   "label": "Senior direct lending certificates",
+   "show": "4%",
+   "num": 4,
+   "find": "Subordinated certificates of the SDLP",
+   "doc": "pr",
+   "where": "Asset class table",
+   "plain": "A stake in a joint lending program."
+  },
+  "x2": {
+   "label": "Senior subordinated loans",
+   "show": "7%",
+   "num": 7,
+   "find": "Senior subordinated loans",
+   "doc": "pr",
+   "where": "Asset class table",
+   "plain": "Repaid after the lien loans, so they pay a higher rate."
+  },
+  "x3": {
+   "label": "Preferred equity",
+   "show": "8%",
+   "num": 8,
+   "find": "Preferred equity",
+   "doc": "pr",
+   "where": "Asset class table",
+   "plain": "Sits between debt and ordinary ownership."
+  },
+  "m3": {
+   "label": "Ivy Hill Asset Management",
+   "show": "10%",
+   "num": 10,
+   "find": "Ivy Hill Asset Management",
+   "doc": "pr",
+   "where": "Asset class table",
+   "plain": "A loan manager that Ares Capital owns."
+  },
+  "x4": {
+   "label": "Other equity",
+   "show": "9%",
+   "num": 9,
+   "find": "Other equity",
+   "doc": "pr",
+   "where": "Asset class table",
+   "plain": "Ownership stakes in companies."
+  },
+  "m4": {
+   "label": "Subordinated debt and certificates",
+   "calc": "x1+x2",
+   "fmt": "int_pct",
+   "plain": "The two lower-ranked debt lines added together."
+  },
+  "m5": {
+   "label": "Preferred and other equity",
+   "calc": "x3+x4",
+   "fmt": "int_pct",
+   "plain": "The two ownership lines added together."
+  },
+  "own": {
+   "label": "Total assets",
+   "show": "$30.6 billion",
+   "num": 30596,
+   "find": "30,596",
+   "doc": "bs",
+   "where": "Balance Sheet",
+   "plain": "Everything the company owns."
+  },
+  "owe": {
+   "label": "Debt on the balance sheet",
+   "show": "$15.1 billion",
+   "num": 15124,
+   "find": "15,124",
+   "doc": "bs",
+   "where": "Balance Sheet",
+   "plain": "Borrowed money at its accounting value."
+  },
+  "tl": {
+   "label": "Total liabilities",
+   "show": "$16.65 billion",
+   "num": 16650,
+   "find": "16,650",
+   "doc": "bs",
+   "where": "Balance Sheet",
+   "plain": "Everything the company owes."
+  },
+  "oth": {
+   "label": "Other liabilities",
+   "calc": "tl-owe",
+   "fmt": "m_bn",
+   "plain": "Fees, trades not yet settled and other bills."
+  },
+  "rl_pr": {
+   "label": "Net realized losses in the earnings release",
+   "show": "$52 million",
+   "num": 52,
+   "find": "Net realized gains (losses)",
+   "doc": "pr",
+   "where": "Operating Results table",
+   "plain": "Losses locked in by selling or restructuring, including early debt repayment."
+  },
+  "rl_is": {
+   "label": "Net realized losses in the 10-Q",
+   "show": "$50 million",
+   "num": 50,
+   "find": "(50)",
+   "doc": "is",
+   "where": "Income Statement",
+   "plain": "Losses locked in by selling or restructuring investments."
+  },
+  "rl_ext": {
+   "label": "Loss on early debt repayment",
+   "show": "$2 million",
+   "num": 2,
+   "find": "extinguishment of debt",
+   "doc": "is",
+   "where": "Income Statement",
+   "plain": "Cost of retiring its own debt early. The 10-Q lists it on a separate line."
+  }
  },
  "checks": [
-  ["Assets minus liabilities equals stockholders' equity", "own-tl", "nav", 0],
-  ["Equity divided by shares matches NAV per share", "nav/shares", "navps", 0.02],
-  ["Debt principal divided by equity matches the stated ratio", "prin/nav", "lev", 0.005],
-  ["Net investment income divided by average shares matches the per-share figure", "nii/wavg", "niips", 0.005],
-  ["The seven asset types add up to the whole portfolio", "m1+m2+x1+x2+x3+m3+x4", "100", 0],
-  ["Realized losses in the 10-Q and the release agree once early debt repayment is added", "rl_is+rl_ext", "rl_pr", 0]
+  [
+   "Assets minus liabilities equals stockholders' equity",
+   "own-tl",
+   "nav",
+   0
+  ],
+  [
+   "Equity divided by shares matches NAV per share",
+   "nav/shares",
+   "navps",
+   0.02
+  ],
+  [
+   "Debt principal divided by equity matches the stated ratio",
+   "prin/nav",
+   "lev",
+   0.005
+  ],
+  [
+   "Net investment income divided by average shares matches the per-share figure",
+   "nii/wavg",
+   "niips",
+   0.005
+  ],
+  [
+   "The seven asset types add up to the whole portfolio",
+   "m1+m2+x1+x2+x3+m3+x4",
+   "100",
+   0
+  ],
+  [
+   "Realized losses in the 10-Q and the release agree once early debt repayment is added",
+   "rl_is+rl_ext",
+   "rl_pr",
+   0
+  ]
  ],
  "headline": "Ares Capital earned slightly less than its dividend, and more of its loans are in doubt",
- "keys": ["nav", "navps", "core", "div"],
+ "keys": [
+  "nav",
+  "navps",
+  "core",
+  "div"
+ ],
  "happened": [
   "Core EPS was {core}, down from {core_py} a year ago and below the {div} dividend.",
   "NAV per share is down {nav_chg} since year end, from {navps_ye} to {navps}.",
   "Loans on non-accrual rose to {na} of the portfolio at cost, from {na_ye} at year end.",
   "It agreed to {new} of new lending and exited {exit}. In October it signed a deal to buy MidCap Financial Investment Corporation."
  ],
- "mix_title": "What it lends and owns", "mix_note": "Share of fair value",
- "mix": [["First lien loans", "m1"], ["Preferred and other equity", "m5"], ["Subordinated debt", "m4"], ["Ivy Hill, its loan manager", "m3"], ["Second lien loans", "m2"]],
- "build": [["What it owns", "own"], ["Owed to lenders", "owe"], ["Other liabilities", "oth"], ["Left for investors", "nav"]],
+ "mix_title": "What it lends and owns",
+ "mix_note": "Share of fair value",
+ "mix": [
+  [
+   "First lien loans",
+   "m1"
+  ],
+  [
+   "Preferred and other equity",
+   "m5"
+  ],
+  [
+   "Subordinated debt",
+   "m4"
+  ],
+  [
+   "Ivy Hill, its loan manager",
+   "m3"
+  ],
+  [
+   "Second lien loans",
+   "m2"
+  ]
+ ],
+ "build": [
+  [
+   "What it owns",
+   "own"
+  ],
+  [
+   "Owed to lenders",
+   "owe"
+  ],
+  [
+   "Other liabilities",
+   "oth"
+  ],
+  [
+   "Left for investors",
+   "nav"
+  ]
+ ],
  "panels": [
-  ["Can investors get out?", "Yes, any trading day, by selling the stock. The catch is that the market price can be below NAV. The company had about {liq} of unused borrowings."],
-  ["Is the payout covered?", "Just short. Core EPS covered {cover} of the dividend this quarter. At {float} floating rate, income falls when market rates fall."],
-  ["How risky are the loans?", "It holds {cos} companies with an average grade of {grade}, about as expected. Borrowers pay {yld} on average. Debt to equity is {lev}."]
+  [
+   "Can investors get out?",
+   "Yes, any trading day, by selling the stock. The catch is that the market price can be below NAV. The company had about {liq} of unused borrowings."
+  ],
+  [
+   "Is the payout covered?",
+   "Just short. Core EPS covered {cover} of the dividend this quarter. At {float} floating rate, income falls when market rates fall."
+  ],
+  [
+   "How risky are the loans?",
+   "It holds {cos} companies with an average grade of {grade}, about as expected. Borrowers pay {yld} on average. Debt to equity is {lev}."
+  ]
  ],
  "asks": [
   [
-    "Is the dividend safe if core earnings stay below it?",
-    "Core EPS of {core} covered {cover} of the {div} dividend, so it was slightly short this quarter. One quarter is not a trend, but core EPS was {core_py} a year ago. The board has declared the next dividend at the same amount."
+   "Is the dividend safe if core earnings stay below it?",
+   "Core EPS of {core} covered {cover} of the {div} dividend, so it was slightly short this quarter. One quarter is not a trend, but core EPS was {core_py} a year ago. The board has declared the next dividend at the same amount."
   ],
   [
-    "Are rising non-accruals the start of a trend?",
-    "It is too early to say. Loans on non-accrual rose to {na} of the portfolio at cost from {na_ye} at year end. The average grade stayed at {grade}, which means performing about as expected. Spreading money across {cos} companies limits the damage from any one of them."
+   "Are rising non-accruals the start of a trend?",
+   "It is too early to say. Loans on non-accrual rose to {na} of the portfolio at cost from {na_ye} at year end. The average grade stayed at {grade}, which means performing about as expected. Spreading money across {cos} companies limits the damage from any one of them."
   ],
   [
-    "What does buying MidCap do for shareholders?",
-    "It would add scale by combining two lenders. The deal was signed in October and had not closed in the filing used here. That source gives no price or share count on this page, so the effect on each share is not something it can state."
+   "What does buying MidCap do for shareholders?",
+   "It would add scale by combining two lenders. The deal was signed in October and had not closed in the filing used here. That source gives no price or share count on this page, so the effect on each share is not something it can state."
   ]
-],
- "whatif": {"kind": "loss", "value": "port"},
- "compare": {"type": "Private credit, listed", "exit": "Open. Sell on Nasdaq at the market price", "cover": "{cover} from core EPS, one quarter", "debt": "{lev} debt to equity", "pay": "{rate}", "watch": "Non-accruals up to {na} from {na_ye}"}
+ ],
+ "whatif": {
+  "unit": 1,
+  "value": "port",
+  "own": "own",
+  "loss": {
+   "na": "na"
+  }
+ },
+ "row": {
+  "ticker": "ARCC",
+  "type": "Listed private credit",
+  "focus": "Loans to mid-size companies",
+  "status": "Listed",
+  "note": "Core earnings fell just short of the dividend and non-accruals rose.",
+  "size": "nav/1e3",
+  "pay": "rate*100",
+  "m": {
+   "size": "{nav} net assets",
+   "navps": "{navps}",
+   "pay": "{rate} of NAV",
+   "lev": "{lev} debt to equity",
+   "exit": "Sell on Nasdaq at the market price",
+   "cover": "Core EPS of {core} against a {div} dividend",
+   "risk": "Non-accruals {na} at cost"
+  }
+ }
 }

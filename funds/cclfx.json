@@ -1,0 +1,248 @@
+{
+ "key": "cclfx",
+ "short": "CCLFX",
+ "name": "Cliffwater Corporate Lending Fund",
+ "kind": "Private credit interval fund sold through financial advisors",
+ "asof": "September 30, 2026",
+ "filed": "December 2026",
+ "docs": {
+  "r": {
+   "title": "CCLFX Form N-CSRS semi-annual report, period ended September 30, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001735964/000121390026127219/ea0312501-01_ncsrs.htm",
+   "kind": "sec"
+  },
+  "o": {
+   "title": "CCLFX Form N-23C3A repurchase offer, October 29, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001735964/000121390026113636/ea0309849-01_n23c3a.htm",
+   "kind": "sec"
+  },
+  "fs": {
+   "title": "Cliffwater fact sheet, February 2026",
+   "url": "https://missionwealth.com/wp-content/uploads/2026/03/CCLFX-Fact-Page-Feb-2026.pdf",
+   "kind": "company"
+  },
+  "n": {
+   "title": "Stock Analysis, citing Bloomberg, December 2026",
+   "url": "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/",
+   "kind": "news"
+  }
+ },
+ "facts": {
+  "nav": {
+   "label": "Net assets",
+   "show": "$30.0 billion",
+   "num": 30.0,
+   "find": "net assets decreased from $31.5 billion",
+   "doc": "r",
+   "where": "Letter to Shareholders",
+   "plain": "What the fund owns minus what it owes. This is the investors' slice."
+  },
+  "nav_py": {
+   "label": "Net assets, September 30, 2025",
+   "show": "$31.5 billion",
+   "num": 31.5,
+   "find": "net assets decreased from $31.5 billion",
+   "doc": "r",
+   "where": "Letter to Shareholders",
+   "plain": "Net assets a year earlier."
+  },
+  "nav_chg": {
+   "label": "Drop in net assets over the year",
+   "calc": "1-nav/nav_py",
+   "fmt": "pct1",
+   "plain": "How much the investors' slice shrank in twelve months."
+  },
+  "navps": {
+   "label": "NAV per share, October 26, 2026",
+   "show": "$10.19",
+   "num": 10.19,
+   "find": "$10.19",
+   "doc": "o",
+   "where": "Repurchase offer, net asset value",
+   "plain": "Value of one share. Interval funds have no stock price, so this is the price for buying and selling."
+  },
+  "itd": {
+   "label": "Annualized return since inception",
+   "show": "9.17%",
+   "num": 0.0917,
+   "find": "net annualized return of 9.17%",
+   "doc": "r",
+   "where": "Letter to Shareholders",
+   "plain": "The average yearly return since the fund began in June of its first year, after fees."
+  },
+  "sd": {
+   "label": "Annualized volatility since inception",
+   "show": "1.66%",
+   "num": 0.0166,
+   "find": "annualized standard deviation of 1.66%",
+   "doc": "r",
+   "where": "Letter to Shareholders",
+   "plain": "How much returns swing around. Low means steady, partly because private loans are valued infrequently."
+  },
+  "loss": {
+   "label": "Average yearly realized loss since inception",
+   "show": "0.08%",
+   "num": 0.0008,
+   "find": "low -0.08% annual realized loss rate",
+   "doc": "r",
+   "where": "Letter to Shareholders",
+   "plain": "Money actually lost on loans each year, as a share of the fund."
+  },
+  "ss": {
+   "label": "Senior secured loans, share of net assets",
+   "show": "73.8%",
+   "num": 73.8,
+   "find": "Senior Secured Loans — 73.8%",
+   "doc": "r",
+   "where": "Schedule of Investments",
+   "plain": "Loans backed by the borrower's assets and repaid first."
+  },
+  "ss_o": {
+   "label": "Everything else, share of net assets",
+   "calc": "100-ss",
+   "fmt": "num_pct1",
+   "plain": "Everything that is not a senior secured loan, including other credit funds and cash."
+  },
+  "offer": {
+   "label": "Quarterly repurchase offer",
+   "show": "5%",
+   "num": 5,
+   "find": "up to five percent (5%)",
+   "doc": "o",
+   "where": "Repurchase offer",
+   "plain": "The fund must offer to buy back at least this much each quarter."
+  },
+  "extra": {
+   "label": "Optional extra repurchase",
+   "show": "2%",
+   "num": 2,
+   "find": "additional two percent (2%)",
+   "doc": "o",
+   "where": "Repurchase offer",
+   "plain": "The fund may buy back this much more if requests run high, but doesn't have to."
+  },
+  "small": {
+   "label": "Small holdings accepted in full",
+   "show": "under $2,500",
+   "num": 2500,
+   "find": "$2,500",
+   "doc": "o",
+   "where": "Repurchase offer",
+   "plain": "Investors with tiny holdings who tender everything may skip the proration."
+  },
+  "req": {
+   "label": "Withdrawal requests, Q4",
+   "show": "about 15%",
+   "num": 15,
+   "find": "15% Want Out",
+   "doc": "n",
+   "where": "News report citing Bloomberg",
+   "plain": "How much of the fund investors asked to take out in the fourth-quarter offer."
+  },
+  "sp": {
+   "label": "S&P credit rating, after a cut",
+   "show": "A-",
+   "num": 0,
+   "find": "A-",
+   "doc": "n",
+   "where": "News report citing Bloomberg",
+   "plain": "S&P lowered the fund's rating one notch, citing higher leverage."
+  },
+  "rate": {
+   "label": "Distribution rate, February 2026",
+   "show": "9.5%",
+   "num": 0.095,
+   "find": "Distribution Rate",
+   "doc": "fs",
+   "where": "Fact sheet",
+   "plain": "A year of payouts as a share of NAV, as of February."
+  }
+ },
+ "checks": [],
+ "headline": "Cliffwater's interval fund faced withdrawal requests about three times its quarterly offer",
+ "keys": [
+  "nav",
+  "navps",
+  "rate",
+  "req"
+ ],
+ "happened": [
+  "About {req} of shares were tendered in the fourth-quarter offer, against an offer of {offer}, according to a Bloomberg report.",
+  "Net assets fell {nav_chg} over the year to {nav}.",
+  "S&P cut the fund's credit rating to {sp}, citing higher leverage.",
+  "Since inception, the fund has returned {itd} a year, with realized loan losses of about {loss} a year."
+ ],
+ "mix_title": "What it holds",
+ "mix_note": "Share of net assets",
+ "mix": [
+  [
+   "Senior secured loans",
+   "ss"
+  ],
+  [
+   "Everything else",
+   "ss_o"
+  ]
+ ],
+ "panels": [
+  [
+   "Can investors get out?",
+   "Quarterly, and only in part when demand is high. The fund must offer to buy back at least {offer} each quarter and may add {extra}. Requests ran about {req}."
+  ],
+  [
+   "Is the payout covered?",
+   "The distribution rate was {rate} in a February fact sheet. The figures used here do not include income per share, so coverage is not calculated."
+  ],
+  [
+   "How risky are the loans?",
+   "Senior secured loans are {ss} of net assets. Realized losses have averaged {loss} a year since inception, with returns of {itd} a year."
+  ]
+ ],
+ "asks": [
+  [
+   "What is an interval fund?",
+   "A fund that doesn't trade on an exchange and must offer to buy back at least {offer} of shares each quarter at NAV, with the option to add {extra}. When requests run higher, everyone is paid the same share of their request."
+  ],
+  [
+   "Why are so many investors asking to leave?",
+   "The figures used here don't give a reason. Requests ran about {req}, and S&P cited higher leverage when it cut the rating to {sp}."
+  ],
+  [
+   "Has it lost money on loans?",
+   "Very little so far. Realized losses have averaged {loss} a year since inception, and returns have averaged {itd} a year."
+  ]
+ ],
+ "row": {
+  "ticker": "CCLFX",
+  "type": "Interval fund",
+  "focus": "Corporate loans across many managers",
+  "status": "Capped",
+  "note": "Requests ran about three times the quarterly offer, and S&P cut its rating.",
+  "size": "nav",
+  "pay": "rate*100",
+  "m": {
+   "size": "{nav} net assets",
+   "navps": "{navps}, October",
+   "pay": "{rate} distribution rate, February",
+   "exit": "About {req} asked to leave, offer {offer}",
+   "cover": "Returned {itd} a year since inception",
+   "risk": "S&P rating cut to {sp}"
+  },
+  "req": {
+   "v": "req",
+   "lim": "offer",
+   "fact": "req"
+  }
+ },
+ "whatif": {
+  "exit": {
+   "cap": 5,
+   "label": "Share of shares asking to leave this quarter",
+   "max": 25,
+   "start": 15,
+   "step": 0.5,
+   "unit": "%",
+   "note": "The fund offers {offer} each quarter and may add {extra}. Requests ran about {req}."
+  }
+ }
+}

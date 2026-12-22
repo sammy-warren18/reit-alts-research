@@ -1,93 +1,554 @@
 {
- "key": "breit", "short": "BREIT", "name": "Blackstone Real Estate Income Trust",
+ "key": "breit",
+ "short": "BREIT",
+ "name": "Blackstone Real Estate Income Trust",
  "kind": "Real estate fund sold through financial advisors, not listed on an exchange",
- "asof": "September 30, 2026", "filed": "November 6, 2026",
+ "asof": "September 30, 2026",
+ "filed": "November 6, 2026",
  "docs": {
-  "q": {"title": "BREIT Form 10-Q, Q3 2026", "url": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm"}
+  "q": {
+   "title": "BREIT Form 10-Q, Q3 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm",
+   "kind": "sec"
+  }
  },
  "facts": {
-  "nav": {"label": "Net asset value", "show": "$57.7 billion", "num": 57742125, "find": "57,742,125", "doc": "q", "where": "Components of NAV table", "plain": "What the fund owns minus what it owes. This is the investors' slice."},
-  "navps": {"label": "NAV per share, Class I", "show": "$14.65", "num": 14.6488, "find": "14.6488", "doc": "q", "where": "NAV per share by class table", "plain": "NAV divided by shares. BREIT has no stock price, so this is the price investors buy and sell at."},
-  "ytd": {"label": "Total return this year, Class I", "show": "7.3%", "num": 0.073, "find": "7.3%", "doc": "q", "where": "Q3 2026 Highlights", "plain": "Change in NAV per share plus distributions paid, January through September, before any upfront sales commission."},
-  "itd": {"label": "Annualized return since inception, Class I", "show": "9.3%", "num": 0.093, "find": "9.3%", "doc": "q", "where": "Q3 2026 Highlights", "plain": "The average yearly return since the fund began, before any upfront sales commission."},
-  "rate": {"label": "Annualized distribution rate, Class I", "show": "4.6%", "num": 0.046, "find": "4.6%", "doc": "q", "where": "Q3 2026 Highlights", "plain": "A year of payouts as a share of NAV. Think of it as the fund's yield."},
-  "lev": {"label": "Leverage ratio", "show": "43%", "num": 0.43, "find": "moderately leveraged", "doc": "q", "where": "Liquidity and Capital Resources", "plain": "How much of the portfolio is paid for with borrowed money. Higher means gains and losses both hit investors harder."},
-  "liq": {"label": "Available liquidity, November 5, 2026", "show": "$8.4 billion", "num": 8.4, "find": "$8.4 billion", "doc": "q", "where": "Liquidity and Capital Resources", "plain": "Cash plus credit lines the fund can draw right away. This is what pays investors who leave."},
-  "imp": {"label": "Impairments in Q3", "show": "$496.7 million", "num": 496681, "find": "496,681", "doc": "q", "where": "Statement of Operations", "plain": "An accounting write-down when a property is no longer expected to earn back its book value."},
-  "imp_cf": {"label": "Impairments from lower cash flow assumptions", "show": "$453.7 million", "num": 453.7, "find": "$453.7 million", "doc": "q", "where": "Results of Operations, Impairment of Investments in Real Estate", "plain": "The part written down because the fund changed its forecast of the cash these properties will produce."},
-  "imp_hfs": {"label": "Impairments on properties held for sale", "show": "$43.0 million", "num": 43.0, "find": "$43.0 million", "doc": "q", "where": "Results of Operations, Impairment of Investments in Real Estate", "plain": "The part written down because the expected sale price, after costs, was below book value."},
-  "loss": {"label": "Net loss to stockholders, Q3", "show": "$160.9 million", "num": 160890, "find": "160,890", "doc": "q", "where": "Statement of Operations", "plain": "The accounting loss after depreciation and write-downs. Real estate funds often show one even while collecting cash."},
-  "qts": {"label": "Invested in QTS data center projects, Q3", "show": "$3.4 billion", "num": 3.4, "find": "$3.4 billion", "doc": "q", "where": "Q3 2026 Highlights", "plain": "New money, at BREIT's share, put into data centers being built by QTS. The filing says they are fully leased in advance."},
-  "affo": {"label": "AFFO, Q3 2026", "show": "$232.5 million", "num": 232544, "find": "232,544", "doc": "q", "where": "FFO, AFFO and FAD reconciliation", "plain": "Adjusted funds from operations: a cash-style profit that removes depreciation, write-downs and other one-offs."},
-  "affo_py": {"label": "AFFO, Q3 2025", "show": "$279.4 million", "num": 279377, "find": "279,377", "doc": "q", "where": "FFO, AFFO and FAD reconciliation", "plain": "The same cash-style profit a year earlier."},
-  "affo_chg": {"label": "Change in AFFO from a year ago", "calc": "affo/affo_py-1", "fmt": "pct_abs", "plain": "How much cash-style profit fell compared with the same quarter last year."},
-  "dist": {"label": "Net distributions declared, Q3", "show": "$609.4 million", "num": 609.4, "find": "$609.4 million", "doc": "q", "where": "Q3 2026 Highlights", "plain": "Payouts promised to investors for the quarter."},
-  "cover": {"label": "Distributions funded by operating cash flow, nine months", "show": "98%", "num": 0.98, "find": "1,767,167", "doc": "q", "where": "Distributions table, sources", "plain": "The share of payouts covered by cash the business produced, as opposed to borrowing or new investors' money."},
-  "ocf": {"label": "Operating cash flow used for distributions, nine months", "show": "$1.77 billion", "num": 1767167, "find": "1,767,167", "doc": "q", "where": "Distributions table, sources", "plain": "Dollar amount behind the coverage percentage."},
-  "dist9": {"label": "Total distributions, nine months", "show": "$1.80 billion", "num": 1797976, "find": "1,797,976", "doc": "q", "where": "Distributions table", "plain": "All payouts for January through September, whether taken in cash or reinvested."},
-  "rep": {"label": "Shares repurchased in Q3", "show": "56.1 million", "num": 56053091, "find": "56,053,091", "doc": "q", "where": "Share Repurchases table", "plain": "Shares the fund bought back from investors who wanted out."},
-  "rep_pct": {"label": "Repurchases as a share of NAV, Q3", "show": "1.6%", "num": 0.016, "find": "56,053,091", "doc": "q", "where": "Share Repurchases table", "plain": "How much of the fund left in the quarter. Compare it with the quarterly cap."},
-  "rep_jul": {"label": "Shares repurchased, July", "show": "21.1 million", "num": 21090476, "find": "21,090,476", "doc": "q", "where": "Share Repurchases table", "plain": "One month of the quarterly total."},
-  "rep_aug": {"label": "Shares repurchased, August", "show": "19.4 million", "num": 19382601, "find": "19,382,601", "doc": "q", "where": "Share Repurchases table", "plain": "One month of the quarterly total."},
-  "rep_sep": {"label": "Shares repurchased, September", "show": "15.6 million", "num": 15580014, "find": "15,580,014", "doc": "q", "where": "Share Repurchases table", "plain": "One month of the quarterly total."},
-  "cap_m": {"label": "Monthly repurchase limit", "show": "2% of NAV", "num": 0.02, "find": "2% of the Company", "doc": "q", "where": "Note 14, Share and Unit Repurchases", "plain": "The most the fund has to buy back in one month."},
-  "cap_q": {"label": "Quarterly repurchase limit", "show": "5% of NAV", "num": 0.05, "find": "5% of the Company", "doc": "q", "where": "Note 14, Share and Unit Repurchases", "plain": "The most the fund has to buy back in one quarter. Requests above it are filled only in part."},
-  "props": {"label": "Properties", "show": "4,493", "num": 4493, "find": "4,493", "doc": "q", "where": "Q3 2026 Highlights, Current Portfolio", "plain": "Number of properties in the portfolio, including ones owned with partners."},
-  "occ": {"label": "Occupancy", "show": "94%", "num": 0.94, "find": "4,493", "doc": "q", "where": "Real Estate, property sector table, total row", "plain": "How full the buildings are."},
-  "m1": {"label": "Rental housing share of portfolio", "show": "39%", "num": 39, "find": "39%", "doc": "q", "where": "Q3 2026 Highlights, Current Portfolio", "plain": "Share of real estate fair value in apartments and other rental homes."},
-  "m2": {"label": "Data center share of portfolio", "show": "30%", "num": 30, "find": "30%", "doc": "q", "where": "Q3 2026 Highlights, Current Portfolio", "plain": "Share of real estate fair value in data centers."},
-  "m3": {"label": "Industrial share of portfolio", "show": "20%", "num": 20, "find": "20%", "doc": "q", "where": "Q3 2026 Highlights, Current Portfolio", "plain": "Share of real estate fair value in warehouses."},
-  "m4": {"label": "All other sectors", "calc": "100-m1-m2-m3", "fmt": "int_pct", "plain": "Whatever is left after the three main sectors."},
-  "dr": {"label": "Rental housing discount rate", "show": "7.2%", "num": 0.072, "find": "7.2%", "doc": "q", "where": "NAV valuation assumptions table", "plain": "The yearly return a buyer would demand. A higher rate makes future rent worth less today."},
-  "cr": {"label": "Rental housing exit cap rate", "show": "5.4%", "num": 0.054, "find": "5.4%", "doc": "q", "where": "NAV valuation assumptions table", "plain": "Yearly property income divided by the assumed sale price at the end. A higher cap rate means a lower price."},
-  "a1": {"label": "Real estate", "show": "$88.6 billion", "num": 88636059, "find": "88,636,059", "doc": "q", "where": "Components of NAV table", "plain": "Directly owned properties at fair value."},
-  "a2": {"label": "Real estate debt", "show": "$4.9 billion", "num": 4942203, "find": "4,942,203", "doc": "q", "where": "Components of NAV table", "plain": "Loans and bonds backed by real estate."},
-  "a3": {"label": "Partly owned companies, including data centers", "show": "$23.2 billion", "num": 23189872, "find": "23,189,872", "doc": "q", "where": "Components of NAV table, unconsolidated entities", "plain": "Stakes in businesses BREIT does not fully control."},
-  "a4": {"label": "Cash", "show": "$1.4 billion", "num": 1409420, "find": "1,409,420", "doc": "q", "where": "Components of NAV table", "plain": "Cash on hand at quarter end."},
-  "a5": {"label": "Restricted cash", "show": "$0.8 billion", "num": 785758, "find": "785,758", "doc": "q", "where": "Components of NAV table", "plain": "Cash set aside for specific uses."},
-  "a6": {"label": "Other assets", "show": "$3.6 billion", "num": 3647952, "find": "3,647,952", "doc": "q", "where": "Components of NAV table", "plain": "Everything else the fund owns."},
-  "d1": {"label": "Mortgages, term loans and credit lines", "show": "$52.8 billion", "num": 52847102, "find": "52,847,102", "doc": "q", "where": "Components of NAV table", "plain": "Money borrowed against the properties."},
-  "d2": {"label": "Borrowing against real estate debt", "show": "$2.9 billion", "num": 2855117, "find": "2,855,117", "doc": "q", "where": "Components of NAV table", "plain": "Money borrowed against the loan portfolio."},
-  "own": {"label": "Everything the fund owns", "calc": "a1+a2+a3+a4+a5+a6", "fmt": "k_bn", "plain": "All asset lines in the NAV table added together."},
-  "owe": {"label": "Borrowed money", "calc": "d1+d2", "fmt": "k_bn", "plain": "The two borrowing lines in the NAV table added together."},
-  "oth": {"label": "Partners' stakes and other claims", "calc": "own-owe-nav", "fmt": "k_bn", "plain": "Fees owed, other liabilities and the share of properties that belongs to outside partners."}
+  "nav": {
+   "label": "Net asset value",
+   "show": "$57.7 billion",
+   "num": 57742125,
+   "find": "57,742,125",
+   "doc": "q",
+   "where": "Components of NAV table",
+   "plain": "What the fund owns minus what it owes. This is the investors' slice."
+  },
+  "navps": {
+   "label": "NAV per share, Class I",
+   "show": "$14.65",
+   "num": 14.6488,
+   "find": "14.6488",
+   "doc": "q",
+   "where": "NAV per share by class table",
+   "plain": "NAV divided by shares. BREIT has no stock price, so this is the price investors buy and sell at."
+  },
+  "ytd": {
+   "label": "Total return this year, Class I",
+   "show": "7.3%",
+   "num": 0.073,
+   "find": "7.3%",
+   "doc": "q",
+   "where": "Q3 2026 Highlights",
+   "plain": "Change in NAV per share plus distributions paid, January through September, before any upfront sales commission."
+  },
+  "itd": {
+   "label": "Annualized return since inception, Class I",
+   "show": "9.3%",
+   "num": 0.093,
+   "find": "9.3%",
+   "doc": "q",
+   "where": "Q3 2026 Highlights",
+   "plain": "The average yearly return since the fund began, before any upfront sales commission."
+  },
+  "rate": {
+   "label": "Annualized distribution rate, Class I",
+   "show": "4.6%",
+   "num": 0.046,
+   "find": "4.6%",
+   "doc": "q",
+   "where": "Q3 2026 Highlights",
+   "plain": "A year of payouts as a share of NAV. Think of it as the fund's yield."
+  },
+  "lev": {
+   "label": "Leverage ratio",
+   "show": "43%",
+   "num": 0.43,
+   "find": "moderately leveraged",
+   "doc": "q",
+   "where": "Liquidity and Capital Resources",
+   "plain": "How much of the portfolio is paid for with borrowed money. Higher means gains and losses both hit investors harder."
+  },
+  "liq": {
+   "label": "Available liquidity, November 5, 2026",
+   "show": "$8.4 billion",
+   "num": 8.4,
+   "find": "$8.4 billion",
+   "doc": "q",
+   "where": "Liquidity and Capital Resources",
+   "plain": "Cash plus credit lines the fund can draw right away. This is what pays investors who leave."
+  },
+  "imp": {
+   "label": "Impairments in Q3",
+   "show": "$496.7 million",
+   "num": 496681,
+   "find": "496,681",
+   "doc": "q",
+   "where": "Statement of Operations",
+   "plain": "An accounting write-down when a property is no longer expected to earn back its book value."
+  },
+  "imp_cf": {
+   "label": "Impairments from lower cash flow assumptions",
+   "show": "$453.7 million",
+   "num": 453.7,
+   "find": "$453.7 million",
+   "doc": "q",
+   "where": "Results of Operations, Impairment of Investments in Real Estate",
+   "plain": "The part written down because the fund changed its forecast of the cash these properties will produce."
+  },
+  "imp_hfs": {
+   "label": "Impairments on properties held for sale",
+   "show": "$43.0 million",
+   "num": 43.0,
+   "find": "$43.0 million",
+   "doc": "q",
+   "where": "Results of Operations, Impairment of Investments in Real Estate",
+   "plain": "The part written down because the expected sale price, after costs, was below book value."
+  },
+  "loss": {
+   "label": "Net loss to stockholders, Q3",
+   "show": "$160.9 million",
+   "num": 160890,
+   "find": "160,890",
+   "doc": "q",
+   "where": "Statement of Operations",
+   "plain": "The accounting loss after depreciation and write-downs. Real estate funds often show one even while collecting cash."
+  },
+  "qts": {
+   "label": "Invested in QTS data center projects, Q3",
+   "show": "$3.4 billion",
+   "num": 3.4,
+   "find": "$3.4 billion",
+   "doc": "q",
+   "where": "Q3 2026 Highlights",
+   "plain": "New money, at BREIT's share, put into data centers being built by QTS. The filing says they are fully leased in advance."
+  },
+  "affo": {
+   "label": "AFFO, Q3 2026",
+   "show": "$232.5 million",
+   "num": 232544,
+   "find": "232,544",
+   "doc": "q",
+   "where": "FFO, AFFO and FAD reconciliation",
+   "plain": "Adjusted funds from operations: a cash-style profit that removes depreciation, write-downs and other one-offs."
+  },
+  "affo_py": {
+   "label": "AFFO, Q3 2025",
+   "show": "$279.4 million",
+   "num": 279377,
+   "find": "279,377",
+   "doc": "q",
+   "where": "FFO, AFFO and FAD reconciliation",
+   "plain": "The same cash-style profit a year earlier."
+  },
+  "affo_chg": {
+   "label": "Change in AFFO from a year ago",
+   "calc": "affo/affo_py-1",
+   "fmt": "pct_abs",
+   "plain": "How much cash-style profit fell compared with the same quarter last year."
+  },
+  "dist": {
+   "label": "Net distributions declared, Q3",
+   "show": "$609.4 million",
+   "num": 609.4,
+   "find": "$609.4 million",
+   "doc": "q",
+   "where": "Q3 2026 Highlights",
+   "plain": "Payouts promised to investors for the quarter."
+  },
+  "cover": {
+   "label": "Distributions funded by operating cash flow, nine months",
+   "show": "98%",
+   "num": 0.98,
+   "find": "1,767,167",
+   "doc": "q",
+   "where": "Distributions table, sources",
+   "plain": "The share of payouts covered by cash the business produced, as opposed to borrowing or new investors' money."
+  },
+  "ocf": {
+   "label": "Operating cash flow used for distributions, nine months",
+   "show": "$1.77 billion",
+   "num": 1767167,
+   "find": "1,767,167",
+   "doc": "q",
+   "where": "Distributions table, sources",
+   "plain": "Dollar amount behind the coverage percentage."
+  },
+  "dist9": {
+   "label": "Total distributions, nine months",
+   "show": "$1.80 billion",
+   "num": 1797976,
+   "find": "1,797,976",
+   "doc": "q",
+   "where": "Distributions table",
+   "plain": "All payouts for January through September, whether taken in cash or reinvested."
+  },
+  "rep": {
+   "label": "Shares repurchased in Q3",
+   "show": "56.1 million",
+   "num": 56053091,
+   "find": "56,053,091",
+   "doc": "q",
+   "where": "Share Repurchases table",
+   "plain": "Shares the fund bought back from investors who wanted out."
+  },
+  "rep_pct": {
+   "label": "Repurchases as a share of NAV, Q3",
+   "show": "1.6%",
+   "num": 0.016,
+   "find": "56,053,091",
+   "doc": "q",
+   "where": "Share Repurchases table",
+   "plain": "How much of the fund left in the quarter. Compare it with the quarterly cap."
+  },
+  "rep_jul": {
+   "label": "Shares repurchased, July",
+   "show": "21.1 million",
+   "num": 21090476,
+   "find": "21,090,476",
+   "doc": "q",
+   "where": "Share Repurchases table",
+   "plain": "One month of the quarterly total."
+  },
+  "rep_aug": {
+   "label": "Shares repurchased, August",
+   "show": "19.4 million",
+   "num": 19382601,
+   "find": "19,382,601",
+   "doc": "q",
+   "where": "Share Repurchases table",
+   "plain": "One month of the quarterly total."
+  },
+  "rep_sep": {
+   "label": "Shares repurchased, September",
+   "show": "15.6 million",
+   "num": 15580014,
+   "find": "15,580,014",
+   "doc": "q",
+   "where": "Share Repurchases table",
+   "plain": "One month of the quarterly total."
+  },
+  "cap_m": {
+   "label": "Monthly repurchase limit",
+   "show": "2% of NAV",
+   "num": 0.02,
+   "find": "2% of the Company",
+   "doc": "q",
+   "where": "Note 14, Share and Unit Repurchases",
+   "plain": "The most the fund has to buy back in one month."
+  },
+  "cap_q": {
+   "label": "Quarterly repurchase limit",
+   "show": "5% of NAV",
+   "num": 0.05,
+   "find": "5% of the Company",
+   "doc": "q",
+   "where": "Note 14, Share and Unit Repurchases",
+   "plain": "The most the fund has to buy back in one quarter. Requests above it are filled only in part."
+  },
+  "props": {
+   "label": "Properties",
+   "show": "4,493",
+   "num": 4493,
+   "find": "4,493",
+   "doc": "q",
+   "where": "Q3 2026 Highlights, Current Portfolio",
+   "plain": "Number of properties in the portfolio, including ones owned with partners."
+  },
+  "occ": {
+   "label": "Occupancy",
+   "show": "94%",
+   "num": 0.94,
+   "find": "4,493",
+   "doc": "q",
+   "where": "Real Estate, property sector table, total row",
+   "plain": "How full the buildings are."
+  },
+  "m1": {
+   "label": "Rental housing share of portfolio",
+   "show": "39%",
+   "num": 39,
+   "find": "39%",
+   "doc": "q",
+   "where": "Q3 2026 Highlights, Current Portfolio",
+   "plain": "Share of real estate fair value in apartments and other rental homes."
+  },
+  "m2": {
+   "label": "Data center share of portfolio",
+   "show": "30%",
+   "num": 30,
+   "find": "30%",
+   "doc": "q",
+   "where": "Q3 2026 Highlights, Current Portfolio",
+   "plain": "Share of real estate fair value in data centers."
+  },
+  "m3": {
+   "label": "Industrial share of portfolio",
+   "show": "20%",
+   "num": 20,
+   "find": "20%",
+   "doc": "q",
+   "where": "Q3 2026 Highlights, Current Portfolio",
+   "plain": "Share of real estate fair value in warehouses."
+  },
+  "m4": {
+   "label": "All other sectors",
+   "calc": "100-m1-m2-m3",
+   "fmt": "int_pct",
+   "plain": "Whatever is left after the three main sectors."
+  },
+  "dr": {
+   "label": "Rental housing discount rate",
+   "show": "7.2%",
+   "num": 0.072,
+   "find": "7.2%",
+   "doc": "q",
+   "where": "NAV valuation assumptions table",
+   "plain": "The yearly return a buyer would demand. A higher rate makes future rent worth less today."
+  },
+  "cr": {
+   "label": "Rental housing exit cap rate",
+   "show": "5.4%",
+   "num": 0.054,
+   "find": "5.4%",
+   "doc": "q",
+   "where": "NAV valuation assumptions table",
+   "plain": "Yearly property income divided by the assumed sale price at the end. A higher cap rate means a lower price."
+  },
+  "a1": {
+   "label": "Real estate",
+   "show": "$88.6 billion",
+   "num": 88636059,
+   "find": "88,636,059",
+   "doc": "q",
+   "where": "Components of NAV table",
+   "plain": "Directly owned properties at fair value."
+  },
+  "a2": {
+   "label": "Real estate debt",
+   "show": "$4.9 billion",
+   "num": 4942203,
+   "find": "4,942,203",
+   "doc": "q",
+   "where": "Components of NAV table",
+   "plain": "Loans and bonds backed by real estate."
+  },
+  "a3": {
+   "label": "Partly owned companies, including data centers",
+   "show": "$23.2 billion",
+   "num": 23189872,
+   "find": "23,189,872",
+   "doc": "q",
+   "where": "Components of NAV table, unconsolidated entities",
+   "plain": "Stakes in businesses BREIT does not fully control."
+  },
+  "a4": {
+   "label": "Cash",
+   "show": "$1.4 billion",
+   "num": 1409420,
+   "find": "1,409,420",
+   "doc": "q",
+   "where": "Components of NAV table",
+   "plain": "Cash on hand at quarter end."
+  },
+  "a5": {
+   "label": "Restricted cash",
+   "show": "$0.8 billion",
+   "num": 785758,
+   "find": "785,758",
+   "doc": "q",
+   "where": "Components of NAV table",
+   "plain": "Cash set aside for specific uses."
+  },
+  "a6": {
+   "label": "Other assets",
+   "show": "$3.6 billion",
+   "num": 3647952,
+   "find": "3,647,952",
+   "doc": "q",
+   "where": "Components of NAV table",
+   "plain": "Everything else the fund owns."
+  },
+  "d1": {
+   "label": "Mortgages, term loans and credit lines",
+   "show": "$52.8 billion",
+   "num": 52847102,
+   "find": "52,847,102",
+   "doc": "q",
+   "where": "Components of NAV table",
+   "plain": "Money borrowed against the properties."
+  },
+  "d2": {
+   "label": "Borrowing against real estate debt",
+   "show": "$2.9 billion",
+   "num": 2855117,
+   "find": "2,855,117",
+   "doc": "q",
+   "where": "Components of NAV table",
+   "plain": "Money borrowed against the loan portfolio."
+  },
+  "own": {
+   "label": "Everything the fund owns",
+   "calc": "a1+a2+a3+a4+a5+a6",
+   "fmt": "k_bn",
+   "plain": "All asset lines in the NAV table added together."
+  },
+  "owe": {
+   "label": "Borrowed money",
+   "calc": "d1+d2",
+   "fmt": "k_bn",
+   "plain": "The two borrowing lines in the NAV table added together."
+  },
+  "oth": {
+   "label": "Partners' stakes and other claims",
+   "calc": "own-owe-nav",
+   "fmt": "k_bn",
+   "plain": "Fees owed, other liabilities and the share of properties that belongs to outside partners."
+  }
  },
  "checks": [
-  ["Monthly repurchases add up to the quarter", "rep_jul+rep_aug+rep_sep", "rep", 0],
-  ["Cash flow used divided by distributions matches the stated coverage", "ocf/dist9", "cover", 0.005],
-  ["The two impairment causes add up to the total", "(imp_cf+imp_hfs)*1000", "imp", 60],
-  ["Other claims equal the six smaller liability lines in the NAV table", "oth", "209848+3022675+163016+60562+12562+5698257", 0]
+  [
+   "Monthly repurchases add up to the quarter",
+   "rep_jul+rep_aug+rep_sep",
+   "rep",
+   0
+  ],
+  [
+   "Cash flow used divided by distributions matches the stated coverage",
+   "ocf/dist9",
+   "cover",
+   0.005
+  ],
+  [
+   "The two impairment causes add up to the total",
+   "(imp_cf+imp_hfs)*1000",
+   "imp",
+   60
+  ],
+  [
+   "Other claims equal the six smaller liability lines in the NAV table",
+   "oth",
+   "209848+3022675+163016+60562+12562+5698257",
+   0
+  ]
  ],
  "headline": "BREIT met every withdrawal request in the quarter, but wrote down some properties",
- "keys": ["nav", "navps", "ytd", "rate"],
+ "keys": [
+  "nav",
+  "navps",
+  "ytd",
+  "rate"
+ ],
  "happened": [
   "Investors redeemed {rep} shares, or {rep_pct} of NAV, well under the {cap_q} quarterly limit. Redemptions fell each month of the quarter.",
   "The fund took {imp} of impairments. Most of it, {imp_cf}, came from lower cash flow assumptions.",
   "It put {qts} into QTS data center projects that the filing describes as fully pre-leased.",
   "AFFO fell {affo_chg} from a year ago to {affo}."
  ],
- "mix_title": "Where the money is", "mix_note": "Share of real estate fair value",
- "mix": [["Rental housing", "m1"], ["Data centers", "m2"], ["Industrial", "m3"], ["Everything else", "m4"]],
- "build": [["What it owns", "own"], ["Owed to lenders", "owe"], ["Other claims", "oth"], ["Left for investors", "nav"]],
+ "mix_title": "Where the money is",
+ "mix_note": "Share of real estate fair value",
+ "mix": [
+  [
+   "Rental housing",
+   "m1"
+  ],
+  [
+   "Data centers",
+   "m2"
+  ],
+  [
+   "Industrial",
+   "m3"
+  ],
+  [
+   "Everything else",
+   "m4"
+  ]
+ ],
+ "build": [
+  [
+   "What it owns",
+   "own"
+  ],
+  [
+   "Owed to lenders",
+   "owe"
+  ],
+  [
+   "Other claims",
+   "oth"
+  ],
+  [
+   "Left for investors",
+   "nav"
+  ]
+ ],
  "panels": [
-  ["Can investors get out?", "Yes, within limits: {cap_m} a month and {cap_q} a quarter. Every request was met this quarter. The fund had {liq} of liquidity to draw on."],
-  ["Is the payout covered?", "Operating cash flow funded {cover} of distributions over nine months. The stricter measure looks weaker: AFFO of {affo} against {dist} declared for the quarter."],
-  ["How is the value set?", "Mostly by forecasting each property's cash flow. Rental housing uses a {dr} discount rate and a {cr} exit cap rate. Debt is {lev} of the portfolio."]
+  [
+   "Can investors get out?",
+   "Yes, within limits: {cap_m} a month and {cap_q} a quarter. Every request was met this quarter. The fund had {liq} of liquidity to draw on."
+  ],
+  [
+   "Is the payout covered?",
+   "Operating cash flow funded {cover} of distributions over nine months. The stricter measure looks weaker: AFFO of {affo} against {dist} declared for the quarter."
+  ],
+  [
+   "How is the value set?",
+   "Mostly by forecasting each property's cash flow. Rental housing uses a {dr} discount rate and a {cr} exit cap rate. Debt is {lev} of the portfolio."
+  ]
  ],
  "asks": [
   [
-    "Why did you write down properties if the return is positive?",
-    "The two measure different things. A write-down, {imp} this quarter, hits accounting profit when a property is not expected to earn back its book value. The {ytd} return tracks the whole portfolio's fair value plus payouts, so gains elsewhere can outweigh losses on some properties."
+   "Why did you write down properties if the return is positive?",
+   "The two measure different things. A write-down, {imp} this quarter, hits accounting profit when a property is not expected to earn back its book value. The {ytd} return tracks the whole portfolio's fair value plus payouts, so gains elsewhere can outweigh losses on some properties."
   ],
   [
-    "If AFFO is below the distribution, is the payout safe?",
-    "It depends on the measure, and both belong in the answer. Operating cash flow funded {cover} of distributions over nine months. AFFO, which is stricter, was {affo} against {dist} declared for the quarter. That gap is worth watching, and AFFO is down {affo_chg} from a year ago."
+   "If AFFO is below the distribution, is the payout safe?",
+   "It depends on the measure, and both belong in the answer. Operating cash flow funded {cover} of distributions over nine months. AFFO, which is stricter, was {affo} against {dist} declared for the quarter. That gap is worth watching, and AFFO is down {affo_chg} from a year ago."
   ],
   [
-    "How much of my return now depends on data centers?",
-    "A growing amount. Data centers are {m2} of the real estate, second to rental housing at {m1}. The fund put another {qts} into QTS projects this quarter. The filing figures used here do not split the return by sector, so the exact share is not something this page can state."
+   "How much of my return now depends on data centers?",
+   "A growing amount. Data centers are {m2} of the real estate, second to rental housing at {m1}. The fund put another {qts} into QTS projects this quarter. The filing figures used here do not split the return by sector, so the exact share is not something this page can state."
   ]
-],
- "whatif": {"kind": "cap", "cap": "cr", "value": "a1", "thing": "rental housing", "exit": {"cap": 5, "max": 12, "start": 8, "step": 0.5, "unit": "%", "label": "Share of NAV asking to leave this quarter", "real": "rep_pct", "note": "The plan's limit is {cap_q} a quarter. Actual repurchases were {rep_pct}."}},
- "compare": {"type": "Private real estate", "exit": "Open. Every request met, {rep_pct} of NAV redeemed", "cover": "{cover} from operating cash flow, nine months", "debt": "{lev} leverage ratio", "pay": "{rate}", "watch": "AFFO down {affo_chg} from a year ago"}
+ ],
+ "whatif": {
+  "unit": 1000,
+  "value": "a1",
+  "own": "own",
+  "cap": {
+   "fact": "cr",
+   "thing": "rental housing"
+  },
+  "exit": {
+   "cap": 5,
+   "max": 12,
+   "start": 8,
+   "step": 0.5,
+   "unit": "%",
+   "label": "Share of NAV asking to leave this quarter",
+   "real": "rep_pct",
+   "note": "The plan's limit is {cap_q} a quarter. Actual repurchases were {rep_pct}."
+  }
+ },
+ "row": {
+  "ticker": "BREIT",
+  "type": "Private REIT",
+  "focus": "Rental housing, data centers and warehouses",
+  "status": "Open",
+  "note": "Every request was met, but some properties were written down and AFFO fell.",
+  "size": "nav/1e6",
+  "pay": "rate*100",
+  "m": {
+   "size": "{nav} NAV",
+   "navps": "{navps}, Class I",
+   "pay": "{rate} of NAV",
+   "lev": "{lev} leverage ratio",
+   "exit": "All requests met, {rep_pct} of NAV, limit {cap_q}",
+   "cover": "{cover} from operating cash flow, nine months",
+   "risk": "{imp} of impairments this quarter"
+  },
+  "req": {
+   "v": "rep_pct*100",
+   "lim": "cap_q*100",
+   "fact": "rep_pct"
+  }
+ }
 }
