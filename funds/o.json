@@ -259,5 +259,33 @@
    "cover": "AFFO of {affo} against {qdiv} of dividends",
    "risk": "{occ} occupancy, {imp} of impairments"
   }
- }
+ },
+ "letter": [
+  "AFFO was {affo} per share, up {g} from a year ago, and we raised full-year guidance to {g_lo} to {g_hi}.",
+  "Occupancy held at {occ} across {props} properties leased to {clients} tenants in {inds} industries. Re-leased space rented at {recap} of the prior rent.",
+  "We invested {inv} during the quarter at an initial cash yield of {yld}, and recorded {imp} of impairments on certain properties.",
+  "Our annualized dividend is {adiv} per share, and dividends paid this quarter were about {payout} of AFFO. Net debt was {nde} adjusted EBITDAre, with {liq} of liquidity."
+ ],
+ "talk": [
+  [
+   "Who it's built for",
+   "Investors who want monthly dividend income from a large, diversified tenant base, with daily liquidity."
+  ],
+  [
+   "The one-line pitch",
+   "{occ} occupied across {props} properties, AFFO up {g}, and dividends at about {payout} of AFFO."
+  ],
+  [
+   "The risk to mention every time",
+   "Impairments rose to {imp}, and as a listed stock its price moves with interest rates and the market."
+  ],
+  [
+   "Can my client get out?",
+   "Yes, any trading day, by selling the stock at the market price, which can differ from the value of what it owns."
+  ],
+  [
+   "If the advisor asks: is the dividend safe?",
+   "Dividends used about {payout} of AFFO this quarter, which leaves a cushion, and occupancy is {occ}."
+  ]
+ ]
 }

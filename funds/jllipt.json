@@ -388,5 +388,33 @@
    "unit": "%",
    "note": "The limit is {cap_pct} a quarter. This quarter's requests came to about {req}."
   }
- }
+ },
+ "letter": [
+  "Class M-I shares returned {ret} for the quarter, made up of {ret_inc} from income and {ret_app} from property appreciation. Net asset value was {nav} at the end of September, and we continue to pay a monthly distribution of {div} per share.",
+  "We met every repurchase request this quarter. Shareholders redeemed {rep}, using {used} of our {lim} quarterly limit. Total NAV is down {nav_chg} since year end.",
+  "Our {props} properties were {occ} occupied on a stabilized basis. Industrial is {s1} of our square footage and residential {s2}, with the rest in retail and healthcare.",
+  "Leverage was {lev}, near the low end of our target range. Our valuations assume a {dr} discount rate and a {ec} exit cap rate across the portfolio."
+ ],
+ "talk": [
+  [
+   "Who it's built for",
+   "Investors who want income from a mix of warehouses, apartments and healthcare property, with quarterly liquidity of up to {cap_pct}."
+  ],
+  [
+   "The one-line pitch",
+   "Steady income, mostly from rent: the quarter's {ret} return was {ret_inc} income. Every repurchase request was paid, and debt is a low {lev}."
+  ],
+  [
+   "The risk to mention every time",
+   "It's smaller and shrinking: total NAV is down {nav_chg} this year to {nav}. A payout of about {rate} of NAV needs rent to keep up."
+  ],
+  [
+   "Can my client get out?",
+   "Yes. It paid every request this quarter, {rep} in total. The limit is {cap_pct} each quarter, which works out to {lim4} next quarter."
+  ],
+  [
+   "If the advisor asks: why is NAV falling if returns are positive?",
+   "Returns per share were positive at {ret}, but money paid to departing investors shrinks the total. Total NAV is down {nav_chg} since year end."
+  ]
+ ]
 }

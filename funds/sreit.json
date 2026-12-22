@@ -521,5 +521,33 @@
    "cover": "{cover} from operating cash flow, nine months",
    "risk": "AFFO of {affo}, from {affo_py} a year ago"
   }
- }
+ },
+ "letter": [
+  "Net asset value per Class I share was {navps} at the end of September, down {nav_chg} for the quarter, and total return so far this year was {ret}. The decline reflects lower apartment values, weaker property cash flow, and higher interest and refinancing costs.",
+  "Our share repurchase plan remains limited. We are accepting requests only from shareholders facing death or disability and from accounts under {small}, up to {cap} a month for each group.",
+  "We sold a {apollo_pct} stake in an affordable housing venture to Apollo for {apollo}. Leverage fell to {lev} from {lev_q2} at the end of June, and we had {liq} of liquidity.",
+  "AFFO was {affo} for the quarter, down {affo_chg} from a year ago, as interest expense rose {int_chg}. Over nine months, operating cash flow funded {cover} of distributions, with {off_pct} from offering proceeds. Occupancy across {props} properties was {occ}."
+ ],
+ "talk": [
+  [
+   "Who it's built for",
+   "Right now this is mostly a conversation with existing shareholders. Anyone considering buying should know withdrawals are mostly closed first."
+  ],
+  [
+   "The one-line pitch",
+   "A {nav} apartment-focused REIT paying a {rate} distribution rate and cutting debt, down to {lev} from {lev_q2}."
+  ],
+  [
+   "The risk to mention every time",
+   "Liquidity. Only death, disability and accounts under {small} can redeem, up to {cap} a month per group. AFFO has also fallen to {affo}."
+  ],
+  [
+   "Can my client get out?",
+   "Mostly not right now, unless they qualify under the hardship or small account rules. The filing used here gives no date for normal redemptions to return."
+  ],
+  [
+   "If the advisor asks: is the distribution safe?",
+   "Be upfront: it isn't fully earned. Operating cash flow covered {cover} over nine months, and {off_pct} came from offering proceeds."
+  ]
+ ]
 }

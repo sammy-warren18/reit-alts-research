@@ -530,5 +530,33 @@
    "cover": "Core EPS of {core} against a {div} dividend",
    "risk": "Non-accruals {na} at cost"
   }
- }
+ },
+ "letter": [
+  "Core earnings were {core} per share this quarter, and our board declared a {div} dividend for the fourth quarter, the same as the third.",
+  "Net asset value per share was {navps}, compared with {navps_ye} at year end. Loans on non-accrual were {na} of the portfolio at cost, up from {na_ye}.",
+  "We committed {new} to new investments and exited {exit}. The portfolio spans {cos} companies with a weighted average grade of {grade}, and {m1} is in first lien loans.",
+  "We ended the quarter with debt to equity of {lev} and about {liq} available to borrow. In October we signed an agreement to acquire MidCap Financial Investment Corporation."
+ ],
+ "talk": [
+  [
+   "Who it's built for",
+   "Investors who want private credit income with daily liquidity through a listed stock."
+  ],
+  [
+   "The one-line pitch",
+   "The larger of the two listed lenders here, lending to {cos} companies, paying a {div} quarterly dividend and trading every day on Nasdaq."
+  ],
+  [
+   "The risk to mention every time",
+   "Core EPS of {core} fell short of the {div} dividend this quarter, and non-accruals rose to {na}."
+  ],
+  [
+   "Can my client get out?",
+   "Yes, any trading day on Nasdaq. The price can sit above or below NAV, which was {navps} a share."
+  ],
+  [
+   "If the advisor asks: will they cut the dividend?",
+   "No one knows. Core EPS covered {cover} of it this quarter, down from {core_py} a year ago, but the board held the next dividend at {div}."
+  ]
+ ]
 }

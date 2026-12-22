@@ -409,5 +409,33 @@
    "unit": "%",
    "note": "The limit is {lim_m} a month. Requests this quarter came to about {req} of NAV in total."
   }
- }
+ },
+ "letter": [
+  "Net asset value per share rose to {navps} from {navps_ye} at year end, and total NAV reached {nav}, up {nav_gr} since December. We declared distributions of {qdist} per share for the quarter.",
+  "Every eligible redemption request was met. Shareholders redeemed {red} in the quarter, about {req} of NAV, against a monthly limit of {lim_m}.",
+  "We grew the portfolio this year with {acq} of property purchases. We now own {props} properties, {occ} leased, with residential at {m1} and industrial at {m2} of segment assets.",
+  "Distributions are not yet covered by operations. Over nine months, operating cash flow funded {cover} of the {d9} we distributed, with {other_pct} from other sources. Leverage was {lev}, below our target range."
+ ],
+ "talk": [
+  [
+   "Who it's built for",
+   "Investors who want a growing, diversified real estate portfolio and can accept a monthly redemption limit of {lim_m}."
+  ],
+  [
+   "The one-line pitch",
+   "NAV per share up to {navps} this year, total NAV up {nav_gr}, every redemption met, and modest debt at {lev}."
+  ],
+  [
+   "The risk to mention every time",
+   "Payout coverage. Operating cash flow funded only {cover} of distributions over nine months."
+  ],
+  [
+   "Can my client get out?",
+   "Yes. Every eligible request was met, and redemptions this quarter were only about {req} of NAV, under the {lim_m} monthly limit."
+  ],
+  [
+   "If the advisor asks: where does the rest of the payout come from?",
+   "Of {d9} in distributions, operations paid {ocf}, reinvestment covered {drip} and other sources {oth}. The filing doesn't break those other sources down, so it's worth asking the fund."
+  ]
+ ]
 }
