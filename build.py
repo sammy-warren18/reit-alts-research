@@ -1,10 +1,12 @@
 """REIT and alts research: a searchable fund database plus checked one-page summaries.
 
 Run:  python3 build.py
-Reads every file in funds/, checks it, and writes index.html.
+Reads every file in funds/, checks it, and writes index.html and data.js.
+The page itself is template.html (layout), style.css (look) and app.js (behavior).
 
 Three rules, in order:
-  1. Every fact must say which document and section it came from.
+  1. Every fact must say which document and section it came from, and what kind
+     of source that is (SEC filing, company release, news or other website).
   2. The written text may not contain digits. It uses {name} and this script
      fills in the number, so the writer cannot make one up.
   3. Numbers that should agree are checked. If any check fails, no page is made.
@@ -14,7 +16,8 @@ from pathlib import Path
 from urllib.parse import quote
 
 HERE = Path(__file__).parent
-ORDER = ["breit", "sreit", "arcc"]
+ORDER = ["breit", "sreit", "jllipt", "areit", "bcred", "ocic", "cclfx", "arcc", "obdc", "pld", "o"]
+KINDS = {"sec": "SEC filing", "company": "Company release", "news": "News", "site": "Other website"}
 esc = html.escape
 
 # How a calculated number is written out
@@ -23,6 +26,8 @@ FORMATS = {
     "pct0": lambda v: f"{v:.0%}",
     "pct1": lambda v: f"{v:.1%}",
     "int_pct": lambda v: f"{v:.0f}%",
+    "num_pct1": lambda v: f"{v:.1f}%",     # the number is already a percent, like 3.2
+    "x2": lambda v: f"{v:.2f}x",
     "k_bn": lambda v: f"${v / 1e6:.1f} billion",   # filing is in thousands
     "m_bn": lambda v: f"${v / 1e3:.1f} billion",   # filing is in millions
 }
@@ -30,11 +35,19 @@ FORMATS = {
 
 def math(expr, facts):
     """Work out something like 'affo/affo_py-1' using the facts."""
-    return eval(expr, {"__builtins__": {}}, {k: f["num"] for k, f in facts.items() if "num" in f})
+    return eval(str(expr), {"__builtins__": {}}, {k: f["num"] for k, f in facts.items() if "num" in f})
+
+
+def names(text):
+    return re.findall(r"\{(\w+)\}", text)
 
 
 def load(key):
-    fund = json.loads((HERE / "funds" / f"{key}.json").read_text())
+    return check(json.loads((HERE / "funds" / f"{key}.json").read_text()))
+
+
+def check(fund, quiet=False):
+    """Apply the three rules to one fund. Returns the fund and a list of problems (empty means it passed)."""
     facts, problems = fund["facts"], []
     for k, f in facts.items():
         if "calc" in f:
@@ -46,14 +59,22 @@ def load(key):
                     problems.append(f"{k}: missing {need}")
             if f.get("doc") not in fund["docs"]:
                 problems.append(f"{k}: unknown document")
+    for d, doc in fund["docs"].items():
+        if doc.get("kind") not in KINDS:
+            problems.append(f"document {d}: kind must be one of {', '.join(KINDS)}")
 
     # Rule 2: no typed-in numbers in the writing
-    text = [fund["headline"], *fund["happened"], *fund["compare"].values()]
+    row, wi = fund["row"], fund.get("whatif") or {}
+    text = [fund["headline"], *fund["happened"], row["note"], *row["m"].values()]
     text += [part for group in (fund["panels"], fund["asks"]) for pair in group for part in pair]
+    if wi.get("exit"):
+        text.append(wi["exit"]["note"])
+    if row.get("req", {}).get("limtext"):
+        text.append(row["req"]["limtext"])
     for t in text:
         if re.search(r"\d", re.sub(r"\{\w+\}", "", t)):
             problems.append(f"typed-in number in: {t}")
-        for name in re.findall(r"\{(\w+)\}", t):
+        for name in names(t):
             if name not in facts:
                 problems.append(f"unknown fact {{{name}}} in: {t}")
 
@@ -63,10 +84,21 @@ def load(key):
         a, b = math(left, facts), math(right, facts)
         ok = abs(a - b) <= allowed + 1e-9
         fund["results"].append(name)
-        print(f"  {'ok  ' if ok else 'FAIL'} {name}: {a:,.4g} vs {b:,.4g}")
+        if not quiet:
+            print(f"  {'ok  ' if ok else 'FAIL'} {name}: {a:,.4g} vs {b:,.4g}")
         if not ok:
             problems.append(f"check failed: {name}")
     return fund, problems
+
+
+def kind(fund, k):
+    """What kind of source a fact rests on. A calculation takes the weakest of its inputs."""
+    f = fund["facts"][k]
+    if "doc" in f:
+        return fund["docs"][f["doc"]]["kind"]
+    used = [kind(fund, n) for n in re.findall(r"[a-z]\w*", f["calc"]) if n in fund["facts"]]
+    order = list(KINDS)
+    return max(used, key=order.index) if used else "sec"
 
 
 def num(fund, k):
@@ -78,13 +110,32 @@ def fill(fund, text):
     return re.sub(r"\{(\w+)\}", lambda m: num(fund, m[1]), esc(text))
 
 
+def plain(fund, text):
+    return re.sub(r"\{(\w+)\}", lambda m: fund["facts"][m[1]]["show"], text)
+
+
 def link(fund, f):
     """Link that opens the filing and, in most browsers, jumps to the figure."""
     return fund["docs"][f["doc"]]["url"] + "#:~:text=" + quote(f["find"], safe="").replace("-", "%2D")
 
 
+def source_of(fund, k):
+    """The first filed fact behind k, for a link."""
+    f = fund["facts"][k]
+    if "doc" in f:
+        return k
+    for n in re.findall(r"[a-z]\w*", f["calc"]):
+        if n in fund["facts"]:
+            return source_of(fund, n)
+    return k
+
+
 def readable(fund, expr):
     return re.sub(r"[a-z]\w*", lambda m: fund["facts"][m[0]]["show"], expr).replace("*", " × ").replace("/", " ÷ ").replace("+", " + ").replace("-", " − ")
+
+
+def badge(k):
+    return f'<span class="src {k}">{KINDS[k]}</span>'
 
 
 def bars(fund, rows):
@@ -102,8 +153,8 @@ def nav_bars(fund):
         width = 100 * v / total
         start = 0 if i in (0, 3) else left - width
         left = 100 if i == 0 else start
-        kind = ["own", "owe", "owe", "nav"][i]
-        out += f'<div class="bar {kind}"><span>{esc(name)}</span><i><b style="margin-left:{start:.1f}%;width:{width:.1f}%"></b></i>{num(fund, k)}</div>'
+        cls = ["own", "owe", "owe", "nav"][i]
+        out += f'<div class="bar {cls}"><span>{esc(name)}</span><i><b style="margin-left:{start:.1f}%;width:{width:.1f}%"></b></i>{num(fund, k)}</div>'
     return out
 
 
@@ -114,25 +165,34 @@ def slider(i, label, lo, hi, step, val):
 
 def whatif(fund):
     """The sliders. The page does the sums; this writes the labels and limits."""
-    k, w, F = fund["key"], fund["whatif"], fund["facts"]
-    out = f'''<div class="res"><div><span>NAV per share</span><strong id="{k}-ps"></strong></div><div><span>Change for investors</span><strong id="{k}-ch"></strong></div><div><span>{"Change in property value" if w["kind"] == "cap" else "Loss on the portfolio"}</span><strong id="{k}-dv"></strong></div></div>
-  <div class="stack2"><span>Today</span><i id="{k}-b0"></i><span>After</span><i id="{k}-b1"></i></div><p class="note">Light is what lenders and others are owed. Solid is what investors have left.</p>'''
-    if w["kind"] == "cap":
-        c = round(F[w["cap"]]["num"] * 100, 1)
-        left = (f'<h3>What if buyers pay less for property?</h3>'
-                + slider(f"{k}-cap", "Cap rate", round(c - 1, 1), round(c + 2, 1), 0.1, c)
-                + f'<p>It starts at {num(fund, w["cap"])}, the fund\'s own exit cap rate for {w["thing"]}. Slide right and the same rent is worth less.</p><button class="act" data-set="{k}-cap={round(c + .5, 1)}">Up half a point</button> <button class="act" data-set="{k}-cap={c}">Reset</button>'
-                f'<p class="note">Simplified: rent stays the same, every directly owned property moves by the same percentage, and debt and other claims do not change.</p>')
+    k, w, F = fund["key"], fund.get("whatif"), fund["facts"]
+    if not w:
+        return ""
+    blocks = ""
+    if w.get("cap") or w.get("loss"):
+        own = w.get("own")
+        out = f'''<div class="res"><div><span>NAV per share</span><strong id="{k}-ps"></strong></div><div><span>Change for investors</span><strong id="{k}-ch"></strong></div><div><span>{"Change in property value" if w.get("cap") else "Loss on the portfolio"}</span><strong id="{k}-dv"></strong></div></div>'''
+        if own:
+            out += f'''<div class="stack2"><span>Today</span><i id="{k}-b0"></i><span>After</span><i id="{k}-b1"></i></div><p class="note">Light is what lenders and others are owed. Solid is what investors have left.</p>'''
+        if w.get("cap"):
+            c = round(F[w["cap"]["fact"]]["num"] * 100, 1)
+            left = (f'<h3>What if buyers pay less for property?</h3>'
+                    + slider(f"{k}-cap", "Cap rate", round(c - 1, 1), round(c + 2, 1), 0.1, c)
+                    + f'<p>It starts at {num(fund, w["cap"]["fact"])}, the fund\'s own exit cap rate for {esc(w["cap"]["thing"])}. Slide right and the same rent is worth less.</p><button class="act" data-set="{k}-cap={round(c + .5, 1)}">Up half a point</button> <button class="act" data-set="{k}-cap={c}">Reset</button>'
+                    f'<p class="note">Simplified: rent stays the same, every directly owned property moves by the same percentage, and debt and other claims do not change.</p>')
+        else:
+            na = w["loss"].get("na")
+            scale = f' For scale, {num(fund, na)} of it at cost is on non-accrual now.' if na else ""
+            left = ('<h3>What if more loans go bad?</h3>' + slider(f"{k}-bad", "Share of portfolio that defaults", 0, 15, 0.5, 5)
+                    + slider(f"{k}-rec", "How much is recovered on those loans", 0, 100, 5, 50)
+                    + f'<p>The portfolio is {num(fund, w["value"])}.{scale}</p><button class="act" data-set="{k}-bad=10,{k}-rec=40">Harsh case</button> <button class="act" data-set="{k}-bad=0,{k}-rec=50">Reset</button>'
+                    '<p class="note">Simplified: losses land all at once, and the interest earned meanwhile is ignored.</p>')
+        blocks += f'<div class="wi"><div>{left}</div><div>{out}</div></div>'
+    if w.get("exit"):
         x = w["exit"]
-        more = (f'<div class="exit"><div><h3>What if everyone wants out?</h3>' + slider(f"{k}-out", x["label"], 0, x["max"], x["step"], x["start"])
-                + f'<p>{fill(fund, x["note"])}</p></div><div><p class="big" id="{k}-fill"></p><div class="meter"><b id="{k}-fb"></b></div><p id="{k}-ft"></p></div></div>')
-    else:
-        left = ('<h3>What if more loans go bad?</h3>' + slider(f"{k}-bad", "Share of portfolio that defaults", 0, 15, 0.5, 5)
-                + slider(f"{k}-rec", "How much is recovered on those loans", 0, 100, 5, 50)
-                + f'<p>The portfolio is {num(fund, w["value"])}. For scale, {num(fund, "na")} of it at cost is on non-accrual now.</p><button class="act" data-set="{k}-bad=10,{k}-rec=40">Harsh case</button> <button class="act" data-set="{k}-bad=0,{k}-rec=50">Reset</button>'
-                '<p class="note">Simplified: losses land all at once, and the interest earned meanwhile is ignored.</p>')
-        more = ""
-    return f'<div class="part live" id="p-{k}-whatif"><h2>Change the assumptions</h2><p class="note">An illustration, not a forecast.</p><div class="wi"><div>{left}</div><div>{out}</div></div>{more}</div>'
+        blocks += (f'<div class="exit"><div><h3>What if more investors want out?</h3>' + slider(f"{k}-out", x["label"], 0, x["max"], x["step"], x["start"])
+                   + f'<p>{fill(fund, x["note"])}</p></div><div><p class="big" id="{k}-fill"></p><div class="meter"><b id="{k}-fb"></b></div><p id="{k}-ft"></p></div></div>')
+    return f'<div class="part live" id="p-{k}-whatif"><h2>Change the assumptions</h2><p class="note">An illustration, not a forecast.</p>{blocks}</div>'
 
 
 def ask(fund):
@@ -145,65 +205,76 @@ def ask(fund):
   <div class="qs">{qs}</div>{an}<div class="ans" id="{k}-ans" aria-live="polite"><p>Pick a question to see an answer. Click any number in it for the source.</p></div></div>'''
 
 
+def tally(fund):
+    filed = [kind(fund, k) for k, f in fund["facts"].items() if "doc" in f]
+    return filed.count("sec"), len(filed)
+
+
 def sheet(fund):
-    F, docs = fund["facts"], fund["docs"]
-    keys = "".join(f'<div><dt>{esc(F[k]["label"])}</dt><dd>{num(fund, k)}</dd></div>' for k in fund["keys"])
+    F, docs, k = fund["facts"], fund["docs"], fund["key"]
+    keys = "".join(f'<div><dt>{esc(F[n]["label"])}</dt><dd>{num(fund, n)}</dd></div>' for n in fund["keys"])
     log = ""
-    for k, f in F.items():
+    for n, f in F.items():
         if "calc" in f:
             src = f'Calculated: {esc(readable(fund, f["calc"]))}'
         else:
             src = f'<a href="{esc(link(fund, f))}" target="_blank" rel="noopener">{esc(docs[f["doc"]]["title"])}</a>, {esc(f["where"])}'
-        log += f'<tr><td>{esc(f["label"])}</td><td><strong>{esc(f["show"])}</strong></td><td>{src}</td></tr>'
+        log += f'<tr><td>{esc(f["label"])}</td><td><strong>{esc(f["show"])}</strong></td><td>{badge(kind(fund, n))}</td><td>{src}</td></tr>'
+    right = ""
+    if fund.get("build"):
+        right += f'<h3>From what it owns to what investors have</h3>{nav_bars(fund)}'
+    if fund.get("mix"):
+        right += f'<h3>{esc(fund["mix_title"])}</h3><p class="note">{esc(fund["mix_note"])}</p>{bars(fund, fund["mix"])}'
+    if not right:
+        right = f'<h3>In short</h3><p class="lede2">{esc(fund["row"]["note"])}</p>'
+    sec, total = tally(fund)
+    tabs = [("", "Summary")] + ([("-whatif", "What if")] if fund.get("whatif") else []) + [("-ask", "Ask"), ("-sources", "Sources")]
+    checks = (f'{len(fund["results"])} cross-checks passed: {esc("; ".join(r[0].lower() + r[1:] for r in fund["results"]))}.'
+              if fund["results"] else "This filing has too few overlapping numbers for a cross-check, so open the sources to confirm.")
     return f'''
-<section class="view" id="v-{fund["key"]}">
- <a class="back" href="#database">All funds</a><nav class="sub" aria-label="{esc(fund["short"])} sections">{"".join(f'<a href="#{fund["key"]}{h}">{t}</a>' for h, t in (("", "Summary"), ("-whatif", "What if"), ("-ask", "Ask"), ("-sources", "Sources")))}</nav>
- <article class="sheet part" id="p-{fund["key"]}">
-  <header><p>{esc(fund["name"])}</p><h2>{esc(fund["headline"])}</h2>
-   <small>{esc(fund["kind"])}. Figures as of {fund["asof"]} unless noted. Report filed {fund["filed"]}.</small></header>
+<section class="view" id="v-{k}">
+ <a class="back" href="#database">All funds</a><nav class="sub" aria-label="{esc(fund["short"])} sections">{"".join(f'<a href="#{k}{h}">{t}</a>' for h, t in tabs)}</nav>
+ <article class="sheet part" id="p-{k}">
+  <header><p>{esc(fund["name"])} <span class="tag {"bad" if fund["row"]["status"] in ("Capped", "Mostly closed") else ""}">{esc(fund["row"]["status"])}</span></p><h2>{esc(fund["headline"])}</h2>
+   <small>{esc(fund["kind"])}. Figures as of {fund["asof"]} unless noted. {sec} of {total} figures from SEC filings.</small></header>
   <dl>{keys}</dl>
   <div class="two">
    <div><h3>What happened this quarter</h3><ul>{"".join(f"<li>{fill(fund, t)}</li>" for t in fund["happened"])}</ul></div>
-   <div><h3>From what it owns to what investors have</h3>{nav_bars(fund)}
-    <h3>{esc(fund["mix_title"])}</h3><p class="note">{esc(fund["mix_note"])}</p>{bars(fund, fund["mix"])}</div>
+   <div>{right}</div>
   </div>
   <div class="three">{"".join(f"<div><h3>{esc(h)}</h3><p>{fill(fund, t)}</p></div>" for h, t in fund["panels"])}</div>
-  <div class="asks"><h3>Questions investors are likely to ask</h3><ul>{"".join(f'<li><button class="q" data-q="{fund["key"]}.{i}">{esc(q)}</button></li>' for i, (q, _) in enumerate(fund["asks"]))}</ul></div>
+  <div class="asks"><h3>Questions investors are likely to ask</h3><ul>{"".join(f'<li><button class="q" data-q="{k}.{i}">{esc(q)}</button></li>' for i, (q, _) in enumerate(fund["asks"]))}</ul></div>
   <footer>Independent student project by Sam Warren. Not affiliated with or approved by the fund, and not investment advice.</footer>
  </article>
  {whatif(fund)}{ask(fund)}
- <section class="log part" id="p-{fund["key"]}-sources"><h2>Source log</h2>
-  <p>AI pulled these figures from the documents linked below. Open a source to confirm any of them. {len(F)} figures. {len(fund["results"])} cross-checks passed: {esc("; ".join(r[0].lower() + r[1:] for r in fund["results"]))}.</p>
-  <table class="stack"><thead><tr><th>Figure</th><th>Value</th><th>Source</th></tr></thead><tbody>{log}</tbody></table></section>
+ <section class="log part" id="p-{k}-sources"><h2>Source log</h2>
+  <p>AI pulled these figures from the documents linked below, and each one is labeled by the kind of source behind it. Open a source to confirm any of them. {len(F)} figures, {sec} of {total} filed figures from SEC filings. {checks}</p>
+  <table class="stack"><thead><tr><th>Figure</th><th>Value</th><th>Source type</th><th>Source</th></tr></thead><tbody>{log}</tbody></table></section>
 </section>'''
 
 
-TYPES = {"breit": ("Private REIT", "Diversified property", "Open", "Every request was met, but some properties were written down and AFFO fell."),
-         "sreit": ("Private REIT", "Mostly apartments", "Mostly closed", "Only hardship and very small accounts can cash out, and AFFO has nearly vanished."),
-         "arcc": ("Listed private credit", "Loans to mid-size companies", "Listed", "Core earnings fell just short of the dividend and non-accruals rose.")}
-
-
 def database(funds):
-    """One short record per fund, all in the same shape, for the searchable table."""
+    """One short record per fund, all in the same shape, for the searchable table and the chart."""
     out = []
     for f in funds:
-        F, (typ, focus, status, note) = f["facts"], TYPES[f["key"]]
-        g = lambda *ks, t="{}": [t.format(*(F[k]["show"] for k in ks)), link(f, F[ks[0]]) if "doc" in F[ks[0]] else link(f, F["nav"])]
-        reit = f["key"] != "arcc"
-        m = {"size": g("nav", t="{} NAV"), "navps": g("navps", t="{}, Class I" if reit else "{}"), "pay": g("rate", t="{} of NAV")}
-        if reit:
-            m |= {"lev": g("lev", t="{} leverage ratio"), "cover": g("cover", t="{} from operating cash flow, nine months")}
-        else:
-            m |= {"lev": g("lev", t="{} debt to equity"), "cover": g("core", "div", t="Core EPS of {} against a {} dividend"), "risk": g("na", t="Non-accruals {} at cost")}
-        if f["key"] == "breit":
-            m |= {"exit": g("rep_pct", "cap_q", t="All Q3 requests met, {} of NAV. Quarterly limit is {}"), "risk": g("imp", t="{} of impairments in Q3")}
-        elif f["key"] == "sreit":
-            m |= {"exit": g("cap", t="Only death, disability and very small accounts, up to {} a month for each group"), "risk": g("affo", "affo_py", t="AFFO of {}, from {} a year ago")}
-        else:
-            m["exit"] = ["Sell on Nasdaq at the market price", link(f, F["div"])]
-        out.append({"id": f["key"], "deep": True, "name": f["name"], "ticker": f["short"] if reit else "ARCC", "type": typ, "focus": focus, "asof": f["asof"],
-                    "status": status, "sizeB": F["nav"]["num"] / (1e6 if reit else 1e3), "payPct": round(F["rate"]["num"] * 100, 1), "note": note, "m": m})
-    return out + json.loads((HERE / "funds" / "database.json").read_text())
+        r, F = f["row"], f["facts"]
+        m = {}
+        for field, t in r["m"].items():
+            ns = names(t)
+            first = source_of(f, ns[0] if ns else f["keys"][0])
+            m[field] = [plain(f, t), link(f, F[first]), f'{f["key"]}.{ns[0] if ns else first}']
+        sec, total = tally(f)
+        rec = {"id": f["key"], "deep": True, "name": f["name"], "ticker": r["ticker"], "type": r["type"], "focus": r["focus"],
+               "asof": f["asof"], "status": r["status"], "note": r["note"], "m": m, "sec": [sec, total],
+               "sizeB": round(math(r["size"], F), 2) if r.get("size") else None,
+               "payPct": round(math(r["pay"], F), 1) if r.get("pay") else None}
+        if r.get("req"):
+            q = r["req"]
+            rec["req"] = {"v": math(q["v"], F), "lim": math(q["lim"], F) if q.get("lim") else None,
+                          "f": f'{f["key"]}.{q["fact"]}', "show": F[q["fact"]]["show"],
+                          "limtext": plain(f, q["limtext"]) if q.get("limtext") else None}
+        out.append(rec)
+    return out
 
 
 def main():
@@ -218,25 +289,30 @@ def main():
     panel = {}
     for f in funds:
         for k, x in f["facts"].items():
-            p = {"l": x["label"], "v": x["show"], "p": x["plain"]}
+            p = {"l": x["label"], "v": x["show"], "p": x["plain"], "k": KINDS[kind(f, k)]}
             if "calc" in x:
                 p["c"] = readable(f, x["calc"])
             else:
                 p |= {"d": f["docs"][x["doc"]]["title"], "w": x["where"], "s": x["find"], "u": link(f, x)}
             panel[f"{f['key']}.{k}"] = p
-    page = (HERE / "template.html").read_text()
-    page = page.replace("<!--VIEWS-->", "".join(sheet(f) for f in funds))
-    page = page.replace("/*FACTS*/", json.dumps(panel, ensure_ascii=False).replace("<", "\\u003c"))
     models = {}
     for f in funds:
-        n, w = (lambda k, f=f: f["facts"][k]["num"]), f["whatif"]
-        unit = 1 if w["kind"] == "loss" else 1e3          # put everything in millions
-        models[f["key"]] = {"name": f["name"], "kind": w["kind"], "v": n(w["value"]) / unit, "own": n("own") / unit,
-                            "nav": n("nav") / unit, "ps": n("navps"), "cap": w.get("cap") and n(w["cap"]) * 100, "exit": w.get("exit")}
-    page = page.replace("/*MODELS*/", json.dumps(models))
-    page = page.replace("/*DB*/", json.dumps(database(funds), ensure_ascii=False).replace("<", "\\u003c"))
+        w, n = f.get("whatif") or {}, (lambda k, f=f: f["facts"][k]["num"])
+        mdl = {"name": f["name"], "first": f["keys"][0]}
+        if w.get("cap") or w.get("loss"):
+            u = w["unit"]
+            mdl |= {"v": n(w["value"]) / u, "nav": n("nav") / u, "ps": n("navps"), "own": n(w["own"]) / u if w.get("own") else None,
+                    "cap": n(w["cap"]["fact"]) * 100 if w.get("cap") else None, "loss": bool(w.get("loss"))}
+        if w.get("exit"):
+            mdl["exit"] = {k: w["exit"][k] for k in ("cap", "unit")}
+        models[f["key"]] = mdl
+    # index.html holds the page text; data.js holds the figures that app.js reads.
+    page = (HERE / "template.html").read_text().replace("<!--VIEWS-->", "".join(sheet(f) for f in funds))
     (HERE / "index.html").write_text(page)
-    print(f"Wrote index.html with {len(panel)} figures")
+    data = {"facts": panel, "models": models, "funds": database(funds)}
+    (HERE / "data.js").write_text("// Written by build.py. Do not edit by hand: change the files in funds/ and run python3 build.py.\n"
+                                  "const DATA = " + json.dumps(data, ensure_ascii=False, indent=0).replace("<", "\\u003c") + ";\n")
+    print(f"Wrote index.html with {len(funds)} funds and {len(panel)} figures")
 
 
 if __name__ == "__main__":

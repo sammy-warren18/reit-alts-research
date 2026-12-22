@@ -8,18 +8,19 @@ Built by Sam Warren, a finance student at Michigan State University, with Claude
 
 ## What it does
 
-- **Database:** search, filter and sort 11 funds. A summary at the top shows which funds are open for withdrawals, which are capping them, which are mostly closed and which trade on an exchange.
-- **Fund summaries:** BREIT, SREIT and Ares Capital each get a one-page summary covering what happened this quarter, where the money is invested, how NAV is built up, and the questions investors are likely to ask. Each summary prints as a one-page PDF followed by its source log.
-- **Click any number:** a panel explains what it means in plain English and links to the filing or page it came from.
+- **Withdrawal chart:** the first screen shows how much of each private fund investors asked to withdraw last quarter, against the fund's limit.
+- **Database:** search, filter and sort 11 funds: private REITs (BREIT, SREIT, JLLIPT, AREIT), private credit funds (BCRED, OCIC, Cliffwater's CCLFX), listed lenders (Ares Capital, Blue Owl Capital) and listed REITs (Prologis, Realty Income).
+- **Fund summaries:** every fund gets a one-page summary covering what happened this quarter, where the money is invested, whether investors can get out, whether the payout is covered, and the questions investors are likely to ask. Each summary prints as a one-page PDF followed by its source log.
+- **Click any number:** a panel explains what it means in plain English, labels the kind of source (SEC filing, company release, news or other website), and links to the exact document.
 - **What if:** sliders show how a change in cap rates, a wave of withdrawal requests or a jump in loan defaults would affect investors.
 - **Compare:** up to four funds side by side.
 - **AI features (on the live page only):** ask questions across all the funds, research and add a new fund from the web, and pull recent news for a fund.
 
 ## How the numbers are kept honest
 
-The three detailed summaries are built by a script, `build.py`, that follows three rules:
+Every summary is built by a script, `build.py`, that follows three rules:
 
-1. **Every figure needs a source.** Each one records the document, the section and a phrase to search for. Figures without them are rejected.
+1. **Every figure needs a source.** Each one records the document, the section, a phrase to search for, and the kind of source. Figures without them are rejected. Most figures come straight from SEC filings, and each fund page says how many.
 2. **No typed-in numbers in the writing.** Sentences use placeholders like `{nav}`, and the script fills in the value. Any sentence with a number typed directly into it is rejected, so the text can't contain a figure that isn't sourced.
 3. **Numbers that should agree are checked.** For example, monthly share buybacks have to add up to the quarterly total, and assets minus liabilities have to equal equity. If any check fails, the script stops and no page is made.
 
@@ -31,26 +32,32 @@ In the live tool, AI answers follow the same idea: Claude has to refer to figure
 
 | File | What it is |
 |---|---|
-| `funds/breit.json`, `funds/sreit.json`, `funds/arcc.json` | Sourced figures and the writing for the three detailed summaries |
-| `funds/database.json` | Shorter records for the other eight funds, each figure with a source link |
-| `build.py` | Checks everything and builds the page |
-| `template.html` | Page layout, styling and interactive features |
+| `funds/*.json` | One file per fund: its sourced figures, cross-checks, and the writing for its summary |
+| `build.py` | Checks every fund against the three rules and builds the page. Stops if anything fails |
+| `template.html` | Page layout |
+| `style.css` | Page look, in light and dark mode |
+| `app.js` | Page behavior: source panel, chart, filters, compare, sliders and the AI features |
+| `data.js` | The figures the page reads. Written by `build.py`, never edited by hand |
 | `index.html` | The finished page. Open it in any web browser |
+| `tests/test_build.py` | Automatic tests that prove the rules catch mistakes |
 
 ## Run it yourself
 
-You need Python 3, with no extra packages. From inside the folder, run:
+You need Python 3, with no extra packages. From inside the folder:
 
 ```
-python3 build.py
+python3 build.py          # check every fund and rebuild the page
+python3 -m unittest       # run the automatic tests
 ```
 
-This rebuilds `index.html`. Open it in a browser to use the database, filters, compare tool, source links and sliders. The AI features need the live page on Claude.
+Then open `index.html` in a browser to use the database, chart, filters, compare tool, source links and sliders. The AI features (asking questions, researching a new fund, pulling news) need the live page on Claude.
+
+The tests don't just confirm that today's data passes. They deliberately break things, typing a number into a sentence, deleting a source, making monthly figures stop adding up, and confirm the build catches each one.
 
 ## Limits
 
 - Figures are as of September 30, 2026 unless noted, so they need updating when new quarterly reports come out.
-- BREIT and SREIT come from their SEC 10-Q filings. Ares Capital and the other eight funds also rely on earnings releases, fact sheets, news articles or other websites, and each figure's link shows which.
+- Most figures come from SEC filings (10-Qs, 8-Ks and fund reports). A few come from company releases, news reports or other websites when no filing had them, such as BCRED's and Cliffwater's withdrawal requests, and each one is labeled.
 - Funds report some measures differently. Real estate funds usually state debt as a share of property value, while lenders state it against equity, so read comparisons with care.
 
 ## Disclaimer
