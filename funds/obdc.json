@@ -310,5 +310,32 @@
   "loss": {
    "na": "na"
   }
- }
+ },
+ "letter": [
+  "Adjusted net investment income was {anii} per share, covering our {div} dividend, which includes a {sup} supplemental payment. Net asset value per share rose to {navps} from {navps_q2}.",
+  "New investment commitments of {new} outpaced {rep} of sales and repayments. The portfolio of {cos} companies is {fl_pct} first lien, with a weighted average yield of {yld}.",
+  "Non-accruals were {na} at cost and {na_fv} at fair value. We ended the quarter with net debt to equity of {nde}, {cash} of cash and {undrawn} of undrawn capacity."
+ ],
+ "talk": [
+  [
+   "Who it's built for",
+   "Investors who want private credit income with daily liquidity through a listed stock."
+  ],
+  [
+   "The one-line pitch",
+   "The dividend was covered at {cover}, NAV per share rose to {navps}, and the portfolio is {fl_pct} first lien."
+  ],
+  [
+   "The risk to mention every time",
+   "A thin cushion: adjusted income of {anii} against a {div} dividend. Non-accruals are also {na} at cost."
+  ],
+  [
+   "Can my client get out?",
+   "Yes, any trading day on the NYSE, though the price can differ from NAV of {navps} a share."
+  ],
+  [
+   "If the advisor asks: why is non-accrual so different at cost and fair value?",
+   "Those loans are already valued well below what was lent: {na} of the portfolio at cost, but {na_fv} at fair value. Much of the expected loss is already in NAV."
+  ]
+ ]
 }

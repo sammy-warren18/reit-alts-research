@@ -215,5 +215,33 @@
    "cover": "Core FFO of {cffo} against a {div} dividend",
    "risk": "{occ} average occupancy"
   }
- }
+ },
+ "letter": [
+  "Core FFO was {cffo} per share, up {growth} from a year ago, and we narrowed full-year guidance to {g_lo} to {g_hi}.",
+  "Average occupancy was {occ}. Net effective rents on leases signed were {rent} above the expiring leases, and cash same store NOI grew {ssnoi}.",
+  "Debt was {debitda} adjusted EBITDA and {dmc} of total market value, at an average interest rate of {rint}, and we had {liq} of liquidity.",
+  "We paid dividends of {div} per share for the quarter. Shareholder approval was an important milestone toward our combination with SEGRO."
+ ],
+ "talk": [
+  [
+   "Who it's built for",
+   "Investors who want warehouse exposure and growing earnings, with daily liquidity through the stock."
+  ],
+  [
+   "The one-line pitch",
+   "Core FFO up {growth}, occupancy at {occ}, and rents on new leases {rent} higher than the ones they replace."
+  ],
+  [
+   "The risk to mention every time",
+   "The SEGRO deal adds complexity, and a listed REIT's price moves with the stock market every day, unlike a private REIT's NAV."
+  ],
+  [
+   "Can my client get out?",
+   "Yes, any trading day, by selling the stock at the market price, which can differ from the value of what it owns."
+  ],
+  [
+   "If the advisor asks: why own this instead of a private REIT?",
+   "Daily liquidity and modest debt at {debitda} adjusted EBITDA. The trade-off is that the price moves with the market every day."
+  ]
+ ]
 }

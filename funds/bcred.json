@@ -283,7 +283,7 @@
   "na"
  ],
  "happened": [
-  "Investors asked to withdraw {req_usd} this quarter, about {req_pct} of shares, against the customary {lim} limit.",
+  "Investors asked to withdraw {req_usd} this quarter, {req_pct} of shares, against the customary {lim} limit.",
   "Net assets fell {nav_chg} since year end to {nav}, and NAV per share fell {ps_chg} to {navps}.",
   "Class I shares still returned {retq} in the quarter.",
   "Loans on non-accrual were {na} of the portfolio at cost."
@@ -321,7 +321,7 @@
  "panels": [
   [
    "Can investors get out?",
-   "Partly. Requests were about {req_pct} of shares against a {lim} limit. The fund says it paid about {fill} of requested money within roughly ninety days, and it had {liq} of liquidity."
+   "Partly. Requests were {req_pct} of shares against a {lim} limit. The fund says it paid {fill} of requested money within roughly ninety days, and it had {liq} of liquidity."
   ],
   [
    "Is the payout covered?",
@@ -335,7 +335,7 @@
  "asks": [
   [
    "Why can't everyone get their money back?",
-   "Private loans don't trade daily, so the fund limits buybacks, usually to {lim} a quarter. Requests this quarter were about {req_pct}, so investors got part of what they asked for. The fund had {liq} of liquidity."
+   "Private loans don't trade daily, so the fund limits buybacks, usually to {lim} a quarter. Requests this quarter were {req_pct}, so investors got part of what they asked for. The fund had {liq} of liquidity."
   ],
   [
    "Why is NAV per share falling?",
@@ -359,7 +359,7 @@
    "navps": "{navps}, Class I",
    "pay": "{rate} of NAV, Class I",
    "lev": "{lev} debt to equity",
-   "exit": "Requests about {req_pct} of shares, limit {lim}",
+   "exit": "Requests {req_pct} of shares, limit {lim}",
    "cover": "Class I returned {retq} in the quarter",
    "risk": "Non-accruals {na} at cost, {na_fv} at fair value"
   },
@@ -383,7 +383,35 @@
    "start": 10,
    "step": 0.5,
    "unit": "%",
-   "note": "The usual limit is {lim} a quarter. This quarter's requests were about {req_pct}."
+   "note": "The usual limit is {lim} a quarter. This quarter's requests were {req_pct}."
   }
- }
+ },
+ "letter": [
+  "Class I shares returned {retq} in the quarter, and the annualized distribution rate was {rate}. Net asset value per share was {navps} at the end of September, down {ps_chg} since year end.",
+  "Repurchase demand stayed high. Shareholders submitted {req_usd} of requests this quarter. We paid {fill} of requested money within roughly ninety days and ended the quarter with {liq} of liquidity.",
+  "The portfolio remains senior and diversified: {ss} of debt investments are senior secured, across {cos} companies, with an average loan to value at underwriting of {ltv}. Non-accruals were {na} at cost and {na_fv} at fair value.",
+  "Leverage was {lev}, and {fl} of investments are floating rate, so income moves with interest rates. Net assets were {nav}."
+ ],
+ "talk": [
+  [
+   "Who it's built for",
+   "Investors who want high income from senior loans to large companies and can accept quarterly liquidity that may be limited."
+  ],
+  [
+   "The one-line pitch",
+   "The largest private credit fund here, with {nav} of net assets, a {rate} distribution rate and {ss} senior secured loans."
+  ],
+  [
+   "The risk to mention every time",
+   "Liquidity: requests have run {req_pct} of shares against a {lim} limit, so not everyone gets out at once. NAV per share is down {ps_chg} this year."
+  ],
+  [
+   "Can my client get out?",
+   "Partly. The fund paid {fill} of requested money within roughly ninety days. Clients should expect to wait, or to get part of their request, when demand is high."
+  ],
+  [
+   "If the advisor asks: are the loans going bad?",
+   "Non-accruals are {na} at cost but {na_fv} at fair value, and the average loan to value at underwriting was {ltv}. It's the number to watch."
+  ]
+ ]
 }

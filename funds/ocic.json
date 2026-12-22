@@ -250,7 +250,7 @@
   "req_pct"
  ],
  "happened": [
-  "Investors asked to withdraw {req_usd}, or {req_pct} of shares, against a {lim} tender. Each got about {fillp} of what they asked for.",
+  "Investors asked to withdraw {req_usd}, or {req_pct} of shares, against a {lim} tender. Each got {fillp} of what they asked for.",
   "Requests have eased from {req_q1} in the first quarter and {req_q2} in the second.",
   "Net assets fell {nav_chg} since year end to {nav}, and NAV per share fell to {navps}.",
   "Net investment income rose {nii_chg} from a year ago to {nii}."
@@ -276,7 +276,7 @@
  "panels": [
   [
    "Can investors get out?",
-   "Only in part. Requests were {req_pct} of shares against a {lim} tender, so investors received about {fillp} of their request. The fund had {liq} of liquidity at the end of August."
+   "Only in part. Requests were {req_pct} of shares against a {lim} tender, so investors received {fillp} of their request. The fund had {liq} of liquidity at the end of August."
   ],
   [
    "Is the payout covered?",
@@ -290,7 +290,7 @@
  "asks": [
   [
    "Why is the fund only paying part of each request?",
-   "It offers to buy back {lim} of shares each quarter, but requests came to {req_pct}. So each investor got about {fillp}, and can ask again next quarter."
+   "It offers to buy back {lim} of shares each quarter, but requests came to {req_pct}. So each investor got {fillp}, and can ask again next quarter."
   ],
   [
    "Are withdrawals getting worse?",
@@ -340,5 +340,33 @@
    "unit": "%",
    "note": "The tender is {lim} a quarter. This quarter's requests were {req_pct}."
   }
- }
+ },
+ "letter": [
+  "Net investment income rose to {nii} for the quarter, up {nii_chg} from a year ago. Net asset value per Class I share was {navps} at the end of September, and the annualized distribution rate was {rate}.",
+  "Repurchase requests continued to ease. Requests were {req_pct} of shares this quarter, down from {req_q2} in the second quarter and {req_q1} in the first. We fulfilled our {lim} tender on a pro rata basis, paying {fillp} of each request.",
+  "We ended August with {liq} of available liquidity. Non-accruals were {na} at the end of June, and {fl} of the debt portfolio is floating rate.",
+  "Net assets were {nav} at quarter end, down {nav_chg} since year end."
+ ],
+ "talk": [
+  [
+   "Who it's built for",
+   "Investors seeking high income from senior loans who can wait for liquidity, since tenders are limited to {lim} a quarter."
+  ],
+  [
+   "The one-line pitch",
+   "A {rate} distribution rate, net investment income growing to {nii}, and very low non-accruals at {na}."
+  ],
+  [
+   "The risk to mention every time",
+   "Liquidity. Requests were {req_pct} of shares against a {lim} tender, so investors got {fillp} of what they asked for."
+  ],
+  [
+   "Can my client get out?",
+   "In part. Each quarter the fund buys back {lim}, and when requests exceed that, everyone gets the same share. Requests have been easing, from {req_q1} to {req_pct}."
+  ],
+  [
+   "If the advisor asks: should my client tender now?",
+   "That's the client's call. Share the facts: requests are falling, income is growing, and each tender pays {fillp} of a request."
+  ]
+ ]
 }

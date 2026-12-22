@@ -550,5 +550,33 @@
    "lim": "cap_q*100",
    "fact": "rep_pct"
   }
- }
+ },
+ "letter": [
+  "Your Class I shares returned {ytd} so far this year, and the fund has paid an annualized distribution rate of {rate}. Net asset value was {nav}, or {navps} per Class I share, at the end of September.",
+  "Shareholders redeemed {rep_pct} of NAV during the quarter, well within the {cap_q} quarterly limit, and every request was met. Available liquidity was {liq} in early November.",
+  "We recorded {imp} of impairments this quarter, mostly {imp_cf} from lowering our cash flow assumptions on certain properties. These accounting write-downs are part of the quarter's net loss of {loss}. AFFO was {affo}, down {affo_chg} from a year ago.",
+  "We continued to invest in data centers, putting {qts} into QTS projects. Data centers are now {m2} of the real estate portfolio, alongside rental housing at {m1} and industrial at {m3}. Occupancy across {props} properties was {occ}."
+ ],
+ "talk": [
+  [
+   "Who it's built for",
+   "Investors who want real estate income from a large, diversified portfolio and can accept limited liquidity: up to {cap_m} of NAV a month and {cap_q} a quarter."
+  ],
+  [
+   "The one-line pitch",
+   "One of the largest private REITs, with {nav} of NAV across {props} properties, a {rate} distribution rate and a {ytd} total return this year."
+  ],
+  [
+   "The risk to mention every time",
+   "Liquidity is limited, and AFFO doesn't fully cover the payout: {affo} for the quarter against {dist} declared. Debt is {lev} of the portfolio."
+  ],
+  [
+   "Can my client get out?",
+   "Yes, within limits. Every request was met this quarter, at {rep_pct} of NAV. If requests ever pass {cap_q} in a quarter, everyone gets paid part of their request."
+  ],
+  [
+   "If the advisor asks: why did it write down properties?",
+   "It took {imp} of impairments, mostly from lower cash flow forecasts. It's an accounting charge, and total return this year was still {ytd}."
+  ]
+ ]
 }

@@ -69,6 +69,7 @@ def check(fund, quiet=False):
     text += [part for group in (fund["panels"], fund["asks"]) for pair in group for part in pair]
     if wi.get("exit"):
         text.append(wi["exit"]["note"])
+    text += fund.get("letter", []) + [part for pair in fund.get("talk", []) for part in pair]
     if row.get("req", {}).get("limtext"):
         text.append(row["req"]["limtext"])
     for t in text:
@@ -77,6 +78,9 @@ def check(fund, quiet=False):
         for name in names(t):
             if name not in facts:
                 problems.append(f"unknown fact {{{name}}} in: {t}")
+        for word, name in re.findall(r"\b(about|over|under) \{(\w+)\}", t, re.I):
+            if name in facts and str(facts[name].get("show", "")).lower().startswith(("about", "over", "under")):
+                problems.append(f"doubled word '{word}' before {{{name}}} in: {t}")
 
     # Rule 3: numbers that should agree
     fund["results"] = []
@@ -195,6 +199,28 @@ def whatif(fund):
     return f'<div class="part live" id="p-{k}-whatif"><h2>Change the assumptions</h2><p class="note">An illustration, not a forecast.</p>{blocks}</div>'
 
 
+def letter(fund):
+    """A draft quarterly letter to shareholders, written from the sourced figures only."""
+    k = fund["key"]
+    paras = "".join(f"<p>{fill(fund, t)}</p>" for t in fund["letter"])
+    return f'''<div class="part live" id="p-{k}-letter"><h2>Draft quarterly letter</h2>
+  <p class="note">Practice draft written by Claude for this student project, from the figures in the source log. Not written, reviewed or approved by {esc(fund["name"])}.</p>
+  <article class="letter" id="{k}-lt"><header><strong>{esc(fund["name"])}</strong><span>Quarterly update, period ended {fund["asof"]}</span></header>
+   <p>Dear shareholders,</p>{paras}
+   <p>Every figure in this letter links to its source. Thank you for your continued investment.</p>
+   <footer>Draft for practice only. Not investment advice.</footer></article>
+  <button class="act ghost" data-copy="{k}-lt">Copy letter text</button> <span class="note" id="{k}-lt-m" aria-live="polite"></span></div>'''
+
+
+def advisor(fund):
+    """How a wholesaler would explain the fund to a financial advisor."""
+    k = fund["key"]
+    cards = "".join(f'<div><h3>{esc(h)}</h3><p>{fill(fund, t)}</p></div>' for h, t in fund["talk"])
+    return f'''<div class="part live" id="p-{k}-advisor"><h2>Advisor talking points</h2>
+  <p class="note">How someone in a wholesale or investor relations role might explain {esc(fund["short"])} to a financial advisor. Practice material, not a recommendation.</p>
+  <div class="talk">{cards}</div></div>'''
+
+
 def ask(fund):
     k = fund["key"]
     qs = "".join(f'<button class="q" data-q="{k}.{i}">{esc(q)}</button>' for i, (q, _) in enumerate(fund["asks"]))
@@ -228,7 +254,7 @@ def sheet(fund):
     if not right:
         right = f'<h3>In short</h3><p class="lede2">{esc(fund["row"]["note"])}</p>'
     sec, total = tally(fund)
-    tabs = [("", "Summary")] + ([("-whatif", "What if")] if fund.get("whatif") else []) + [("-ask", "Ask"), ("-sources", "Sources")]
+    tabs = [("", "Summary"), ("-letter", "Letter"), ("-advisor", "Advisor")] + ([("-whatif", "What if")] if fund.get("whatif") else []) + [("-ask", "Ask"), ("-sources", "Sources")]
     checks = (f'{len(fund["results"])} cross-checks passed: {esc("; ".join(r[0].lower() + r[1:] for r in fund["results"]))}.'
               if fund["results"] else "This filing has too few overlapping numbers for a cross-check, so open the sources to confirm.")
     return f'''
@@ -246,7 +272,7 @@ def sheet(fund):
   <div class="asks"><h3>Questions investors are likely to ask</h3><ul>{"".join(f'<li><button class="q" data-q="{k}.{i}">{esc(q)}</button></li>' for i, (q, _) in enumerate(fund["asks"]))}</ul></div>
   <footer>Independent student project by Sam Warren. Not affiliated with or approved by the fund, and not investment advice.</footer>
  </article>
- {whatif(fund)}{ask(fund)}
+ {letter(fund)}{advisor(fund)}{whatif(fund)}{ask(fund)}
  <section class="log part" id="p-{k}-sources"><h2>Source log</h2>
   <p>AI pulled these figures from the documents linked below, and each one is labeled by the kind of source behind it. Open a source to confirm any of them. {len(F)} figures, {sec} of {total} filed figures from SEC filings. {checks}</p>
   <table class="stack"><thead><tr><th>Figure</th><th>Value</th><th>Source type</th><th>Source</th></tr></thead><tbody>{log}</tbody></table></section>

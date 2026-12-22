@@ -167,7 +167,7 @@
   "req"
  ],
  "happened": [
-  "About {req} of shares were tendered in the fourth-quarter offer, against an offer of {offer}, according to a Bloomberg report.",
+  "{req} of shares were tendered in the fourth-quarter offer, against an offer of {offer}, according to a Bloomberg report.",
   "Net assets fell {nav_chg} over the year to {nav}.",
   "S&P cut the fund's credit rating to {sp}, citing higher leverage.",
   "Since inception, the fund has returned {itd} a year, with realized loan losses of about {loss} a year."
@@ -187,7 +187,7 @@
  "panels": [
   [
    "Can investors get out?",
-   "Quarterly, and only in part when demand is high. The fund must offer to buy back at least {offer} each quarter and may add {extra}. Requests ran about {req}."
+   "Quarterly, and only in part when demand is high. The fund must offer to buy back at least {offer} each quarter and may add {extra}. Requests ran {req}."
   ],
   [
    "Is the payout covered?",
@@ -205,7 +205,7 @@
   ],
   [
    "Why are so many investors asking to leave?",
-   "The figures used here don't give a reason. Requests ran about {req}, and S&P cited higher leverage when it cut the rating to {sp}."
+   "The figures used here don't give a reason. Requests ran {req}, and S&P cited higher leverage when it cut the rating to {sp}."
   ],
   [
    "Has it lost money on loans?",
@@ -224,7 +224,7 @@
    "size": "{nav} net assets",
    "navps": "{navps}, October",
    "pay": "{rate} distribution rate, February",
-   "exit": "About {req} asked to leave, offer {offer}",
+   "exit": "{req} asked to leave, offer {offer}",
    "cover": "Returned {itd} a year since inception",
    "risk": "S&P rating cut to {sp}"
   },
@@ -242,7 +242,34 @@
    "start": 15,
    "step": 0.5,
    "unit": "%",
-   "note": "The fund offers {offer} each quarter and may add {extra}. Requests ran about {req}."
+   "note": "The fund offers {offer} each quarter and may add {extra}. Requests ran {req}."
   }
- }
+ },
+ "letter": [
+  "Since inception, the fund has delivered an annualized net return of {itd}, with annualized volatility of {sd} and realized losses averaging {loss} a year. Net assets were {nav} at the end of September, down {nav_chg} over the year.",
+  "As an interval fund, we offer to repurchase at least {offer} of shares each quarter and may add up to {extra} more. Our latest offer was made at a net asset value of {navps} per share.",
+  "Senior secured loans make up {ss} of net assets."
+ ],
+ "talk": [
+  [
+   "Who it's built for",
+   "Investors who want diversified private loan exposure across many managers and accept quarterly liquidity of at least {offer}."
+  ],
+  [
+   "The one-line pitch",
+   "An annualized return of {itd} since inception, with low volatility of {sd} and realized losses of only {loss} a year."
+  ],
+  [
+   "The risk to mention every time",
+   "Demand to exit: requests ran {req} against a {offer} offer, and S&P cut the rating to {sp}, citing higher leverage."
+  ],
+  [
+   "Can my client get out?",
+   "Each quarter the fund buys back at least {offer}, possibly {extra} more. When requests run higher, everyone is prorated, though holdings {small} may be paid in full."
+  ],
+  [
+   "If the advisor asks: why is the volatility so low?",
+   "Private loans are valued, not traded, so their prices move less. The steadiness is real, but it can understate risk."
+  ]
+ ]
 }

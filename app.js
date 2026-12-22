@@ -76,12 +76,13 @@ const tag=s=>mk('span',s,'tag'+(s==='Capped'||s==='Mostly closed'?' bad':''));
 const load=()=>{const ids=new Set(SEED.map(f=>f.id));funds=[...SEED,...mine.filter(f=>!ids.has(f.id))];
  for(const f of funds)for(const k in f.m)F['db.'+f.id+'_'+k]={l:f.name+': '+(FIELD[k]?.[0]||k),v:f.m[k][0],p:FIELD[k]?.[1]||'',d:host(f.m[k][1])+(f.live?'. Found by Claude on the web, not checked yet.':''),u:safe(f.m[k][1]),k:f.live?'Other website':undefined};
  const t=el('type'),v=t.value;t.replaceChildren(new Option('All types',''),...TYPE.filter(x=>funds.some(f=>f.type===x)).map(x=>new Option(x,x)));t.value=v;chart();paint();compare();if(cur)profile()};
-const chart=()=>{const rows=funds.filter(f=>f.req||f.status==='Mostly closed').sort((a,b)=>(b.req?b.req.v:99)-(a.req?a.req.v:99)),top=Math.max(20,...rows.map(f=>f.req?Math.ceil(f.req.v):0));
+const chart=()=>{let labeled=false;const rows=funds.filter(f=>f.req||f.status==='Mostly closed').sort((a,b)=>(b.req?b.req.v:99)-(a.req?a.req.v:99)),top=Math.max(20,...rows.map(f=>f.req?Math.ceil(f.req.v):0));
  el('req').replaceChildren(...rows.map(f=>{const r=mk('div',null,'rq'),a=mk('a',f.ticker),t=mk('i');a.href=href(f);
   if(!f.req){t.append(mk('em','Closed to most investors'));r.append(a,t,mk('span'));return r}
   const b=mk('b');b.style.width=f.req.v/top*100+'%';if(f.req.lim!=null&&f.req.v>f.req.lim)b.className='over';t.append(b);
   if(f.req.lim!=null){const l=mk('s');l.style.left=f.req.lim/top*100+'%';t.append(l)}else if(f.req.limtext)t.append(mk('em',f.req.limtext));
-  const n=mk('button',f.req.show,'n');n.type='button';n.dataset.f=f.req.f;r.append(a,t,n);return r}))};
+  const n=mk('button',f.req.show,'n');n.type='button';n.dataset.f=f.req.f;r.append(a,t,n);return r}));
+ const ax=mk('div',null,'rq axis'),ti=mk('i');for(let v=0;v<=top;v+=5){const sp=mk('span',v===5?'5% limit':v+'%');if(v===5)sp.className='lim';else if(v>0&&v<top)sp.className='minor';sp.style.left=v/top*100+'%';if(v===top)sp.style.transform='translateX(-100%)';ti.append(sp)}ax.append(mk('span'),ti,mk('span'));el('req').append(ax)};
 const paint=()=>{const q=el('find').value.trim().toLowerCase(),t=el('type').value,s=el('sort').value;
  el('mix').replaceChildren(...STAT.map(x=>{const n=funds.filter(f=>f.status===x).length,b=mk('button');b.style.setProperty('--n',n||.5);b.setAttribute('aria-pressed',only===x);b.append(mk('strong',n),mk('span',x==='Capped'?'Capped, over the limit':x==='Listed'?'Listed, sell any day':x));b.onclick=()=>{only=only===x?'':x;paint()};return b}));
  const key={size:f=>-(f.sizeB??-1),pay:f=>-(f.payPct??-1),name:f=>f.name}[s];
@@ -150,6 +151,9 @@ const askAll=async()=>{const q=el('askq').value.trim(),b=el('askb'),web=el('askw
 el('askf').addEventListener('submit',e=>{e.preventDefault();askAll()});
 el('tryq').onclick=e=>{if(e.target.matches('button')){el('askq').value=e.target.textContent;askAll()}};
 
+// Copy a draft letter as plain text
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const m=el(b.dataset.copy+'-m');
+ try{await navigator.clipboard.writeText(el(b.dataset.copy).innerText);m.textContent='Copied.'}catch{m.textContent='Copying is blocked here. Select the letter and copy it instead.'}});
 // ---------- 6. Page routing: the address after # decides which view shows ----------
 const go=()=>{let h=location.hash.slice(1),k=h.split('-')[0];if(k==='fund'){cur=h.slice(5)}else{if(!el('v-'+k))k=h='database';if(M[k]&&!el('p-'+h))h=k;cur=M[k]?k:null}
  document.querySelectorAll('.view').forEach(v=>v.hidden=v.id!=='v-'+k);document.querySelectorAll('.part').forEach(p=>p.hidden=p.id!=='p-'+h);

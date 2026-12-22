@@ -3413,7 +3413,7 @@ const DATA = {
 "bcred.lev"
 ],
 "exit": [
-"Requests about about 10% of shares, limit 5%",
+"Requests about 10% of shares, limit 5%",
 "https://www.bnnbloomberg.ca/business/company-news/2026/09/03/blackstone-private-credit-fund-maintains-5-cap-as-redemption-requests-remain-high#:~:text=about%2010%20per%20cent",
 "bcred.req_pct"
 ],
@@ -3530,7 +3530,7 @@ const DATA = {
 "cclfx.rate"
 ],
 "exit": [
-"About about 15% asked to leave, offer 5%",
+"about 15% asked to leave, offer 5%",
 "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/#:~:text=15%25%20Want%20Out",
 "cclfx.req"
 ],

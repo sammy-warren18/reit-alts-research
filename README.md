@@ -12,6 +12,8 @@ Built by Sam Warren, a finance student at Michigan State University, with Claude
 - **Database:** search, filter and sort 11 funds: private REITs (BREIT, SREIT, JLLIPT, AREIT), private credit funds (BCRED, OCIC, Cliffwater's CCLFX), listed lenders (Ares Capital, Blue Owl Capital) and listed REITs (Prologis, Realty Income).
 - **Fund summaries:** every fund gets a one-page summary covering what happened this quarter, where the money is invested, whether investors can get out, whether the payout is covered, and the questions investors are likely to ask. Each summary prints as a one-page PDF followed by its source log.
 - **Click any number:** a panel explains what it means in plain English, labels the kind of source (SEC filing, company release, news or other website), and links to the exact document.
+- **Draft investor letter:** each fund has a one-page draft quarterly letter to shareholders, the kind an investor relations team writes. It follows the same rules as everything else: no typed-in numbers, every figure linked to its source.
+- **Advisor talking points:** how someone in a wholesale or investor relations role might explain each fund to a financial advisor, including the risk to mention every time and how to answer "can my client get out?"
 - **What if:** sliders show how a change in cap rates, a wave of withdrawal requests or a jump in loan defaults would affect investors.
 - **Compare:** up to four funds side by side.
 - **AI features (on the live page only):** ask questions across all the funds, research and add a new fund from the web, and pull recent news for a fund.

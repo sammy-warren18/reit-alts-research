@@ -53,6 +53,12 @@ class RulesCatchMistakes(unittest.TestCase):
         _, problems = build.check(fund, quiet=True)
         self.assertTrue(any("unknown fact" in p for p in problems))
 
+    def test_catches_a_doubled_about(self):
+        fund = raw("ocic")
+        fund["happened"][0] = "Each investor got about {fillp} of their request."   # the figure already says "about"
+        _, problems = build.check(fund, quiet=True)
+        self.assertTrue(any("doubled word" in p for p in problems))
+
     def test_rule_three_catches_numbers_that_dont_add_up(self):
         fund = raw("breit")
         fund["facts"]["rep_jul"]["num"] += 1_000_000   # monthly buybacks no longer sum to the quarter
