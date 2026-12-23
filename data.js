@@ -890,21 +890,54 @@ const DATA = {
 "u": "https://www.crowdfundedwealth.com/articles/jll-income-property-trust-10-q-q3-2026-nav-repurchases#:~:text=11.27"
 },
 "jllipt.div": {
-"l": "Monthly distribution per share",
+"l": "Monthly distribution per share, before class fees",
 "v": "$0.0525",
-"p": "Cash paid on each share every month.",
+"p": "Cash declared on each share every month. Some share classes pay a servicing fee out of it.",
 "k": "SEC filing",
 "d": "JLLIPT Form 10-Q, Q3 2026",
 "w": "Distributions",
 "s": "0.0525",
 "u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=0.0525"
 },
+"jllipt.div_a": {
+"l": "Q3 distribution per share, Class A",
+"v": "$0.13329",
+"p": "Cash paid on each Class A share for the quarter, after the class servicing fee.",
+"k": "Company release",
+"d": "JLLIPT stockholder letter, Q3 2026",
+"w": "Performance table, Class A row",
+"s": "$0.13329",
+"u": "https://s3.us-east-1.amazonaws.com/jllipt/uploads/literature/Stockholder-Communications/Stockholder-Letter-Q3-2026.pdf#:~:text=%240.13329"
+},
+"jllipt.navps_q2": {
+"l": "NAV per share, Class A, June 30, 2026",
+"v": "$11.26",
+"p": "Value of one Class A share at the end of the prior quarter. The fund measures its distribution rate against this.",
+"k": "Company release",
+"d": "JLLIPT stockholder letter, Q3 2026",
+"w": "Notes, NAV per share by class",
+"s": "our NAV per share was $11.27, $11.27, $11.29, $11.26",
+"u": "https://s3.us-east-1.amazonaws.com/jllipt/uploads/literature/Stockholder-Communications/Stockholder-Letter-Q3-2026.pdf#:~:text=our%20NAV%20per%20share%20was%20%2411.27%2C%20%2411.27%2C%20%2411.29%2C%20%2411.26"
+},
 "jllipt.rate": {
-"l": "Yearly payout as a share of NAV",
-"v": "5.6%",
-"p": "Twelve monthly payouts divided by NAV per share. Think of it as the fund's yield.",
-"k": "Other website",
-"c": "12 × $0.0525 ÷ $11.27"
+"l": "Annualized distribution rate, Class A",
+"v": "4.74%",
+"p": "A year of payouts as a share of NAV, after the class servicing fee. Think of it as the yield a Class A investor gets.",
+"k": "Company release",
+"d": "JLLIPT stockholder letter, Q3 2026",
+"w": "Performance table, Class A row",
+"s": "4.74%",
+"u": "https://s3.us-east-1.amazonaws.com/jllipt/uploads/literature/Stockholder-Communications/Stockholder-Letter-Q3-2026.pdf#:~:text=4.74%25"
+},
+"jllipt.rate_mi": {
+"l": "Annualized distribution rate, Class M-I",
+"v": "5.60%",
+"p": "The same yield for Class M-I shares, which pay no servicing fee.",
+"k": "Company release",
+"d": "JLLIPT stockholder letter, Q3 2026",
+"w": "Performance table, Class M-I row",
+"s": "5.60%",
+"u": "https://s3.us-east-1.amazonaws.com/jllipt/uploads/literature/Stockholder-Communications/Stockholder-Letter-Q3-2026.pdf#:~:text=5.60%25"
 },
 "jllipt.lev": {
 "l": "Leverage ratio",
@@ -1235,21 +1268,21 @@ const DATA = {
 "u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm#:~:text=Total%202026%20acquisitions"
 },
 "areit.red": {
-"l": "Redemptions paid in Q3",
-"v": "$24.5 million",
-"p": "Money paid to investors who asked to leave. Every eligible request was met.",
+"l": "Redemptions requested, July to September",
+"v": "$27 million",
+"p": "Money investors asked to take out, counting common stock and partnership units. Every request was paid in full.",
 "k": "SEC filing",
-"d": "AREIT Form 10-Q, Q3 2026",
-"w": "Statements of Equity",
-"s": "Redemptions of common stock (2,978)",
-"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm#:~:text=Redemptions%20of%20common%20stock%20%282%2C978%29"
+"d": "AREIT Form 8-K, October 15, 2026",
+"w": "Item 8.01, Update on Our Assets and Activities",
+"s": "respectively, was $27 million",
+"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026066024/are-20260930.htm#:~:text=respectively%2C%20was%20%2427%20million"
 },
 "areit.req": {
-"l": "Q3 redemptions as a share of NAV, approximate",
-"v": "0.6%",
-"p": "Redemptions divided by September NAV. Approximate, because NAV moved during the quarter.",
+"l": "Q3 redemption requests as a share of NAV, approximate",
+"v": "0.7%",
+"p": "Requests divided by September NAV. Both count common stock and partnership units. Approximate, because NAV moved during the quarter.",
 "k": "SEC filing",
-"c": "100 × $24.5 million ÷ $3.95 billion"
+"c": "100 × $27 million ÷ $3.95 billion"
 },
 "areit.lim_m": {
 "l": "Monthly redemption limit",
@@ -2059,12 +2092,12 @@ const DATA = {
 "u": "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/#:~:text=A%2D"
 },
 "cclfx.rate": {
-"l": "Distribution rate, February 2026",
+"l": "Distribution rate, January 31, 2026",
 "v": "9.5%",
-"p": "A year of payouts as a share of NAV, as of February.",
+"p": "A year of payouts as a share of NAV, as of the end of January.",
 "k": "Company release",
 "d": "Cliffwater fact sheet, February 2026",
-"w": "Fact sheet",
+"w": "Fund overview, with the date in footnote 4",
 "s": "Distribution Rate",
 "u": "https://missionwealth.com/wp-content/uploads/2026/03/CCLFX-Fact-Page-Feb-2026.pdf#:~:text=Distribution%20Rate"
 },
@@ -3288,8 +3321,8 @@ const DATA = {
 "jllipt.navps"
 ],
 "pay": [
-"About 5.6% of NAV",
-"https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=0.0525",
+"4.74% of NAV, Class A",
+"https://s3.us-east-1.amazonaws.com/jllipt/uploads/literature/Stockholder-Communications/Stockholder-Letter-Q3-2026.pdf#:~:text=4.74%25",
 "jllipt.rate"
 ],
 "lev": [
@@ -3315,10 +3348,10 @@ const DATA = {
 },
 "sec": [
 24,
-25
+29
 ],
 "sizeB": 2.27,
-"payPct": 5.6,
+"payPct": 4.7,
 "req": {
 "v": 3.2471232022719994,
 "lim": 5,
@@ -3359,8 +3392,8 @@ const DATA = {
 "areit.lev"
 ],
 "exit": [
-"All eligible requests met, about 0.6% of NAV",
-"https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm#:~:text=Redemptions%20of%20common%20stock%20%282%2C978%29",
+"All requests met, about 0.7% of NAV",
+"https://www.sec.gov/Archives/edgar/data/0001327978/000162828026066024/are-20260930.htm#:~:text=respectively%2C%20was%20%2427%20million",
 "areit.req"
 ],
 "cover": [
@@ -3381,10 +3414,10 @@ const DATA = {
 "sizeB": 3.95,
 "payPct": 5.1,
 "req": {
-"v": 0.6195382842434465,
+"v": 0.6829516055433411,
 "lim": null,
 "f": "areit.req",
-"show": "0.6%",
+"show": "0.7%",
 "limtext": "Monthly limit 2% of NAV"
 }
 },
@@ -3532,7 +3565,7 @@ const DATA = {
 "cclfx.navps"
 ],
 "pay": [
-"9.5% distribution rate, February",
+"9.5% distribution rate, January",
 "https://missionwealth.com/wp-content/uploads/2026/03/CCLFX-Fact-Page-Feb-2026.pdf#:~:text=Distribution%20Rate",
 "cclfx.rate"
 ],

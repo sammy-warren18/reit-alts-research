@@ -11,6 +11,12 @@
    "url": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm",
    "kind": "sec",
    "units": "thousands"
+  },
+  "k": {
+   "title": "AREIT Form 8-K, October 15, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026066024/are-20260930.htm",
+   "kind": "sec",
+   "units": "thousands"
   }
  },
  "facts": {
@@ -108,19 +114,19 @@
    "plain": "Money spent buying properties from January through September."
   },
   "red": {
-   "label": "Redemptions paid in Q3",
-   "show": "$24.5 million",
-   "num": 24493,
-   "find": "Redemptions of common stock (2,978)",
-   "doc": "q",
-   "where": "Statements of Equity",
-   "plain": "Money paid to investors who asked to leave. Every eligible request was met."
+   "label": "Redemptions requested, July to September",
+   "show": "$27 million",
+   "num": 27000,
+   "find": "respectively, was $27 million",
+   "doc": "k",
+   "where": "Item 8.01, Update on Our Assets and Activities",
+   "plain": "Money investors asked to take out, counting common stock and partnership units. Every request was paid in full."
   },
   "req": {
-   "label": "Q3 redemptions as a share of NAV, approximate",
+   "label": "Q3 redemption requests as a share of NAV, approximate",
    "calc": "100*red/nav",
    "fmt": "num_pct1",
-   "plain": "Redemptions divided by September NAV. Approximate, because NAV moved during the quarter."
+   "plain": "Requests divided by September NAV. Both count common stock and partnership units. Approximate, because NAV moved during the quarter."
   },
   "lim_m": {
    "label": "Monthly redemption limit",
@@ -319,7 +325,7 @@
   "cover"
  ],
  "happened": [
-  "Investors redeemed {red} this quarter, and every eligible request was met.",
+  "Investors asked to redeem {red} this quarter, and every request was paid in full.",
   "The fund grew to {nav}, up {nav_gr} since year end, and bought {acq} of property this year.",
   "NAV per share rose to {navps} from {navps_ye} at year end.",
   "Operating cash flow covered only {cover} of distributions over nine months, with {other_pct} from other sources."
@@ -351,7 +357,7 @@
  "panels": [
   [
    "Can investors get out?",
-   "Yes. Every eligible request was met. Redemptions are capped at {lim_m} a month, and this quarter's came to about {req}."
+   "Yes. Every request was paid in full. Redemptions are capped at {lim_m} a month, and this quarter's came to about {req}."
   ],
   [
    "Is the payout covered?",
@@ -389,7 +395,7 @@
    "navps": "{navps}",
    "pay": "About {rate} of NAV",
    "lev": "{lev} leverage ratio",
-   "exit": "All eligible requests met, about {req} of NAV",
+   "exit": "All requests met, about {req} of NAV",
    "cover": "{cover} from operating cash flow, nine months",
    "risk": "Net loss of {loss} in the quarter"
   },
@@ -413,7 +419,7 @@
  },
  "letter": [
   "Net asset value per share rose to {navps} from {navps_ye} at year end, and total NAV reached {nav}, up {nav_gr} since December. We declared distributions of {qdist} per share for the quarter.",
-  "Every eligible redemption request was met. Shareholders redeemed {red} in the quarter, about {req} of NAV, against a monthly limit of {lim_m}.",
+  "Every redemption request was paid in full. Investors asked to redeem {red} in the quarter, about {req} of NAV, against a monthly limit of {lim_m}.",
   "We grew the portfolio this year with {acq} of property purchases. We now own {props} properties, {occ} leased, with residential at {m1} and industrial at {m2} of segment assets.",
   "Distributions are not yet covered by operations. Over nine months, operating cash flow funded {cover} of the {d9} we distributed, with {other_pct} from other sources. Leverage was {lev}, below our target range."
  ],
@@ -432,7 +438,7 @@
   ],
   [
    "Can my client get out?",
-   "Yes. Every eligible request was met, and redemptions this quarter were only about {req} of NAV, under the {lim_m} monthly limit."
+   "Yes. Every request was paid in full, and redemptions this quarter were only about {req} of NAV, under the {lim_m} monthly limit."
   ],
   [
    "If the advisor asks: where does the rest of the payout come from?",
