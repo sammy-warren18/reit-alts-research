@@ -42,7 +42,7 @@ const DATA = {
 "u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm#:~:text=9.3%25"
 },
 "breit.rate": {
-"l": "Annualized distribution rate, Class I",
+"l": "Average annualized distribution rate, Q3, Class I",
 "v": "4.6%",
 "p": "A year of payouts as a share of NAV. Think of it as the fund's yield.",
 "k": "SEC filing",
@@ -487,7 +487,7 @@ const DATA = {
 "u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm#:~:text=%280.6%29%25"
 },
 "sreit.rate": {
-"l": "Annualized distribution rate, Class I",
+"l": "Average annualized distribution rate, Q3, Class I",
 "v": "4.8%",
 "p": "A year of payouts as a share of NAV. Think of it as the fund's yield.",
 "k": "SEC filing",
