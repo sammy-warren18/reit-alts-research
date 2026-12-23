@@ -81,7 +81,7 @@
    "label": "Base dividend per share",
    "show": "$0.31",
    "num": 0.31,
-   "find": "Dividends declared totaled $0.32 per share",
+   "find": "Base dividend declared per share",
    "doc": "pr",
    "where": "Highlights",
    "plain": "The regular part of the dividend."
@@ -90,7 +90,7 @@
    "label": "Supplemental dividend per share",
    "show": "$0.01",
    "num": 0.01,
-   "find": "Dividends declared totaled $0.32 per share",
+   "find": "supplemental dividend of $0.01 per share",
    "doc": "pr",
    "where": "Highlights",
    "plain": "An extra payout on top of the base dividend."
@@ -112,6 +112,7 @@
    "show": "1.13x",
    "num": 1.13,
    "find": "Net debt-to-equity",
+   "first": true,
    "doc": "pr",
    "where": "Select Financial Highlights",
    "plain": "Borrowing minus cash, for each dollar of investor money."
@@ -120,7 +121,7 @@
    "label": "Loans on non-accrual, at cost",
    "show": "2.9%",
    "num": 0.029,
-   "find": "Investments on non-accrual represented",
+   "find": "represented 2.9% and 0.8% of the portfolio",
    "doc": "pr",
    "where": "Highlights",
    "plain": "Loans where the company has stopped counting interest because payment is doubtful."
@@ -129,7 +130,7 @@
    "label": "Loans on non-accrual, at fair value",
    "show": "0.8%",
    "num": 0.008,
-   "find": "Investments on non-accrual represented",
+   "find": "represented 2.9% and 0.8% of the portfolio",
    "doc": "pr",
    "where": "Highlights",
    "plain": "The same loans at today's estimated value."
@@ -138,7 +139,7 @@
    "label": "First-lien loans at fair value",
    "show": "$11.0 billion",
    "num": 11017777,
-   "find": "First-lien senior secured debt investments",
+   "find": "First-lien senior secured debt",
    "doc": "pr",
    "where": "Portfolio composition",
    "plain": "Loans repaid first if a borrower fails."
@@ -147,7 +148,7 @@
    "label": "First-lien share of the portfolio",
    "show": "73.1%",
    "num": 73.1,
-   "find": "First-lien senior secured debt investments",
+   "find": "First-lien senior secured debt",
    "doc": "pr",
    "where": "Portfolio composition",
    "plain": "First-lien loans as a share of all investments."
@@ -189,7 +190,7 @@
    "label": "Cash and restricted cash",
    "show": "$373 million",
    "num": 373,
-   "find": "As of September 30, 2026, the Company had $373 million",
+   "find": "$373 million in cash and restricted cash",
    "doc": "pr",
    "where": "Liquidity and Capital Resources",
    "plain": "Cash on hand."
@@ -198,7 +199,7 @@
    "label": "Debt outstanding (principal)",
    "show": "$8.3 billion",
    "num": 8.3,
-   "find": "As of September 30, 2026, the Company had $373 million",
+   "find": "$8.3 billion in total principal value of debt outstanding",
    "doc": "pr",
    "where": "Liquidity and Capital Resources",
    "plain": "The face amount the company has to repay."
@@ -207,7 +208,7 @@
    "label": "Undrawn borrowing capacity",
    "show": "$3.2 billion",
    "num": 3.2,
-   "find": "As of September 30, 2026, the Company had $373 million",
+   "find": "$3.2 billion of undrawn capacity",
    "doc": "pr",
    "where": "Liquidity and Capital Resources",
    "plain": "Credit it can still draw."

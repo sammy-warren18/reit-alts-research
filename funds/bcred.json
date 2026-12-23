@@ -127,7 +127,7 @@
    "label": "Annualized distribution rate, Class I",
    "show": "9.2%",
    "num": 0.092,
-   "find": "9.2% annualized distribution rate",
+   "find": "currently delivering a 9.2% annualized distribution rate",
    "doc": "l",
    "where": "Portfolio commentary",
    "plain": "A year of payouts as a share of NAV. Think of it as the fund's yield."
@@ -163,7 +163,7 @@
    "label": "Loans on non-accrual, at fair value",
    "show": "1.7%",
    "num": 0.017,
-   "find": "non-accruals were 2.7% at cost",
+   "find": "and 1.7% at fair value",
    "doc": "l",
    "where": "Portfolio commentary",
    "plain": "The same loans at today's estimated value, which is lower than what was lent."
@@ -199,7 +199,7 @@
    "label": "Senior secured share of debt investments",
    "show": "97%",
    "num": 97,
-   "find": "senior secured debt represented 97%",
+   "find": "represented 97% of debt investments",
    "doc": "l",
    "where": "Portfolio commentary",
    "plain": "Loans backed by the borrower's assets and repaid first."

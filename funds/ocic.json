@@ -54,6 +54,7 @@
    "show": "$9.17",
    "num": 9.17,
    "find": "9.17",
+   "first": true,
    "doc": "bs",
    "where": "Balance sheet",
    "plain": "NAV divided by shares. There is no stock price, so this is the price investors buy and sell at."
@@ -63,6 +64,7 @@
    "show": "$9.34",
    "num": 9.34,
    "find": "9.34",
+   "first": true,
    "doc": "bs",
    "where": "Balance sheet",
    "plain": "Value of one share at the end of last year."
@@ -143,7 +145,7 @@
    "label": "Withdrawal requests in Q3",
    "show": "$3.1 billion",
    "num": 3.1,
-   "find": "$3.1 billion",
+   "find": "total repurchase request of $3.1 billion",
    "doc": "l",
    "where": "Shareholder update",
    "plain": "Money investors asked to take out in the quarter's tender."
@@ -153,6 +155,7 @@
    "show": "16.8%",
    "num": 16.8,
    "find": "16.8%",
+   "first": true,
    "doc": "l",
    "where": "Shareholder update",
    "plain": "How much of the fund investors asked to take out."
@@ -161,7 +164,7 @@
    "label": "Withdrawal requests, Q2",
    "show": "18.8%",
    "num": 18.8,
-   "find": "18.8%",
+   "find": "or 18.8%, in the prior quarter",
    "doc": "l",
    "where": "Shareholder update",
    "plain": "Requests in the second quarter."
@@ -170,7 +173,7 @@
    "label": "Withdrawal requests, Q1",
    "show": "21.9%",
    "num": 21.9,
-   "find": "21.9%",
+   "find": "or 21.9%, in the first quarter",
    "doc": "l",
    "where": "Shareholder update",
    "plain": "Requests in the first quarter."
@@ -206,7 +209,7 @@
    "label": "Loans on non-accrual, June 30",
    "show": "0.2% of fair value",
    "num": 0.002,
-   "find": "0.2%",
+   "find": "limited non-accruals at just 0.2% of fair",
    "doc": "l",
    "where": "Shareholder update",
    "plain": "Loans where the fund has stopped counting interest because payment is doubtful."
@@ -215,7 +218,7 @@
    "label": "Annualized distribution rate, Class I",
    "show": "9.20%",
    "num": 0.092,
-   "find": "9.20%",
+   "find": "Annualized distribution rate: Class I: 9.20%",
    "doc": "l",
    "where": "Shareholder update",
    "plain": "A year of payouts as a share of NAV. Think of it as the fund's yield."
@@ -224,7 +227,7 @@
    "label": "Floating rate share of debt",
    "show": "98%",
    "num": 0.98,
-   "find": "98%",
+   "find": "With 98% of its debt portfolio",
    "doc": "l",
    "where": "Shareholder update",
    "plain": "Loans whose interest resets with market rates. Income falls when rates fall."

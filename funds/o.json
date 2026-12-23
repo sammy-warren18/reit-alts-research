@@ -27,7 +27,7 @@
    "label": "AFFO per share, Q3 2025",
    "show": "$1.08",
    "num": 1.08,
-   "find": "AFFO per share",
+   "find": "$1.08",
    "doc": "pr",
    "where": "Select financial results",
    "plain": "The same measure a year earlier."
@@ -69,7 +69,7 @@
    "label": "Tenants",
    "show": "1,842",
    "num": 1842,
-   "find": "owned or held interests in 15,536 properties",
+   "find": "leased to 1,842 clients",
    "doc": "pr",
    "where": "Real estate portfolio update",
    "plain": "Number of companies renting from it."
@@ -78,7 +78,7 @@
    "label": "Industries",
    "show": "96",
    "num": 96,
-   "find": "owned or held interests in 15,536 properties",
+   "find": "doing business in 96 industries",
    "doc": "pr",
    "where": "Real estate portfolio update",
    "plain": "Number of industries its tenants are in."
@@ -87,7 +87,7 @@
    "label": "Annualized dividend per share",
    "show": "$3.258",
    "num": 3.258,
-   "find": "annualized dividend amount as of September 30",
+   "find": "was $3.258 per share",
    "doc": "pr",
    "where": "Dividend increase",
    "plain": "The current monthly dividend, times twelve."
@@ -120,7 +120,7 @@
    "label": "Available liquidity",
    "show": "$5.4 billion",
    "num": 5390.3,
-   "find": "Total available liquidity at our Pro-Rata Share",
+   "find": "$5.4 billion total available liquidity",
    "doc": "pr",
    "where": "Liquidity and capital markets",
    "plain": "Cash and borrowing capacity it can use right away."
@@ -130,6 +130,7 @@
    "show": "$2.6 billion",
    "num": 2566.4,
    "find": "Total investments",
+   "first": true,
    "doc": "pr",
    "where": "Investment summary",
    "plain": "Money put into new properties and loans in the quarter."
@@ -138,16 +139,16 @@
    "label": "Initial cash yield on new investments",
    "show": "6.8%",
    "num": 0.068,
-   "find": "Total investments",
+   "find": "Initial Weighted Average Cash Yield of 6.8%",
    "doc": "pr",
-   "where": "Investment summary",
+   "where": "Company highlights",
    "plain": "First-year cash income divided by the price paid."
   },
   "imp": {
    "label": "Impairments, Q3",
    "show": "$111.6 million",
    "num": 111.6,
-   "find": "Provisions for impairment of real estate",
+   "find": "111,645",
    "doc": "pr",
    "where": "Statements of income",
    "plain": "Write-downs on properties no longer expected to earn back their book value."
@@ -156,7 +157,7 @@
    "label": "Impairments, Q3 2025",
    "show": "$75.4 million",
    "num": 75.4,
-   "find": "Provisions for impairment of real estate",
+   "find": "75,391",
    "doc": "pr",
    "where": "Statements of income",
    "plain": "The same measure a year earlier."
@@ -165,18 +166,18 @@
    "label": "Full-year AFFO guidance, low end",
    "show": "$4.45",
    "num": 4.45,
-   "find": "AFFO per share | $4.45 - $4.46",
+   "find": "raising our 2026 AFFO per share guidance",
    "doc": "pr",
-   "where": "Guidance",
+   "where": "Company highlights, CEO comments",
    "plain": "The bottom of management's forecast for the year."
   },
   "g_hi": {
    "label": "Full-year AFFO guidance, high end",
    "show": "$4.46",
    "num": 4.46,
-   "find": "AFFO per share | $4.45 - $4.46",
+   "find": "raising our 2026 AFFO per share guidance",
    "doc": "pr",
-   "where": "Guidance",
+   "where": "Company highlights, CEO comments",
    "plain": "The top of management's forecast for the year."
   },
   "recap": {

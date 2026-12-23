@@ -214,9 +214,9 @@
    "label": "Withdrawal requests paid in Q3",
    "show": "$75.0 million",
    "num": 75004,
-   "find": "repurchased 100% of requests",
+   "find": "75,004",
    "doc": "q",
-   "where": "Share repurchases",
+   "where": "Statements of Equity",
    "plain": "Money paid to investors who asked to leave. The fund paid every request."
   },
   "lim": {

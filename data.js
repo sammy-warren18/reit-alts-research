@@ -29,7 +29,8 @@ const DATA = {
 "d": "BREIT Form 10-Q, Q3 2026",
 "w": "Q3 2026 Highlights",
 "s": "7.3%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm#:~:text=7.3%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm",
+"top": true
 },
 "breit.itd": {
 "l": "Annualized return since inception, Class I",
@@ -39,7 +40,8 @@ const DATA = {
 "d": "BREIT Form 10-Q, Q3 2026",
 "w": "Q3 2026 Highlights",
 "s": "9.3%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm#:~:text=9.3%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm",
+"top": true
 },
 "breit.rate": {
 "l": "Annualized distribution rate, Class I",
@@ -49,7 +51,8 @@ const DATA = {
 "d": "BREIT Form 10-Q, Q3 2026",
 "w": "Q3 2026 Highlights",
 "s": "4.6%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm#:~:text=4.6%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm",
+"top": true
 },
 "breit.lev": {
 "l": "Leverage ratio",
@@ -59,7 +62,8 @@ const DATA = {
 "d": "BREIT Form 10-Q, Q3 2026",
 "w": "Liquidity and Capital Resources",
 "s": "moderately leveraged",
-"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm#:~:text=moderately%20leveraged"
+"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm",
+"top": true
 },
 "breit.liq": {
 "l": "Available liquidity, November 5, 2026",
@@ -286,7 +290,8 @@ const DATA = {
 "d": "BREIT Form 10-Q, Q3 2026",
 "w": "Q3 2026 Highlights, Current Portfolio",
 "s": "39%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm#:~:text=39%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm",
+"top": true
 },
 "breit.m2": {
 "l": "Data center share of portfolio",
@@ -296,7 +301,8 @@ const DATA = {
 "d": "BREIT Form 10-Q, Q3 2026",
 "w": "Q3 2026 Highlights, Current Portfolio",
 "s": "30%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm#:~:text=30%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm",
+"top": true
 },
 "breit.m3": {
 "l": "Industrial share of portfolio",
@@ -306,7 +312,8 @@ const DATA = {
 "d": "BREIT Form 10-Q, Q3 2026",
 "w": "Q3 2026 Highlights, Current Portfolio",
 "s": "20%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm#:~:text=20%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm",
+"top": true
 },
 "breit.m4": {
 "l": "All other sectors",
@@ -323,7 +330,8 @@ const DATA = {
 "d": "BREIT Form 10-Q, Q3 2026",
 "w": "NAV valuation assumptions table",
 "s": "7.2%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm#:~:text=7.2%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm",
+"top": true
 },
 "breit.cr": {
 "l": "Rental housing exit cap rate",
@@ -333,7 +341,8 @@ const DATA = {
 "d": "BREIT Form 10-Q, Q3 2026",
 "w": "NAV valuation assumptions table",
 "s": "5.4%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm#:~:text=5.4%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm",
+"top": true
 },
 "breit.a1": {
 "l": "Real estate",
@@ -464,7 +473,8 @@ const DATA = {
 "d": "SREIT Form 10-Q, Q3 2026",
 "w": "Portfolio Update",
 "s": "declined 1.8%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm#:~:text=declined%201.8%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm",
+"top": true
 },
 "sreit.ret": {
 "l": "Total return this year, Class I",
@@ -474,7 +484,8 @@ const DATA = {
 "d": "SREIT Form 10-Q, Q3 2026",
 "w": "Portfolio Update",
 "s": "(0.2)%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm#:~:text=%280.2%29%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm",
+"top": true
 },
 "sreit.retq": {
 "l": "Total return in Q3, Class I",
@@ -484,7 +495,8 @@ const DATA = {
 "d": "SREIT Form 10-Q, Q3 2026",
 "w": "Portfolio Update",
 "s": "(0.6)%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm#:~:text=%280.6%29%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm",
+"top": true
 },
 "sreit.rate": {
 "l": "Annualized distribution rate, Class I",
@@ -494,7 +506,8 @@ const DATA = {
 "d": "SREIT Form 10-Q, Q3 2026",
 "w": "Q3 2026 Highlights",
 "s": "4.8%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm#:~:text=4.8%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm",
+"top": true
 },
 "sreit.lev": {
 "l": "Leverage ratio",
@@ -504,7 +517,8 @@ const DATA = {
 "d": "SREIT Form 10-Q, Q3 2026",
 "w": "Portfolio Update",
 "s": "54%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm#:~:text=54%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm",
+"top": true
 },
 "sreit.lev_q2": {
 "l": "Leverage ratio, June 30",
@@ -514,7 +528,8 @@ const DATA = {
 "d": "SREIT Form 10-Q, Q3 2026",
 "w": "Portfolio Update",
 "s": "58%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm#:~:text=58%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm",
+"top": true
 },
 "sreit.liq": {
 "l": "Available liquidity",
@@ -564,7 +579,8 @@ const DATA = {
 "d": "SREIT Form 10-Q, Q3 2026",
 "w": "Portfolio Update",
 "s": "41.5%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm#:~:text=41.5%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm",
+"top": true
 },
 "sreit.affo": {
 "l": "AFFO, Q3 2026",
@@ -725,7 +741,8 @@ const DATA = {
 "d": "SREIT Form 10-Q, Q3 2026",
 "w": "Portfolio Update",
 "s": "93%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm#:~:text=93%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm",
+"top": true
 },
 "sreit.props": {
 "l": "Properties",
@@ -735,7 +752,8 @@ const DATA = {
 "d": "SREIT Form 10-Q, Q3 2026",
 "w": "Property portfolio table",
 "s": "598",
-"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm#:~:text=598"
+"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm",
+"top": true
 },
 "sreit.g1": {
 "l": "Multifamily gross asset value",
@@ -813,7 +831,8 @@ const DATA = {
 "d": "SREIT Form 10-Q, Q3 2026",
 "w": "Net Asset Value, valuation assumptions table",
 "s": "6.9%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm#:~:text=6.9%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm",
+"top": true
 },
 "sreit.cr": {
 "l": "Multifamily exit cap rate",
@@ -823,7 +842,8 @@ const DATA = {
 "d": "SREIT Form 10-Q, Q3 2026",
 "w": "Net Asset Value, valuation assumptions table",
 "s": "5.5%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm#:~:text=5.5%25"
+"u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm",
+"top": true
 },
 "sreit.own": {
 "l": "Real estate",
@@ -927,7 +947,8 @@ const DATA = {
 "d": "JLLIPT stockholder letter, Q3 2026",
 "w": "Performance table, Class A row",
 "s": "4.74%",
-"u": "https://s3.us-east-1.amazonaws.com/jllipt/uploads/literature/Stockholder-Communications/Stockholder-Letter-Q3-2026.pdf#:~:text=4.74%25"
+"u": "https://s3.us-east-1.amazonaws.com/jllipt/uploads/literature/Stockholder-Communications/Stockholder-Letter-Q3-2026.pdf",
+"top": true
 },
 "jllipt.rate_mi": {
 "l": "Annualized distribution rate, Class M-I",
@@ -937,7 +958,8 @@ const DATA = {
 "d": "JLLIPT stockholder letter, Q3 2026",
 "w": "Performance table, Class M-I row",
 "s": "5.60%",
-"u": "https://s3.us-east-1.amazonaws.com/jllipt/uploads/literature/Stockholder-Communications/Stockholder-Letter-Q3-2026.pdf#:~:text=5.60%25"
+"u": "https://s3.us-east-1.amazonaws.com/jllipt/uploads/literature/Stockholder-Communications/Stockholder-Letter-Q3-2026.pdf",
+"top": true
 },
 "jllipt.lev": {
 "l": "Leverage ratio",
@@ -957,7 +979,8 @@ const DATA = {
 "d": "JLLIPT Form 10-Q, Q3 2026",
 "w": "Properties",
 "s": "96%",
-"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=96%25"
+"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm",
+"top": true
 },
 "jllipt.props": {
 "l": "Properties",
@@ -967,7 +990,8 @@ const DATA = {
 "d": "JLLIPT Form 10-Q, Q3 2026",
 "w": "Properties table",
 "s": "132",
-"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=132"
+"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm",
+"top": true
 },
 "jllipt.p_ind": {
 "l": "Industrial properties",
@@ -977,7 +1001,8 @@ const DATA = {
 "d": "JLLIPT Form 10-Q, Q3 2026",
 "w": "Properties table, by sector",
 "s": "67",
-"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=67"
+"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm",
+"top": true
 },
 "jllipt.p_res": {
 "l": "Residential properties",
@@ -987,7 +1012,8 @@ const DATA = {
 "d": "JLLIPT Form 10-Q, Q3 2026",
 "w": "Properties table, by sector",
 "s": "21",
-"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=21"
+"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm",
+"top": true
 },
 "jllipt.p_hc": {
 "l": "Healthcare properties",
@@ -997,7 +1023,8 @@ const DATA = {
 "d": "JLLIPT Form 10-Q, Q3 2026",
 "w": "Properties table, by sector",
 "s": "27",
-"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=27"
+"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm",
+"top": true
 },
 "jllipt.p_ret": {
 "l": "Retail properties",
@@ -1007,7 +1034,8 @@ const DATA = {
 "d": "JLLIPT Form 10-Q, Q3 2026",
 "w": "Properties table, by sector",
 "s": "16",
-"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=16"
+"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm",
+"top": true
 },
 "jllipt.p_oth": {
 "l": "Other properties",
@@ -1017,7 +1045,8 @@ const DATA = {
 "d": "JLLIPT Form 10-Q, Q3 2026",
 "w": "Properties table, by sector",
 "s": "Other",
-"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=Other"
+"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm",
+"top": true
 },
 "jllipt.s1": {
 "l": "Industrial share of square feet",
@@ -1027,7 +1056,8 @@ const DATA = {
 "d": "JLLIPT Form 10-Q, Q3 2026",
 "w": "Properties, sector allocation",
 "s": "59%",
-"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=59%25"
+"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm",
+"top": true
 },
 "jllipt.s2": {
 "l": "Residential share of square feet",
@@ -1037,7 +1067,8 @@ const DATA = {
 "d": "JLLIPT Form 10-Q, Q3 2026",
 "w": "Properties, sector allocation",
 "s": "28%",
-"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=28%25"
+"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm",
+"top": true
 },
 "jllipt.s3": {
 "l": "Healthcare share of square feet",
@@ -1047,7 +1078,8 @@ const DATA = {
 "d": "JLLIPT Form 10-Q, Q3 2026",
 "w": "Properties, sector allocation",
 "s": "6%",
-"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=6%25"
+"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm",
+"top": true
 },
 "jllipt.s4": {
 "l": "Retail share of square feet",
@@ -1057,7 +1089,8 @@ const DATA = {
 "d": "JLLIPT Form 10-Q, Q3 2026",
 "w": "Properties, sector allocation",
 "s": "7%",
-"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=7%25"
+"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm",
+"top": true
 },
 "jllipt.rep": {
 "l": "Withdrawal requests paid in Q3",
@@ -1065,9 +1098,9 @@ const DATA = {
 "p": "Money paid to investors who asked to leave. The fund paid every request.",
 "k": "SEC filing",
 "d": "JLLIPT Form 10-Q, Q3 2026",
-"w": "Share repurchases",
-"s": "repurchased 100% of requests",
-"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=repurchased%20100%25%20of%20requests"
+"w": "Statements of Equity",
+"s": "75,004",
+"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=75%2C004"
 },
 "jllipt.lim": {
 "l": "Q3 repurchase limit",
@@ -1121,7 +1154,8 @@ const DATA = {
 "d": "JLLIPT Form 10-Q, Q3 2026",
 "w": "Performance",
 "s": "1.49%",
-"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=1.49%25"
+"u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm",
+"top": true
 },
 "jllipt.ret_inc": {
 "l": "Income part of the Q3 return",
@@ -1208,7 +1242,8 @@ const DATA = {
 "d": "AREIT Form 10-Q, Q3 2026",
 "w": "Performance",
 "s": "8.04",
-"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm#:~:text=8.04"
+"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm",
+"top": true
 },
 "areit.qdist": {
 "l": "Distributions declared per share, Q3",
@@ -1255,7 +1290,8 @@ const DATA = {
 "d": "AREIT Form 10-Q, Q3 2026",
 "w": "Business overview",
 "s": "170",
-"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm#:~:text=170"
+"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm",
+"top": true
 },
 "areit.acq": {
 "l": "Property purchases this year",
@@ -1310,9 +1346,9 @@ const DATA = {
 "p": "The part of payouts covered by cash the business produced.",
 "k": "SEC filing",
 "d": "AREIT Form 10-Q, Q3 2026",
-"w": "Distributions, sources",
-"s": "Cash flows from operating activities",
-"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm#:~:text=Cash%20flows%20from%20operating%20activities"
+"w": "Statements of Cash Flows, also in Distributions, sources",
+"s": "22,444",
+"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm#:~:text=22%2C444"
 },
 "areit.oth": {
 "l": "Distributions from other sources, nine months",
@@ -1341,8 +1377,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "AREIT Form 10-Q, Q3 2026",
 "w": "Distributions, sources",
-"s": "Cash flows from operating activities",
-"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm#:~:text=Cash%20flows%20from%20operating%20activities"
+"s": "22,444",
+"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm#:~:text=22%2C444"
 },
 "areit.other_pct": {
 "l": "Distributions funded by other sources, nine months",
@@ -1402,7 +1438,8 @@ const DATA = {
 "d": "AREIT Form 10-Q, Q3 2026",
 "w": "Segment information",
 "s": "Residential",
-"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm#:~:text=Residential"
+"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm",
+"top": true
 },
 "areit.m2": {
 "l": "Industrial share of segment assets",
@@ -1412,7 +1449,8 @@ const DATA = {
 "d": "AREIT Form 10-Q, Q3 2026",
 "w": "Segment information",
 "s": "Industrial",
-"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm#:~:text=Industrial"
+"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm",
+"top": true
 },
 "areit.m3": {
 "l": "Retail share of segment assets",
@@ -1422,7 +1460,8 @@ const DATA = {
 "d": "AREIT Form 10-Q, Q3 2026",
 "w": "Segment information",
 "s": "Retail",
-"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm#:~:text=Retail"
+"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm",
+"top": true
 },
 "areit.m4": {
 "l": "Data center share of segment assets",
@@ -1432,7 +1471,8 @@ const DATA = {
 "d": "AREIT Form 10-Q, Q3 2026",
 "w": "Segment information",
 "s": "Data center",
-"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm#:~:text=Data%20center"
+"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm",
+"top": true
 },
 "areit.m5": {
 "l": "Debt and securities share of segment assets",
@@ -1452,7 +1492,8 @@ const DATA = {
 "d": "AREIT Form 10-Q, Q3 2026",
 "w": "Segment information",
 "s": "Office",
-"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm#:~:text=Office"
+"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm",
+"top": true
 },
 "areit.m7": {
 "l": "Other share of segment assets",
@@ -1462,7 +1503,8 @@ const DATA = {
 "d": "AREIT Form 10-Q, Q3 2026",
 "w": "Segment information",
 "s": "Other",
-"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm#:~:text=Other"
+"u": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm",
+"top": true
 },
 "areit.m_rest": {
 "l": "Debt, office and other",
@@ -1589,8 +1631,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "BCRED Form 8-K portfolio commentary, November 3, 2026",
 "w": "Portfolio commentary",
-"s": "9.2% annualized distribution rate",
-"u": "https://www.sec.gov/Archives/edgar/data/0001803498/000180349826000059/bcred-20261103.htm#:~:text=9.2%25%20annualized%20distribution%20rate"
+"s": "currently delivering a 9.2% annualized distribution rate",
+"u": "https://www.sec.gov/Archives/edgar/data/0001803498/000180349826000059/bcred-20261103.htm#:~:text=currently%20delivering%20a%209.2%25%20annualized%20distribution%20rate"
 },
 "bcred.retq": {
 "l": "Total return in Q3, Class I",
@@ -1629,8 +1671,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "BCRED Form 8-K portfolio commentary, November 3, 2026",
 "w": "Portfolio commentary",
-"s": "non-accruals were 2.7% at cost",
-"u": "https://www.sec.gov/Archives/edgar/data/0001803498/000180349826000059/bcred-20261103.htm#:~:text=non%2Daccruals%20were%202.7%25%20at%20cost"
+"s": "and 1.7% at fair value",
+"u": "https://www.sec.gov/Archives/edgar/data/0001803498/000180349826000059/bcred-20261103.htm#:~:text=and%201.7%25%20at%20fair%20value"
 },
 "bcred.req_usd": {
 "l": "Withdrawal requests in Q3",
@@ -1669,8 +1711,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "BCRED Form 8-K portfolio commentary, November 3, 2026",
 "w": "Portfolio commentary",
-"s": "senior secured debt represented 97%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001803498/000180349826000059/bcred-20261103.htm#:~:text=senior%20secured%20debt%20represented%2097%25"
+"s": "represented 97% of debt investments",
+"u": "https://www.sec.gov/Archives/edgar/data/0001803498/000180349826000059/bcred-20261103.htm#:~:text=represented%2097%25%20of%20debt%20investments"
 },
 "bcred.ss_o": {
 "l": "Other debt investments",
@@ -1864,8 +1906,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "OCIC Form 8-K shareholder update, October 2026",
 "w": "Shareholder update",
-"s": "$3.1 billion",
-"u": "https://www.sec.gov/Archives/edgar/data/0001812554/000119312526411315/d136475dex991.htm#:~:text=%243.1%20billion"
+"s": "total repurchase request of $3.1 billion",
+"u": "https://www.sec.gov/Archives/edgar/data/0001812554/000119312526411315/d136475dex991.htm#:~:text=total%20repurchase%20request%20of%20%243.1%20billion"
 },
 "ocic.req_pct": {
 "l": "Withdrawal requests as a share of shares, Q3",
@@ -1884,8 +1926,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "OCIC Form 8-K shareholder update, October 2026",
 "w": "Shareholder update",
-"s": "18.8%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001812554/000119312526411315/d136475dex991.htm#:~:text=18.8%25"
+"s": "or 18.8%, in the prior quarter",
+"u": "https://www.sec.gov/Archives/edgar/data/0001812554/000119312526411315/d136475dex991.htm#:~:text=or%2018.8%25%2C%20in%20the%20prior%20quarter"
 },
 "ocic.req_q1": {
 "l": "Withdrawal requests, Q1",
@@ -1894,8 +1936,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "OCIC Form 8-K shareholder update, October 2026",
 "w": "Shareholder update",
-"s": "21.9%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001812554/000119312526411315/d136475dex991.htm#:~:text=21.9%25"
+"s": "or 21.9%, in the first quarter",
+"u": "https://www.sec.gov/Archives/edgar/data/0001812554/000119312526411315/d136475dex991.htm#:~:text=or%2021.9%25%2C%20in%20the%20first%20quarter"
 },
 "ocic.lim": {
 "l": "Quarterly tender offer",
@@ -1934,8 +1976,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "OCIC Form 8-K shareholder update, October 2026",
 "w": "Shareholder update",
-"s": "0.2%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001812554/000119312526411315/d136475dex991.htm#:~:text=0.2%25"
+"s": "limited non-accruals at just 0.2% of fair",
+"u": "https://www.sec.gov/Archives/edgar/data/0001812554/000119312526411315/d136475dex991.htm#:~:text=limited%20non%2Daccruals%20at%20just%200.2%25%20of%20fair"
 },
 "ocic.rate": {
 "l": "Annualized distribution rate, Class I",
@@ -1944,8 +1986,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "OCIC Form 8-K shareholder update, October 2026",
 "w": "Shareholder update",
-"s": "9.20%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001812554/000119312526411315/d136475dex991.htm#:~:text=9.20%25"
+"s": "Annualized distribution rate: Class I: 9.20%",
+"u": "https://www.sec.gov/Archives/edgar/data/0001812554/000119312526411315/d136475dex991.htm#:~:text=Annualized%20distribution%20rate%3A%20Class%20I%3A%209.20%25"
 },
 "ocic.fl": {
 "l": "Floating rate share of debt",
@@ -1954,8 +1996,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "OCIC Form 8-K shareholder update, October 2026",
 "w": "Shareholder update",
-"s": "98%",
-"u": "https://www.sec.gov/Archives/edgar/data/0001812554/000119312526411315/d136475dex991.htm#:~:text=98%25"
+"s": "With 98% of its debt portfolio",
+"u": "https://www.sec.gov/Archives/edgar/data/0001812554/000119312526411315/d136475dex991.htm#:~:text=With%2098%25%20of%20its%20debt%20portfolio"
 },
 "cclfx.nav": {
 "l": "Net assets",
@@ -1964,8 +2006,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "CCLFX Form N-CSRS semi-annual report, period ended September 30, 2026",
 "w": "Letter to Shareholders",
-"s": "net assets decreased from $31.5 billion",
-"u": "https://www.sec.gov/Archives/edgar/data/0001735964/000121390026127219/ea0312501-01_ncsrs.htm#:~:text=net%20assets%20decreased%20from%20%2431.5%20billion"
+"s": "to $30.0 billion as of September 30, 2026",
+"u": "https://www.sec.gov/Archives/edgar/data/0001735964/000121390026127219/ea0312501-01_ncsrs.htm#:~:text=to%20%2430.0%20billion%20as%20of%20September%2030%2C%202026"
 },
 "cclfx.nav_py": {
 "l": "Net assets, September 30, 2025",
@@ -1974,8 +2016,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "CCLFX Form N-CSRS semi-annual report, period ended September 30, 2026",
 "w": "Letter to Shareholders",
-"s": "net assets decreased from $31.5 billion",
-"u": "https://www.sec.gov/Archives/edgar/data/0001735964/000121390026127219/ea0312501-01_ncsrs.htm#:~:text=net%20assets%20decreased%20from%20%2431.5%20billion"
+"s": "decreased from $31.5 billion as of September 30, 2025",
+"u": "https://www.sec.gov/Archives/edgar/data/0001735964/000121390026127219/ea0312501-01_ncsrs.htm#:~:text=decreased%20from%20%2431.5%20billion%20as%20of%20September%2030%2C%202025"
 },
 "cclfx.nav_chg": {
 "l": "Drop in net assets over the year",
@@ -1991,8 +2033,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "CCLFX Form N-23C3A repurchase offer, October 29, 2026",
 "w": "Repurchase offer, net asset value",
-"s": "$10.19",
-"u": "https://www.sec.gov/Archives/edgar/data/0001735964/000121390026113636/ea0309849-01_n23c3a.htm#:~:text=%2410.19"
+"s": "was $10.19 per share",
+"u": "https://www.sec.gov/Archives/edgar/data/0001735964/000121390026113636/ea0309849-01_n23c3a.htm#:~:text=was%20%2410.19%20per%20share"
 },
 "cclfx.itd": {
 "l": "Annualized return since inception",
@@ -2068,8 +2110,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "CCLFX Form N-23C3A repurchase offer, October 29, 2026",
 "w": "Repurchase offer",
-"s": "$2,500",
-"u": "https://www.sec.gov/Archives/edgar/data/0001735964/000121390026113636/ea0309849-01_n23c3a.htm#:~:text=%242%2C500"
+"s": "own less than $2,500 worth of shares",
+"u": "https://www.sec.gov/Archives/edgar/data/0001735964/000121390026113636/ea0309849-01_n23c3a.htm#:~:text=own%20less%20than%20%242%2C500%20worth%20of%20shares"
 },
 "cclfx.req": {
 "l": "Withdrawal requests, Q4",
@@ -2078,8 +2120,8 @@ const DATA = {
 "k": "News",
 "d": "Stock Analysis, citing Bloomberg, December 2026",
 "w": "News report citing Bloomberg",
-"s": "15% Want Out",
-"u": "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/#:~:text=15%25%20Want%20Out"
+"s": "withdrawal requests of roughly 15%",
+"u": "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/#:~:text=withdrawal%20requests%20of%20roughly%2015%25"
 },
 "cclfx.sp": {
 "l": "S&P credit rating, after a cut",
@@ -2088,8 +2130,8 @@ const DATA = {
 "k": "News",
 "d": "Stock Analysis, citing Bloomberg, December 2026",
 "w": "News report citing Bloomberg",
-"s": "A-",
-"u": "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/#:~:text=A%2D"
+"s": "credit rating one notch to A-",
+"u": "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/#:~:text=credit%20rating%20one%20notch%20to%20A%2D"
 },
 "cclfx.rate": {
 "l": "Distribution rate, January 31, 2026",
@@ -2099,7 +2141,8 @@ const DATA = {
 "d": "Cliffwater fact sheet, February 2026",
 "w": "Fund overview, with the date in footnote 4",
 "s": "Distribution Rate",
-"u": "https://missionwealth.com/wp-content/uploads/2026/03/CCLFX-Fact-Page-Feb-2026.pdf#:~:text=Distribution%20Rate"
+"u": "https://missionwealth.com/wp-content/uploads/2026/03/CCLFX-Fact-Page-Feb-2026.pdf",
+"top": true
 },
 "arcc.nav": {
 "l": "Net asset value (stockholders' equity)",
@@ -2108,8 +2151,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "ARCC Form 10-Q, Q3 2026",
 "w": "Balance Sheet, total stockholders' equity",
-"s": "13,946",
-"u": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R2.htm#:~:text=13%2C946"
+"s": "13,946.0",
+"u": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R2.htm#:~:text=13%2C946.0"
 },
 "arcc.navps": {
 "l": "NAV per share",
@@ -2145,8 +2188,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "ARCC Form 10-Q, Q3 2026",
 "w": "Balance Sheet",
-"s": "722",
-"u": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R2.htm#:~:text=722"
+"s": "Shares outstanding at end of period",
+"u": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R2.htm#:~:text=Shares%20outstanding%20at%20end%20of%20period"
 },
 "arcc.core": {
 "l": "Core EPS, Q3 2026",
@@ -2175,8 +2218,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "ARCC Form 10-Q, Q3 2026",
 "w": "Income Statement",
-"s": "0.44",
-"u": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R4.htm#:~:text=0.44"
+"s": "Basic net income per common share",
+"u": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R4.htm#:~:text=Basic%20net%20income%20per%20common%20share"
 },
 "arcc.div": {
 "l": "Quarterly dividend per share",
@@ -2209,8 +2252,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "ARCC Form 10-Q, Q3 2026",
 "w": "Income Statement",
-"s": "328",
-"u": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R4.htm#:~:text=328"
+"s": "328.0",
+"u": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R4.htm#:~:text=328.0"
 },
 "arcc.wavg": {
 "l": "Average shares in the quarter, millions",
@@ -2219,8 +2262,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "ARCC Form 10-Q, Q3 2026",
 "w": "Income Statement",
-"s": "720",
-"u": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R4.htm#:~:text=720"
+"s": "Basic weighted average shares of common stock outstanding",
+"u": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R4.htm#:~:text=Basic%20weighted%20average%20shares%20of%20common%20stock%20outstanding"
 },
 "arcc.niips": {
 "l": "Net investment income per share",
@@ -2239,8 +2282,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "ARCC Form 10-Q, Q3 2026",
 "w": "Balance Sheet",
-"s": "29,21",
-"u": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R2.htm#:~:text=29%2C21"
+"s": "29,212.6",
+"u": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R2.htm#:~:text=29%2C212.6"
 },
 "arcc.cos": {
 "l": "Portfolio companies",
@@ -2269,8 +2312,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "ARCC Q3 2026 earnings release (Form 8-K exhibit)",
 "w": "Portfolio quality discussion",
-"s": "represented 2.4% of the total investments at amortized cost",
-"u": "https://www.sec.gov/Archives/edgar/data/0001287750/000162828026067382/arccq3-2026exhibit991.htm#:~:text=represented%202.4%25%20of%20the%20total%20investments%20at%20amortized%20cost"
+"s": "and 1.8% at amortized cost",
+"u": "https://www.sec.gov/Archives/edgar/data/0001287750/000162828026067382/arccq3-2026exhibit991.htm#:~:text=and%201.8%25%20at%20amortized%20cost"
 },
 "arcc.grade": {
 "l": "Average portfolio grade",
@@ -2339,8 +2382,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "ARCC Q3 2026 earnings release (Form 8-K exhibit)",
 "w": "Liquidity and Capital Resources",
-"s": "in total aggregate principal amount of debt outstanding",
-"u": "https://www.sec.gov/Archives/edgar/data/0001287750/000162828026067382/arccq3-2026exhibit991.htm#:~:text=in%20total%20aggregate%20principal%20amount%20of%20debt%20outstanding"
+"s": "$15.5 billion in total aggregate principal amount",
+"u": "https://www.sec.gov/Archives/edgar/data/0001287750/000162828026067382/arccq3-2026exhibit991.htm#:~:text=%2415.5%20billion%20in%20total%20aggregate%20principal%20amount"
 },
 "arcc.liq": {
 "l": "Available borrowings",
@@ -2349,8 +2392,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "ARCC Q3 2026 earnings release (Form 8-K exhibit)",
 "w": "Liquidity and Capital Resources",
-"s": "available for additional borrowings",
-"u": "https://www.sec.gov/Archives/edgar/data/0001287750/000162828026067382/arccq3-2026exhibit991.htm#:~:text=available%20for%20additional%20borrowings"
+"s": "approximately $6.9 billion available for additional borrowings",
+"u": "https://www.sec.gov/Archives/edgar/data/0001287750/000162828026067382/arccq3-2026exhibit991.htm#:~:text=approximately%20%246.9%20billion%20available%20for%20additional%20borrowings"
 },
 "arcc.m1": {
 "l": "First lien loans",
@@ -2490,8 +2533,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "ARCC Form 10-Q, Q3 2026",
 "w": "Income Statement",
-"s": "(50)",
-"u": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R4.htm#:~:text=%2850%29"
+"s": "(50.0)",
+"u": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R4.htm#:~:text=%2850.0%29"
 },
 "arcc.rl_ext": {
 "l": "Loss on early debt repayment",
@@ -2580,8 +2623,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "OBDC Q3 2026 earnings release (Form 8-K exhibit)",
 "w": "Highlights",
-"s": "Dividends declared totaled $0.32 per share",
-"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=Dividends%20declared%20totaled%20%240.32%20per%20share"
+"s": "Base dividend declared per share",
+"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=Base%20dividend%20declared%20per%20share"
 },
 "obdc.sup": {
 "l": "Supplemental dividend per share",
@@ -2590,8 +2633,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "OBDC Q3 2026 earnings release (Form 8-K exhibit)",
 "w": "Highlights",
-"s": "Dividends declared totaled $0.32 per share",
-"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=Dividends%20declared%20totaled%20%240.32%20per%20share"
+"s": "supplemental dividend of $0.01 per share",
+"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=supplemental%20dividend%20of%20%240.01%20per%20share"
 },
 "obdc.cover": {
 "l": "Adjusted income as a share of the dividend",
@@ -2624,8 +2667,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "OBDC Q3 2026 earnings release (Form 8-K exhibit)",
 "w": "Highlights",
-"s": "Investments on non-accrual represented",
-"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=Investments%20on%20non%2Daccrual%20represented"
+"s": "represented 2.9% and 0.8% of the portfolio",
+"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=represented%202.9%25%20and%200.8%25%20of%20the%20portfolio"
 },
 "obdc.na_fv": {
 "l": "Loans on non-accrual, at fair value",
@@ -2634,8 +2677,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "OBDC Q3 2026 earnings release (Form 8-K exhibit)",
 "w": "Highlights",
-"s": "Investments on non-accrual represented",
-"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=Investments%20on%20non%2Daccrual%20represented"
+"s": "represented 2.9% and 0.8% of the portfolio",
+"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=represented%202.9%25%20and%200.8%25%20of%20the%20portfolio"
 },
 "obdc.fl": {
 "l": "First-lien loans at fair value",
@@ -2644,8 +2687,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "OBDC Q3 2026 earnings release (Form 8-K exhibit)",
 "w": "Portfolio composition",
-"s": "First-lien senior secured debt investments",
-"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=First%2Dlien%20senior%20secured%20debt%20investments"
+"s": "First-lien senior secured debt",
+"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=First%2Dlien%20senior%20secured%20debt"
 },
 "obdc.fl_pct": {
 "l": "First-lien share of the portfolio",
@@ -2654,8 +2697,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "OBDC Q3 2026 earnings release (Form 8-K exhibit)",
 "w": "Portfolio composition",
-"s": "First-lien senior secured debt investments",
-"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=First%2Dlien%20senior%20secured%20debt%20investments"
+"s": "First-lien senior secured debt",
+"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=First%2Dlien%20senior%20secured%20debt"
 },
 "obdc.fl_o": {
 "l": "Everything else",
@@ -2701,8 +2744,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "OBDC Q3 2026 earnings release (Form 8-K exhibit)",
 "w": "Liquidity and Capital Resources",
-"s": "As of September 30, 2026, the Company had $373 million",
-"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=As%20of%20September%2030%2C%202026%2C%20the%20Company%20had%20%24373%20million"
+"s": "$373 million in cash and restricted cash",
+"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=%24373%20million%20in%20cash%20and%20restricted%20cash"
 },
 "obdc.debtp": {
 "l": "Debt outstanding (principal)",
@@ -2711,8 +2754,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "OBDC Q3 2026 earnings release (Form 8-K exhibit)",
 "w": "Liquidity and Capital Resources",
-"s": "As of September 30, 2026, the Company had $373 million",
-"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=As%20of%20September%2030%2C%202026%2C%20the%20Company%20had%20%24373%20million"
+"s": "$8.3 billion in total principal value of debt outstanding",
+"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=%248.3%20billion%20in%20total%20principal%20value%20of%20debt%20outstanding"
 },
 "obdc.undrawn": {
 "l": "Undrawn borrowing capacity",
@@ -2721,8 +2764,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "OBDC Q3 2026 earnings release (Form 8-K exhibit)",
 "w": "Liquidity and Capital Resources",
-"s": "As of September 30, 2026, the Company had $373 million",
-"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=As%20of%20September%2030%2C%202026%2C%20the%20Company%20had%20%24373%20million"
+"s": "$3.2 billion of undrawn capacity",
+"u": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=%243.2%20billion%20of%20undrawn%20capacity"
 },
 "pld.cffo": {
 "l": "Core FFO per share, Q3",
@@ -2741,8 +2784,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "Prologis Q3 2026 press release (Form 8-K exhibit)",
 "w": "Highlights",
-"s": "per diluted share was $1.60",
-"u": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526422375/pld-ex99_2.htm#:~:text=per%20diluted%20share%20was%20%241.60"
+"s": "compared with $1.49 for the same period",
+"u": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526422375/pld-ex99_2.htm#:~:text=compared%20with%20%241.49%20for%20the%20same%20period"
 },
 "pld.growth": {
 "l": "Core FFO growth from a year ago",
@@ -2788,8 +2831,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "Prologis Q3 2026 press release (Form 8-K exhibit)",
 "w": "Balance sheet strength and liquidity",
-"s": "Debt as a percentage of total market capitalization",
-"u": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526422375/pld-ex99_2.htm#:~:text=Debt%20as%20a%20percentage%20of%20total%20market%20capitalization"
+"s": "debt as a percentage of total market capitalization was 23.9%",
+"u": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526422375/pld-ex99_2.htm#:~:text=debt%20as%20a%20percentage%20of%20total%20market%20capitalization%20was%2023.9%25"
 },
 "pld.debitda": {
 "l": "Debt to adjusted EBITDA",
@@ -2818,8 +2861,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "Prologis Q3 2026 press release (Form 8-K exhibit)",
 "w": "Balance sheet strength and liquidity",
-"s": "weighted average interest rate on the company",
-"u": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526422375/pld-ex99_2.htm#:~:text=weighted%20average%20interest%20rate%20on%20the%20company"
+"s": "share of total debt was 3.3%",
+"u": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526422375/pld-ex99_2.htm#:~:text=share%20of%20total%20debt%20was%203.3%25"
 },
 "pld.term": {
 "l": "Average debt term",
@@ -2828,8 +2871,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "Prologis Q3 2026 press release (Form 8-K exhibit)",
 "w": "Balance sheet strength and liquidity",
-"s": "weighted average interest rate on the company",
-"u": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526422375/pld-ex99_2.htm#:~:text=weighted%20average%20interest%20rate%20on%20the%20company"
+"s": "weighted average term of 7.6 years",
+"u": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526422375/pld-ex99_2.htm#:~:text=weighted%20average%20term%20of%207.6%20years"
 },
 "pld.g_lo": {
 "l": "Full-year core FFO guidance, low end",
@@ -2858,8 +2901,8 @@ const DATA = {
 "k": "Company release",
 "d": "Prologis Q3 2026 press release (PR Newswire copy on Morningstar)",
 "w": "Financial results table",
-"s": "1.07",
-"u": "https://www.morningstar.com/news/pr-newswire/20261015sf72669/prologis-reports-third-quarter-2026-results#:~:text=1.07"
+"s": "Dividends and distributions per common share/unit",
+"u": "https://www.morningstar.com/news/pr-newswire/20261015sf72669/prologis-reports-third-quarter-2026-results#:~:text=Dividends%20and%20distributions%20per%20common%20share%2Funit"
 },
 "pld.payout": {
 "l": "Dividend as a share of core FFO",
@@ -2895,8 +2938,9 @@ const DATA = {
 "k": "SEC filing",
 "d": "Realty Income Q3 2026 press release (Form 8-K exhibit)",
 "w": "Select financial results",
-"s": "AFFO per share",
-"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=AFFO%20per%20share"
+"s": "$1.08",
+"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm",
+"top": true
 },
 "o.g": {
 "l": "AFFO growth from a year ago",
@@ -2942,8 +2986,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "Realty Income Q3 2026 press release (Form 8-K exhibit)",
 "w": "Real estate portfolio update",
-"s": "owned or held interests in 15,536 properties",
-"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=owned%20or%20held%20interests%20in%2015%2C536%20properties"
+"s": "leased to 1,842 clients",
+"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=leased%20to%201%2C842%20clients"
 },
 "o.inds": {
 "l": "Industries",
@@ -2952,8 +2996,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "Realty Income Q3 2026 press release (Form 8-K exhibit)",
 "w": "Real estate portfolio update",
-"s": "owned or held interests in 15,536 properties",
-"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=owned%20or%20held%20interests%20in%2015%2C536%20properties"
+"s": "doing business in 96 industries",
+"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=doing%20business%20in%2096%20industries"
 },
 "o.adiv": {
 "l": "Annualized dividend per share",
@@ -2962,8 +3006,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "Realty Income Q3 2026 press release (Form 8-K exhibit)",
 "w": "Dividend increase",
-"s": "annualized dividend amount as of September 30",
-"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=annualized%20dividend%20amount%20as%20of%20September%2030"
+"s": "was $3.258 per share",
+"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=was%20%243.258%20per%20share"
 },
 "o.qdiv": {
 "l": "Dividends paid per share, Q3",
@@ -2999,8 +3043,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "Realty Income Q3 2026 press release (Form 8-K exhibit)",
 "w": "Liquidity and capital markets",
-"s": "Total available liquidity at our Pro-Rata Share",
-"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=Total%20available%20liquidity%20at%20our%20Pro%2DRata%20Share"
+"s": "$5.4 billion total available liquidity",
+"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=%245.4%20billion%20total%20available%20liquidity"
 },
 "o.inv": {
 "l": "Investments, Q3",
@@ -3018,9 +3062,9 @@ const DATA = {
 "p": "First-year cash income divided by the price paid.",
 "k": "SEC filing",
 "d": "Realty Income Q3 2026 press release (Form 8-K exhibit)",
-"w": "Investment summary",
-"s": "Total investments",
-"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=Total%20investments"
+"w": "Company highlights",
+"s": "Initial Weighted Average Cash Yield of 6.8%",
+"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=Initial%20Weighted%20Average%20Cash%20Yield%20of%206.8%25"
 },
 "o.imp": {
 "l": "Impairments, Q3",
@@ -3029,8 +3073,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "Realty Income Q3 2026 press release (Form 8-K exhibit)",
 "w": "Statements of income",
-"s": "Provisions for impairment of real estate",
-"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=Provisions%20for%20impairment%20of%20real%20estate"
+"s": "111,645",
+"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=111%2C645"
 },
 "o.imp_py": {
 "l": "Impairments, Q3 2025",
@@ -3039,8 +3083,8 @@ const DATA = {
 "k": "SEC filing",
 "d": "Realty Income Q3 2026 press release (Form 8-K exhibit)",
 "w": "Statements of income",
-"s": "Provisions for impairment of real estate",
-"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=Provisions%20for%20impairment%20of%20real%20estate"
+"s": "75,391",
+"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=75%2C391"
 },
 "o.g_lo": {
 "l": "Full-year AFFO guidance, low end",
@@ -3048,9 +3092,9 @@ const DATA = {
 "p": "The bottom of management's forecast for the year.",
 "k": "SEC filing",
 "d": "Realty Income Q3 2026 press release (Form 8-K exhibit)",
-"w": "Guidance",
-"s": "AFFO per share | $4.45 - $4.46",
-"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=AFFO%20per%20share%20%7C%20%244.45%20%2D%20%244.46"
+"w": "Company highlights, CEO comments",
+"s": "raising our 2026 AFFO per share guidance",
+"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=raising%20our%202026%20AFFO%20per%20share%20guidance"
 },
 "o.g_hi": {
 "l": "Full-year AFFO guidance, high end",
@@ -3058,9 +3102,9 @@ const DATA = {
 "p": "The top of management's forecast for the year.",
 "k": "SEC filing",
 "d": "Realty Income Q3 2026 press release (Form 8-K exhibit)",
-"w": "Guidance",
-"s": "AFFO per share | $4.45 - $4.46",
-"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=AFFO%20per%20share%20%7C%20%244.45%20%2D%20%244.46"
+"w": "Company highlights, CEO comments",
+"s": "raising our 2026 AFFO per share guidance",
+"u": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=raising%20our%202026%20AFFO%20per%20share%20guidance"
 },
 "o.recap": {
 "l": "Rent recapture rate",
@@ -3207,12 +3251,12 @@ const DATA = {
 ],
 "pay": [
 "4.6% of NAV",
-"https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm#:~:text=4.6%25",
+"https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm",
 "breit.rate"
 ],
 "lev": [
 "43% leverage ratio",
-"https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm#:~:text=moderately%20leveraged",
+"https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm",
 "breit.lev"
 ],
 "exit": [
@@ -3268,12 +3312,12 @@ const DATA = {
 ],
 "pay": [
 "4.8% of NAV",
-"https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm#:~:text=4.8%25",
+"https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm",
 "sreit.rate"
 ],
 "lev": [
 "54% leverage ratio",
-"https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm#:~:text=54%25",
+"https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm",
 "sreit.lev"
 ],
 "exit": [
@@ -3322,7 +3366,7 @@ const DATA = {
 ],
 "pay": [
 "4.74% of NAV, Class A",
-"https://s3.us-east-1.amazonaws.com/jllipt/uploads/literature/Stockholder-Communications/Stockholder-Letter-Q3-2026.pdf#:~:text=4.74%25",
+"https://s3.us-east-1.amazonaws.com/jllipt/uploads/literature/Stockholder-Communications/Stockholder-Letter-Q3-2026.pdf",
 "jllipt.rate"
 ],
 "lev": [
@@ -3332,12 +3376,12 @@ const DATA = {
 ],
 "exit": [
 "All requests met, 65% of the quarterly limit",
-"https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=repurchased%20100%25%20of%20requests",
+"https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=75%2C004",
 "jllipt.used"
 ],
 "cover": [
 "Quarter's return of 1.49%, mostly income",
-"https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm#:~:text=1.49%25",
+"https://www.sec.gov/Archives/edgar/data/1314152/000131415226000226/jllipt-20260930.htm",
 "jllipt.ret"
 ],
 "risk": [
@@ -3398,7 +3442,7 @@ const DATA = {
 ],
 "cover": [
 "16% from operating cash flow, nine months",
-"https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm#:~:text=Cash%20flows%20from%20operating%20activities",
+"https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm#:~:text=22%2C444",
 "areit.cover"
 ],
 "risk": [
@@ -3444,7 +3488,7 @@ const DATA = {
 ],
 "pay": [
 "9.2% of NAV, Class I",
-"https://www.sec.gov/Archives/edgar/data/0001803498/000180349826000059/bcred-20261103.htm#:~:text=9.2%25%20annualized%20distribution%20rate",
+"https://www.sec.gov/Archives/edgar/data/0001803498/000180349826000059/bcred-20261103.htm#:~:text=currently%20delivering%20a%209.2%25%20annualized%20distribution%20rate",
 "bcred.rate"
 ],
 "lev": [
@@ -3505,7 +3549,7 @@ const DATA = {
 ],
 "pay": [
 "9.20% of NAV, Class I",
-"https://www.sec.gov/Archives/edgar/data/0001812554/000119312526411315/d136475dex991.htm#:~:text=9.20%25",
+"https://www.sec.gov/Archives/edgar/data/0001812554/000119312526411315/d136475dex991.htm#:~:text=Annualized%20distribution%20rate%3A%20Class%20I%3A%209.20%25",
 "ocic.rate"
 ],
 "lev": [
@@ -3525,7 +3569,7 @@ const DATA = {
 ],
 "risk": [
 "Non-accruals 0.2% of fair value",
-"https://www.sec.gov/Archives/edgar/data/0001812554/000119312526411315/d136475dex991.htm#:~:text=0.2%25",
+"https://www.sec.gov/Archives/edgar/data/0001812554/000119312526411315/d136475dex991.htm#:~:text=limited%20non%2Daccruals%20at%20just%200.2%25%20of%20fair",
 "ocic.na"
 ]
 },
@@ -3556,22 +3600,22 @@ const DATA = {
 "m": {
 "size": [
 "$30.0 billion net assets",
-"https://www.sec.gov/Archives/edgar/data/0001735964/000121390026127219/ea0312501-01_ncsrs.htm#:~:text=net%20assets%20decreased%20from%20%2431.5%20billion",
+"https://www.sec.gov/Archives/edgar/data/0001735964/000121390026127219/ea0312501-01_ncsrs.htm#:~:text=to%20%2430.0%20billion%20as%20of%20September%2030%2C%202026",
 "cclfx.nav"
 ],
 "navps": [
 "$10.19, October",
-"https://www.sec.gov/Archives/edgar/data/0001735964/000121390026113636/ea0309849-01_n23c3a.htm#:~:text=%2410.19",
+"https://www.sec.gov/Archives/edgar/data/0001735964/000121390026113636/ea0309849-01_n23c3a.htm#:~:text=was%20%2410.19%20per%20share",
 "cclfx.navps"
 ],
 "pay": [
 "9.5% distribution rate, January",
-"https://missionwealth.com/wp-content/uploads/2026/03/CCLFX-Fact-Page-Feb-2026.pdf#:~:text=Distribution%20Rate",
+"https://missionwealth.com/wp-content/uploads/2026/03/CCLFX-Fact-Page-Feb-2026.pdf",
 "cclfx.rate"
 ],
 "exit": [
 "about 15% asked to leave, offer 5%",
-"https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/#:~:text=15%25%20Want%20Out",
+"https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/#:~:text=withdrawal%20requests%20of%20roughly%2015%25",
 "cclfx.req"
 ],
 "cover": [
@@ -3581,7 +3625,7 @@ const DATA = {
 ],
 "risk": [
 "S&P rating cut to A-",
-"https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/#:~:text=A%2D",
+"https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/#:~:text=credit%20rating%20one%20notch%20to%20A%2D",
 "cclfx.sp"
 ]
 },
@@ -3612,7 +3656,7 @@ const DATA = {
 "m": {
 "size": [
 "$13.9 billion net assets",
-"https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R2.htm#:~:text=13%2C946",
+"https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R2.htm#:~:text=13%2C946.0",
 "arcc.nav"
 ],
 "navps": [
@@ -3632,7 +3676,7 @@ const DATA = {
 ],
 "exit": [
 "Sell on Nasdaq at the market price",
-"https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R2.htm#:~:text=13%2C946",
+"https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R2.htm#:~:text=13%2C946.0",
 "arcc.nav"
 ],
 "cover": [
@@ -3696,7 +3740,7 @@ const DATA = {
 ],
 "risk": [
 "Non-accruals 2.9% at cost, 0.8% at fair value",
-"https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=Investments%20on%20non%2Daccrual%20represented",
+"https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm#:~:text=represented%202.9%25%20and%200.8%25%20of%20the%20portfolio",
 "obdc.na"
 ]
 },
@@ -3725,7 +3769,7 @@ const DATA = {
 ],
 "pay": [
 "$1.07 a share for the quarter",
-"https://www.morningstar.com/news/pr-newswire/20261015sf72669/prologis-reports-third-quarter-2026-results#:~:text=1.07",
+"https://www.morningstar.com/news/pr-newswire/20261015sf72669/prologis-reports-third-quarter-2026-results#:~:text=Dividends%20and%20distributions%20per%20common%20share%2Funit",
 "pld.div"
 ],
 "lev": [
@@ -3774,7 +3818,7 @@ const DATA = {
 ],
 "pay": [
 "$3.258 a share, annualized",
-"https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=annualized%20dividend%20amount%20as%20of%20September%2030",
+"https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm#:~:text=was%20%243.258%20per%20share",
 "o.adiv"
 ],
 "lev": [

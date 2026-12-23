@@ -113,6 +113,31 @@ class RulesCatchMistakes(unittest.TestCase):
         self.assertEqual(before, raw("breit"))
 
 
+class SourceLinks(unittest.TestCase):
+    def test_vague_phrases_open_the_document_without_jumping(self):
+        fund = raw("jllipt")
+        for phrase in ("67", "Other", "4.6%", "Exit rate"):
+            with self.subTest(phrase=phrase):
+                url = build.link(fund, {"doc": "q", "find": phrase})
+                self.assertEqual(url, fund["docs"]["q"]["url"])
+
+    def test_specific_phrases_jump_to_the_figure(self):
+        fund = raw("jllipt")
+        for phrase in ("2,273,217", "leverage ratio was 32%", "$8.4 billion"):
+            with self.subTest(phrase=phrase):
+                self.assertIn("#:~:text=", build.link(fund, {"doc": "q", "find": phrase}))
+
+    def test_a_short_phrase_jumps_once_someone_has_checked_it(self):
+        fund = raw("jllipt")
+        self.assertIn("#:~:text=", build.link(fund, {"doc": "q", "find": "67", "first": True}))
+
+    def test_catches_a_phrase_made_of_joined_table_cells(self):
+        fund = raw("breit")
+        fund["facts"]["nav"]["find"] = "Net asset value | 57,742,125"
+        _, problems = build.check(fund, quiet=True)
+        self.assertTrue(any("nav: find must be text" in p for p in problems))
+
+
 class PageBuilds(unittest.TestCase):
     def test_database_has_a_row_and_summary_for_every_fund(self):
         funds = [build.check(raw(k), quiet=True)[0] for k in build.ORDER]
