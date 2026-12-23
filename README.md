@@ -4,7 +4,7 @@ An interactive research database of REITs and alternative investment funds (priv
 
 Built by Sam Warren, a finance student at Michigan State University, with Claude (AI) writing the code. I designed what the tool does, chose the funds and measures, set the rules for how numbers are checked, and tested the results.
 
-**Live demo:** https://sammy-warren18.github.io/reit-alts-research/ (the AI features only work in the Claude version)
+**Live demo:** https://sammy-warren18.github.io/reit-alts-research/ (the AI features need the Claude version, so they are hidden here)
 
 ## What it does
 
@@ -16,7 +16,7 @@ Built by Sam Warren, a finance student at Michigan State University, with Claude
 - **Advisor talking points:** how someone in a wholesale or investor relations role might explain each fund to a financial advisor, including the risk to mention every time and how to answer "can my client get out?"
 - **What if:** sliders show how a change in cap rates, a wave of withdrawal requests or a jump in loan defaults would affect investors.
 - **Compare:** up to four funds side by side.
-- **AI features (on the live page only):** ask questions across all the funds, research and add a new fund from the web, and pull recent news for a fund.
+- **AI features and private notes (Claude version only):** ask questions across all the funds, research and add a new fund from the web, pull recent news for a fund, and save notes only you can see.
 
 ## How the numbers are kept honest
 
@@ -28,7 +28,7 @@ Every summary is built by a script, `build.py`, that follows three rules:
 
 During testing, a check stopped the build on SREIT. The filing said 21% of payouts came from money raised from investors, but its own dollar figures work out to 21.7%. It was most likely rounding so the three shares total 100%, so the check now allows one point of difference and the page notes the gap.
 
-In the live tool, AI answers follow the same idea: Claude has to refer to figures by name instead of typing numbers, and an answer containing a number with no source is blocked. Funds that Claude researches from the web keep only the figures it can tie to a page it actually read.
+In the Claude version, AI answers follow the same idea: Claude has to refer to figures by name instead of typing numbers, and an answer containing a number with no source is blocked. Funds that Claude researches from the web keep only the figures it can tie to a page it actually read.
 
 ## Files
 
@@ -52,7 +52,7 @@ python3 build.py          # check every fund and rebuild the page
 python3 -m unittest       # run the automatic tests
 ```
 
-Then open `index.html` in a browser to use the database, chart, filters, compare tool, source links and sliders. The AI features (asking questions, researching a new fund, pulling news) need the live page on Claude.
+Then open `index.html` in a browser to use the database, chart, filters, compare tool, source links and sliders. The AI features and saved notes need the Claude version, so they stay hidden here.
 
 The tests don't just confirm that today's data passes. They deliberately break things, typing a number into a sentence, deleting a source, changing a displayed figure, making monthly figures stop adding up, and confirm the build catches each one.
 
