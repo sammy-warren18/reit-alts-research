@@ -51,7 +51,7 @@
    "plain": "The average yearly return since the fund began, before any upfront sales commission."
   },
   "rate": {
-   "label": "Annualized distribution rate, Class I",
+   "label": "Average annualized distribution rate, Q3, Class I",
    "show": "4.6%",
    "num": 0.046,
    "find": "4.6%",

@@ -44,7 +44,7 @@ const DATA = {
 "top": true
 },
 "breit.rate": {
-"l": "Annualized distribution rate, Class I",
+"l": "Average annualized distribution rate, Q3, Class I",
 "v": "4.6%",
 "p": "A year of payouts as a share of NAV. Think of it as the fund's yield.",
 "k": "SEC filing",
@@ -499,7 +499,7 @@ const DATA = {
 "top": true
 },
 "sreit.rate": {
-"l": "Annualized distribution rate, Class I",
+"l": "Average annualized distribution rate, Q3, Class I",
 "v": "4.8%",
 "p": "A year of payouts as a share of NAV. Think of it as the fund's yield.",
 "k": "SEC filing",
