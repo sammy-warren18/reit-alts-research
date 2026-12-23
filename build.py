@@ -7,8 +7,10 @@ The page itself is template.html (layout), style.css (look) and app.js (behavior
 Three rules, in order:
   1. Every fact must say which document and section it came from, and what kind
      of source that is (SEC filing, company release, news or other website).
+     The number shown must also be the number used in the math, just rounded.
   2. The written text may not contain digits. It uses {name} and this script
-     fills in the number, so the writer cannot make one up.
+     fills in the number, so the writer cannot make one up. That includes the
+     explanations that open when a number is clicked.
   3. Numbers that should agree are checked. If any check fails, no page is made.
 """
 import html, json, re, sys
@@ -18,6 +20,8 @@ from urllib.parse import quote
 HERE = Path(__file__).parent
 ORDER = ["breit", "sreit", "jllipt", "areit", "bcred", "ocic", "cclfx", "arcc", "obdc", "pld", "o"]
 KINDS = {"sec": "SEC filing", "company": "Company release", "news": "News", "site": "Other website"}
+WORDS = {"million": 1e6, "billion": 1e9}
+UNITS = {"thousands": 1e3, "millions": 1e6}   # how a filing's tables are stated
 esc = html.escape
 
 # How a calculated number is written out
@@ -42,6 +46,34 @@ def names(text):
     return re.findall(r"\{(\w+)\}", text)
 
 
+def blank(x):
+    return x is None or not str(x).strip()
+
+
+def matches(f, doc):
+    """Is the number on the page the one used in the math, just rounded?
+
+    "$57.7 billion" is right for 57,742,125 when the document's tables are in thousands,
+    and for 57.7 when the text itself says billions.
+    """
+    found = re.findall(r"-?\$?\d[\d,]*(?:\.\d+)?", f["show"])
+    if not found:
+        return f["num"] == 0          # a letter grade such as A- has no number to compare
+    if len(found) > 1:
+        return False
+    digits = re.sub(r"[$,]", "", found[0])
+    shown, room = float(digits), 0.5 * 10 ** -len(digits.partition(".")[2])   # room for rounding
+    sizes = [1]                       # what one unit of the displayed number could be worth in the data
+    word = next((w for w in WORDS if w in f["show"]), None)
+    if word and "$" not in f["show"]:
+        sizes.append(WORDS[word])     # counts, such as shares, are filed in full
+    elif word and doc.get("units") in UNITS:
+        sizes.append(WORDS[word] / UNITS[doc["units"]])
+    elif "%" in f["show"]:
+        sizes.append(0.01)            # 5% can be kept as 5 or as 0.05
+    return any(abs(f["num"] / s - shown) <= room + 1e-9 for s in sizes)
+
+
 def load(key):
     return check(json.loads((HERE / "funds" / f"{key}.json").read_text()))
 
@@ -49,19 +81,35 @@ def load(key):
 def check(fund, quiet=False):
     """Apply the three rules to one fund. Returns the fund and a list of problems (empty means it passed)."""
     facts, problems = fund["facts"], []
+    # Rule 1: every figure has a full source, and shows the number it holds
+    for d, doc in fund["docs"].items():
+        problems += [f"document {d}: missing {need}" for need in ("title", "url") if blank(doc.get(need))]
+        if doc.get("kind") not in KINDS:
+            problems.append(f"document {d}: kind must be one of {', '.join(KINDS)}")
+        if doc.get("units", "thousands") not in UNITS:
+            problems.append(f"document {d}: units must be one of {', '.join(UNITS)}")
+    usable = True
     for k, f in facts.items():
+        needs = ("label", "plain") if "calc" in f else ("label", "plain", "show", "num", "find", "doc", "where")
+        missing = [need for need in needs if blank(f.get(need))]
+        problems += [f"{k}: missing {need}" for need in missing]
+        if "calc" in f:
+            continue
+        if "num" not in missing and type(f["num"]) not in (int, float):
+            problems.append(f"{k}: num must be a plain number")
+            missing.append("num")
+        usable = usable and "num" not in missing
+        if f.get("doc") not in fund["docs"]:
+            problems.append(f"{k}: unknown document")
+        elif "num" not in missing and "show" not in missing and not matches(f, fund["docs"][f["doc"]]):
+            problems.append(f"{k}: shows {f['show']} but the number used in the math is {f['num']}. "
+                            "Fix whichever is wrong, or set the document's units if its tables are in thousands or millions")
+    if not usable:
+        return fund, problems         # the math below needs every number
+    for f in facts.values():
         if "calc" in f:
             f["num"] = math(f["calc"], facts)
             f["show"] = FORMATS[f["fmt"]](f["num"])
-        else:
-            for need in ("show", "num", "find", "doc", "where"):
-                if need not in f:
-                    problems.append(f"{k}: missing {need}")
-            if f.get("doc") not in fund["docs"]:
-                problems.append(f"{k}: unknown document")
-    for d, doc in fund["docs"].items():
-        if doc.get("kind") not in KINDS:
-            problems.append(f"document {d}: kind must be one of {', '.join(KINDS)}")
 
     # Rule 2: no typed-in numbers in the writing
     row, wi = fund["row"], fund.get("whatif") or {}
@@ -72,8 +120,9 @@ def check(fund, quiet=False):
     text += fund.get("letter", []) + [part for pair in fund.get("talk", []) for part in pair]
     if row.get("req", {}).get("limtext"):
         text.append(row["req"]["limtext"])
+    text += [f.get("plain") or "" for f in facts.values()]
     for t in text:
-        if re.search(r"\d", re.sub(r"\{\w+\}", "", t)):
+        if re.search(r"\d", re.sub(r"\{\w+\}", "", t).replace("10-Q", "")):   # the form's name is not a figure
             problems.append(f"typed-in number in: {t}")
         for name in names(t):
             if name not in facts:
@@ -315,7 +364,7 @@ def main():
     panel = {}
     for f in funds:
         for k, x in f["facts"].items():
-            p = {"l": x["label"], "v": x["show"], "p": x["plain"], "k": KINDS[kind(f, k)]}
+            p = {"l": x["label"], "v": x["show"], "p": plain(f, x["plain"]), "k": KINDS[kind(f, k)]}
             if "calc" in x:
                 p["c"] = readable(f, x["calc"])
             else:

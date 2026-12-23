@@ -22,8 +22,8 @@ Built by Sam Warren, a finance student at Michigan State University, with Claude
 
 Every summary is built by a script, `build.py`, that follows three rules:
 
-1. **Every figure needs a source.** Each one records the document, the section, a phrase to search for, and the kind of source. Figures without them are rejected. Most figures come straight from SEC filings, and each fund page says how many.
-2. **No typed-in numbers in the writing.** Sentences use placeholders like `{nav}`, and the script fills in the value. Any sentence with a number typed directly into it is rejected, so the text can't contain a figure that isn't sourced.
+1. **Every figure needs a source.** Each one records the document, the section, a phrase to search for, and the kind of source. Figures without them, or with any of them left blank, are rejected. The number shown must also be the number used in the math, just rounded, so a typo in either one stops the build. Most figures come straight from SEC filings, and each fund page says how many.
+2. **No typed-in numbers in the writing.** Sentences use placeholders like `{nav}`, and the script fills in the value. Any sentence with a number typed directly into it is rejected, so the text can't contain a figure that isn't sourced. This includes the explanation that opens when you click a number.
 3. **Numbers that should agree are checked.** For example, monthly share buybacks have to add up to the quarterly total, and assets minus liabilities have to equal equity. If any check fails, the script stops and no page is made.
 
 During testing, a check stopped the build on SREIT. The filing said 21% of payouts came from money raised from investors, but its own dollar figures work out to 21.7%. It was most likely rounding so the three shares total 100%, so the check now allows one point of difference and the page notes the gap.
@@ -54,7 +54,7 @@ python3 -m unittest       # run the automatic tests
 
 Then open `index.html` in a browser to use the database, chart, filters, compare tool, source links and sliders. The AI features (asking questions, researching a new fund, pulling news) need the live page on Claude.
 
-The tests don't just confirm that today's data passes. They deliberately break things, typing a number into a sentence, deleting a source, making monthly figures stop adding up, and confirm the build catches each one.
+The tests don't just confirm that today's data passes. They deliberately break things, typing a number into a sentence, deleting a source, changing a displayed figure, making monthly figures stop adding up, and confirm the build catches each one.
 
 ## Limits
 

@@ -9,12 +9,14 @@
   "bs": {
    "title": "OCIC Form 10-Q, Q3 2026",
    "url": "https://www.sec.gov/Archives/edgar/data/1812554/000181255426000060/R2.htm",
-   "kind": "sec"
+   "kind": "sec",
+   "units": "thousands"
   },
   "is": {
    "title": "OCIC Form 10-Q, Q3 2026",
    "url": "https://www.sec.gov/Archives/edgar/data/1812554/000181255426000060/R4.htm",
-   "kind": "sec"
+   "kind": "sec",
+   "units": "thousands"
   },
   "l": {
    "title": "OCIC Form 8-K shareholder update, October 2026",

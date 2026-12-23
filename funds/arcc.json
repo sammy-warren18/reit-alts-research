@@ -9,17 +9,20 @@
   "bs": {
    "title": "ARCC Form 10-Q, Q3 2026",
    "url": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R2.htm",
-   "kind": "sec"
+   "kind": "sec",
+   "units": "millions"
   },
   "is": {
    "title": "ARCC Form 10-Q, Q3 2026",
    "url": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R4.htm",
-   "kind": "sec"
+   "kind": "sec",
+   "units": "millions"
   },
   "pr": {
    "title": "ARCC Q3 2026 earnings release (Form 8-K exhibit)",
    "url": "https://www.sec.gov/Archives/edgar/data/0001287750/000162828026067382/arccq3-2026exhibit991.htm",
-   "kind": "sec"
+   "kind": "sec",
+   "units": "millions"
   }
  },
  "facts": {
@@ -105,7 +108,7 @@
    "label": "Core EPS as a share of the dividend",
    "calc": "core/div",
    "fmt": "pct0",
-   "plain": "Below 100% means the quarter's lending profit did not fully cover the dividend."
+   "plain": "Anything less than the full dividend means the quarter's lending profit did not cover it."
   },
   "rate": {
    "label": "Annualized dividend as a share of NAV",
@@ -183,7 +186,7 @@
    "find": "weighted average grade of the portfolio at fair value was 3.1",
    "doc": "pr",
    "where": "Portfolio quality discussion",
-   "plain": "Ares scores each investment from 1 to 4, where 4 is least risky and 3 means performing as expected."
+   "plain": "Ares scores each investment on a four-step scale. The top step is least risky, and the third means performing as expected."
   },
   "yld": {
    "label": "Average yield on debt investments, at cost",

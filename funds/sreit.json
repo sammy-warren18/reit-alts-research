@@ -9,7 +9,8 @@
   "q": {
    "title": "SREIT Form 10-Q, Q3 2026",
    "url": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm",
-   "kind": "sec"
+   "kind": "sec",
+   "units": "thousands"
   }
  },
  "facts": {
@@ -239,7 +240,13 @@
    "find": "63,371",
    "doc": "q",
    "where": "Distributions table, sources",
-   "plain": "The share of payouts that came from money investors put in. Investors often question this. The dollar amounts work out to 21.7%; the filing shows 21%, likely so its three shares total 100%."
+   "plain": "The share of payouts that came from money investors put in. Investors often question this. The dollar amounts work out to {off_calc}; the filing shows {off_pct}, likely so its three shares add up to the whole."
+  },
+  "off_calc": {
+   "label": "Offering proceeds share, worked out from the dollar amounts",
+   "calc": "off/dist9",
+   "fmt": "pct1",
+   "plain": "The same share worked out from the filing's own dollar amounts. It is slightly higher than the share the filing states."
   },
   "cap": {
    "label": "Monthly repurchase limit for each open category",
@@ -248,7 +255,7 @@
    "find": "$5.0 million per month",
    "doc": "q",
    "where": "Unregistered Sales of Equity Securities, Share Repurchase Plan",
-   "plain": "Since April 29, 2026 only two groups can cash out: holders who die or become disabled, and very small accounts. Each group has this monthly cap."
+   "plain": "Since late April, only two groups can cash out: holders who die or become disabled, and very small accounts. Each group has this monthly cap."
   },
   "small": {
    "label": "Small account threshold",

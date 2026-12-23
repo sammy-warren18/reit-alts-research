@@ -683,17 +683,24 @@ const DATA = {
 "sreit.off_pct": {
 "l": "Distributions funded by offering proceeds, nine months",
 "v": "21%",
-"p": "The share of payouts that came from money investors put in. Investors often question this. The dollar amounts work out to 21.7%; the filing shows 21%, likely so its three shares total 100%.",
+"p": "The share of payouts that came from money investors put in. Investors often question this. The dollar amounts work out to 21.7%; the filing shows 21%, likely so its three shares add up to the whole.",
 "k": "SEC filing",
 "d": "SREIT Form 10-Q, Q3 2026",
 "w": "Distributions table, sources",
 "s": "63,371",
 "u": "https://www.sec.gov/Archives/edgar/data/0001711929/000119312526457735/ck0001711929-20260930.htm#:~:text=63%2C371"
 },
+"sreit.off_calc": {
+"l": "Offering proceeds share, worked out from the dollar amounts",
+"v": "21.7%",
+"p": "The same share worked out from the filing's own dollar amounts. It is slightly higher than the share the filing states.",
+"k": "SEC filing",
+"c": "$63.4 million ÷ $292.5 million"
+},
 "sreit.cap": {
 "l": "Monthly repurchase limit for each open category",
 "v": "$5.0 million",
-"p": "Since April 29, 2026 only two groups can cash out: holders who die or become disabled, and very small accounts. Each group has this monthly cap.",
+"p": "Since late April, only two groups can cash out: holders who die or become disabled, and very small accounts. Each group has this monthly cap.",
 "k": "SEC filing",
 "d": "SREIT Form 10-Q, Q3 2026",
 "w": "Unregistered Sales of Equity Securities, Share Repurchase Plan",
@@ -2151,7 +2158,7 @@ const DATA = {
 "arcc.cover": {
 "l": "Core EPS as a share of the dividend",
 "v": "96%",
-"p": "Below 100% means the quarter's lending profit did not fully cover the dividend.",
+"p": "Anything less than the full dividend means the quarter's lending profit did not cover it.",
 "k": "SEC filing",
 "c": "$0.46 ÷ $0.48"
 },
@@ -2235,7 +2242,7 @@ const DATA = {
 "arcc.grade": {
 "l": "Average portfolio grade",
 "v": "3.1",
-"p": "Ares scores each investment from 1 to 4, where 4 is least risky and 3 means performing as expected.",
+"p": "Ares scores each investment on a four-step scale. The top step is least risky, and the third means performing as expected.",
 "k": "SEC filing",
 "d": "ARCC Q3 2026 earnings release (Form 8-K exhibit)",
 "w": "Portfolio quality discussion",
