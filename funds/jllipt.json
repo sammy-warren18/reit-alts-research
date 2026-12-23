@@ -16,6 +16,11 @@
    "title": "Crowdfunded Wealth summary of the 10-Q",
    "url": "https://www.crowdfundedwealth.com/articles/jll-income-property-trust-10-q-q3-2026-nav-repurchases",
    "kind": "site"
+  },
+  "sl": {
+   "title": "JLLIPT stockholder letter, Q3 2026",
+   "url": "https://s3.us-east-1.amazonaws.com/jllipt/uploads/literature/Stockholder-Communications/Stockholder-Letter-Q3-2026.pdf",
+   "kind": "company"
   }
  },
  "facts": {
@@ -53,19 +58,49 @@
    "plain": "NAV divided by shares. There is no stock price, so this is the price investors buy and sell at."
   },
   "div": {
-   "label": "Monthly distribution per share",
+   "label": "Monthly distribution per share, before class fees",
    "show": "$0.0525",
    "num": 0.0525,
    "find": "0.0525",
    "doc": "q",
    "where": "Distributions",
-   "plain": "Cash paid on each share every month."
+   "plain": "Cash declared on each share every month. Some share classes pay a servicing fee out of it."
+  },
+  "div_a": {
+   "label": "Q3 distribution per share, Class A",
+   "show": "$0.13329",
+   "num": 0.13329,
+   "find": "$0.13329",
+   "doc": "sl",
+   "where": "Performance table, Class A row",
+   "plain": "Cash paid on each Class A share for the quarter, after the class servicing fee."
+  },
+  "navps_q2": {
+   "label": "NAV per share, Class A, June 30, 2026",
+   "show": "$11.26",
+   "num": 11.26,
+   "find": "our NAV per share was $11.27, $11.27, $11.29, $11.26",
+   "doc": "sl",
+   "where": "Notes, NAV per share by class",
+   "plain": "Value of one Class A share at the end of the prior quarter. The fund measures its distribution rate against this."
   },
   "rate": {
-   "label": "Yearly payout as a share of NAV",
-   "calc": "12*div/navps",
-   "fmt": "pct1",
-   "plain": "Twelve monthly payouts divided by NAV per share. Think of it as the fund's yield."
+   "label": "Annualized distribution rate, Class A",
+   "show": "4.74%",
+   "num": 0.0474,
+   "find": "4.74%",
+   "doc": "sl",
+   "where": "Performance table, Class A row",
+   "plain": "A year of payouts as a share of NAV, after the class servicing fee. Think of it as the yield a Class A investor gets."
+  },
+  "rate_mi": {
+   "label": "Annualized distribution rate, Class M-I",
+   "show": "5.60%",
+   "num": 0.056,
+   "find": "5.60%",
+   "doc": "sl",
+   "where": "Performance table, Class M-I row",
+   "plain": "The same yield for Class M-I shares, which pay no servicing fee."
   },
   "lev": {
    "label": "Leverage ratio",
@@ -293,6 +328,12 @@
    "s1+s2+s3+s4",
    "100",
    0
+  ],
+  [
+   "Four quarters of Class A payouts divided by June NAV per share match the stated rate",
+   "4*div_a/navps_q2",
+   "rate",
+   0.0001
   ]
  ],
  "headline": "JLL paid every withdrawal request, while the fund's total value slipped this year",
@@ -335,7 +376,7 @@
   ],
   [
    "Is the payout covered?",
-   "The fund pays {div} a share each month, about {rate} a year on NAV. The quarter's return was mostly income, but the filing text used here does not split payouts by source."
+   "The fund pays {div} a share each month before class fees. That is {rate} a year for Class A and {rate_mi} for Class M-I. The quarter's return was mostly income, but the filing text used here does not split payouts by source."
   ],
   [
    "How is the value set?",
@@ -367,7 +408,7 @@
   "m": {
    "size": "{nav} NAV",
    "navps": "{navps}, Class A",
-   "pay": "About {rate} of NAV",
+   "pay": "{rate} of NAV, Class A",
    "lev": "{lev} leverage ratio",
    "exit": "All requests met, {used} of the quarterly limit",
    "cover": "Quarter's return of {ret}, mostly income",
@@ -391,7 +432,7 @@
   }
  },
  "letter": [
-  "Class M-I shares returned {ret} for the quarter, made up of {ret_inc} from income and {ret_app} from property appreciation. Net asset value was {nav} at the end of September, and we continue to pay a monthly distribution of {div} per share.",
+  "Class M-I shares returned {ret} for the quarter, made up of {ret_inc} from income and {ret_app} from property appreciation. Net asset value was {nav} at the end of September, and we continue to pay a monthly distribution of {div} per share before class fees.",
   "We met every repurchase request this quarter. Shareholders redeemed {rep}, using {used} of our {lim} quarterly limit. Total NAV is down {nav_chg} since year end.",
   "Our {props} properties were {occ} occupied on a stabilized basis. Industrial is {s1} of our square footage and residential {s2}, with the rest in retail and healthcare.",
   "Leverage was {lev}, near the low end of our target range. Our valuations assume a {dr} discount rate and a {ec} exit cap rate across the portfolio."
@@ -407,7 +448,7 @@
   ],
   [
    "The risk to mention every time",
-   "It's smaller and shrinking: total NAV is down {nav_chg} this year to {nav}. A payout of about {rate} of NAV needs rent to keep up."
+   "It's smaller and shrinking: total NAV is down {nav_chg} this year to {nav}. A Class A payout of {rate} of NAV needs rent to keep up."
   ],
   [
    "Can my client get out?",

@@ -149,13 +149,13 @@
    "plain": "S&P lowered the fund's rating one notch, citing higher leverage."
   },
   "rate": {
-   "label": "Distribution rate, February 2026",
+   "label": "Distribution rate, January 31, 2026",
    "show": "9.5%",
    "num": 0.095,
    "find": "Distribution Rate",
    "doc": "fs",
-   "where": "Fact sheet",
-   "plain": "A year of payouts as a share of NAV, as of February."
+   "where": "Fund overview, with the date in footnote 4",
+   "plain": "A year of payouts as a share of NAV, as of the end of January."
   }
  },
  "checks": [],
@@ -191,7 +191,7 @@
   ],
   [
    "Is the payout covered?",
-   "The distribution rate was {rate} in a February fact sheet. The figures used here do not include income per share, so coverage is not calculated."
+   "The distribution rate was {rate} at the end of January, according to the fund's February fact sheet. The figures used here do not include income per share, so coverage is not calculated."
   ],
   [
    "How risky are the loans?",
@@ -223,7 +223,7 @@
   "m": {
    "size": "{nav} net assets",
    "navps": "{navps}, October",
-   "pay": "{rate} distribution rate, February",
+   "pay": "{rate} distribution rate, January",
    "exit": "{req} asked to leave, offer {offer}",
    "cover": "Returned {itd} a year since inception",
    "risk": "S&P rating cut to {sp}"
