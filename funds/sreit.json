@@ -60,7 +60,7 @@
    "plain": "Change in NAV per share plus distributions for the quarter."
   },
   "rate": {
-   "label": "Annualized distribution rate, Class I",
+   "label": "Average annualized distribution rate, Q3, Class I",
    "show": "4.8%",
    "num": 0.048,
    "find": "4.8%",
