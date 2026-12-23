@@ -122,3 +122,5 @@ input[type=search],input[type=text],select,textarea{width:100%;font:16px Inter,s
 .rq.axis i span.lim{font-weight:600;color:var(--ink)}
 .rq i{font-style:normal}
 @media(max-width:640px){.rq.axis i span.minor{display:none}}
+/* Features that need a Claude account. app.js adds in-claude when the page runs inside Claude */
+html:not(.in-claude) .ai{display:none}

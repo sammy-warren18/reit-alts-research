@@ -6,23 +6,23 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head><body>
-<div class="top"><h1>REIT and alts research</h1><nav aria-label="Main"><a href="#database">Database</a><a href="#compare">Compare</a><a href="#ask">Ask</a></nav></div>
+<div class="top"><h1>REIT and alts research</h1><nav aria-label="Main"><a href="#database">Database</a><a href="#compare">Compare</a><a class="ai" href="#ask">Ask</a></nav></div>
 <main><div><section class="view" id="v-database"><h2 class="t">Private credit investors want out faster than the funds will pay</h2>
 <p class="intro">A research database of real estate and private credit funds, with every number linked to its source. The chart shows how much of each fund investors asked to withdraw in the latest quarter, against the fund's limit.</p>
 <div class="req" id="req"></div><p class="note">The black line is each fund's limit. Requests past it are paid only in part. Listed funds trade daily, so they have no limit.</p>
-<ul class="how"><li><b>Pick a fund</b> for a one-page summary of its quarter.</li><li><b>Click any dotted number</b> to see what it means and the document it came from.</li><li><b>Compare or ask</b> to look across funds side by side.</li></ul>
+<ul class="how"><li><b>Pick a fund</b> for a one-page summary of its quarter.</li><li><b>Click any dotted number</b> to see what it means and the document it came from.</li><li><b>Compare</b> up to four funds side by side.</li></ul>
 <div class="mix" id="mix"></div>
 <div class="tools"><label>Search<input type="search" id="find" placeholder="Name, ticker, sector"></label><label>Type<select id="type"><option value="">All types</option></select></label><label>Sort<select id="sort"><option value="size">Largest</option><option value="pay">Highest payout rate</option><option value="name">Name</option></select></label></div>
 <table class="stack" id="list"><thead><tr><th>Fund</th><th>Size</th><th>Payout</th><th>Debt</th><th>Getting out</th><th>Sources</th><th>Compare</th></tr></thead><tbody></tbody></table><p class="note" id="none"></p>
 <p class="note">Size, payout and debt are measured differently from fund to fund. Click a figure to see its source.</p>
-<div class="add"><h3>Research a new fund</h3><p>Type any REIT, BDC, interval fund or private fund. Claude searches the web, fills in a profile with links, and adds it here.</p>
+<div class="add ai"><h3>Research a new fund</h3><p>Type any REIT, BDC, interval fund or private fund. Claude searches the web, fills in a profile with links, and adds it here.</p>
 <form id="addf"><label class="lab" for="addq">Fund name or ticker</label><div><input type="text" id="addq" maxlength="80" autocomplete="off" placeholder="Apollo Debt Solutions"><button class="act" id="addb">Research</button></div></form><p id="addm" aria-live="polite"></p></div></section>
 <section class="view" id="v-fund"><a class="back" href="#database">All funds</a><div class="prof" id="prof"></div></section>
 <section class="view" id="v-compare"><h2 class="t">Compare funds side by side</h2><p>Pick up to four.</p><div class="chips" id="chips"></div><table class="stack" id="cmp"></table><p class="note">Read across with care. Real estate funds usually report debt as a share of property value, and lenders report it against equity.</p></section>
 <section class="view" id="v-ask"><h2 class="t">Ask across every fund</h2><form id="askf"><label class="lab" for="askq">Your question</label><div><input type="text" id="askq" maxlength="300" autocomplete="off" placeholder="Which funds are limiting withdrawals?"><button class="act" id="askb">Ask</button></div>
 <div class="chips"><label><input type="checkbox" id="askw">Also search the web</label></div></form><p class="note" id="askm">Without web search, answers use only the figures in this database.</p>
 <div class="chips" id="tryq"><button class="act ghost">Which funds are limiting withdrawals?</button><button class="act ghost">Whose payout looks least covered?</button><button class="act ghost">How do private credit funds here compare on debt?</button></div><div class="ans" id="ans-db" aria-live="polite"><p>Ask anything about the funds in the database.</p></div></section>
-<div id="kit"><div class="row"><button class="act" id="kcmp"></button><button class="act ghost" id="knews">Find latest news</button><button class="act ghost" id="kdel" hidden>Remove this fund</button></div><div class="ans" id="knewsout" aria-live="polite"></div><label class="lab" for="knote">My notes</label><textarea id="knote" maxlength="5000" placeholder="Questions to ask, things to check"></textarea><p class="note" id="ksay"></p></div><!--VIEWS--></div>
+<div id="kit"><div class="row"><button class="act" id="kcmp"></button><button class="act ghost ai" id="knews">Find latest news</button><button class="act ghost" id="kdel" hidden>Remove this fund</button></div><div class="ai"><div class="ans" id="knewsout" aria-live="polite"></div><label class="lab" for="knote">My notes</label><textarea id="knote" maxlength="5000" placeholder="Questions to ask, things to check"></textarea><p class="note" id="ksay"></p></div></div><!--VIEWS--></div>
 <aside id="src" aria-live="polite"><button id="shut" aria-label="Close source">×</button><div id="body"></div></aside></main>
 <script src="data.js"></script>
 <script src="app.js"></script>

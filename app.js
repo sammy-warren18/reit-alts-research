@@ -6,6 +6,8 @@
 // Labels each table cell for the phone layout
 new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])'))c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex]?.textContent||''}).observe(document,{childList:true,subtree:true})
 const F=DATA.facts;
+// Asking, researching, news and saved notes need a Claude account, so they show only where the page runs inside Claude
+const AI=!!window.claude?.use;document.documentElement.classList.toggle('in-claude',AI);
 const $=s=>document.querySelector(s),body=$('#body'),src=$('#src');
 // ---------- 1. Source panel: click a number to see what it means and where it came from ----------
 const KC={'SEC filing':'sec','Company release':'company','News':'news','Other website':'site'};
@@ -90,7 +92,7 @@ const paint=()=>{const q=el('find').value.trim().toLowerCase(),t=el('type').valu
  el('list').tBodies[0].replaceChildren(...rows.map(f=>{const r=mk('tr'),c=x=>{const d=mk('td');d.append(...x);r.append(d)},a=mk('a',f.name);a.href=href(f);
   c([a,mk('small',[f.ticker,f.type,f.focus].filter(Boolean).join(', ')+(f.live?'. Researched by Claude':''))]);c([fig(f,'size')]);c([fig(f,'pay')]);c([fig(f,'lev')]);c([tag(f.status)]);c([mk('small',f.sec?f.sec[0]+' of '+f.sec[1]+' from SEC filings':'Web research, not checked')]);
   const l=mk('label',null,'pick'),i=mk('input');i.type='checkbox';i.checked=cmp.has(f.id);i.setAttribute('aria-label','Compare '+f.name);i.onchange=()=>{pick(f.id)};l.append(i);c([l]);return r}));
- el('none').textContent=rows.length?'':q?'No match yet. Research it below.':'No funds match these filters.';if(!rows.length&&q)el('addq').value=el('find').value.trim()};
+ el('none').textContent=rows.length?'':q?AI?'No match yet. Research it below.':'No funds match that search.':'No funds match these filters.';if(!rows.length&&q)el('addq').value=el('find').value.trim()};
 const pick=id=>{if(cmp.has(id))cmp.delete(id);else{if(cmp.size>3)cmp.delete([...cmp][0]);cmp.add(id)}try{localStorage.setItem('cmp',JSON.stringify([...cmp]))}catch{}paint();compare();kit()};
 const compare=()=>{el('chips').replaceChildren(...funds.map(f=>{const l=mk('label'),i=mk('input');i.type='checkbox';i.checked=cmp.has(f.id);i.onchange=()=>pick(f.id);l.append(i,f.ticker||f.name);return l}));
  const on=funds.filter(f=>cmp.has(f.id)),T=el('cmp'),h=mk('tr');h.append(mk('th','Measure'),...on.map(f=>mk('th',f.ticker||f.name)));const H=mk('thead'),B=mk('tbody');H.append(h);
@@ -155,7 +157,7 @@ el('tryq').onclick=e=>{if(e.target.matches('button')){el('askq').value=e.target.
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const m=el(b.dataset.copy+'-m');
  try{await navigator.clipboard.writeText(el(b.dataset.copy).innerText);m.textContent='Copied.'}catch{m.textContent='Copying is blocked here. Select the letter and copy it instead.'}});
 // ---------- 6. Page routing: the address after # decides which view shows ----------
-const go=()=>{let h=location.hash.slice(1),k=h.split('-')[0];if(k==='fund'){cur=h.slice(5)}else{if(!el('v-'+k))k=h='database';if(M[k]&&!el('p-'+h))h=k;cur=M[k]?k:null}
+const go=()=>{let h=location.hash.slice(1),k=h.split('-')[0];if(k==='fund'){cur=h.slice(5)}else{if(!el('v-'+k)||k==='ask'&&!AI)k=h='database';if(M[k]&&!el('p-'+h))h=k;cur=M[k]?k:null}
  document.querySelectorAll('.view').forEach(v=>v.hidden=v.id!=='v-'+k);document.querySelectorAll('.part').forEach(p=>p.hidden=p.id!=='p-'+h);
  const on=(q,x)=>document.querySelectorAll(q).forEach(a=>a.hash==='#'+x?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));on('.sub a',h);on('.top nav a',M[k]||k==='fund'?'database':k);
  el('kit').hidden=!cur;if(cur){el('v-'+k).append(el('kit'));el('knewsout').replaceChildren();if(k==='fund')profile();kit();openNote()}
