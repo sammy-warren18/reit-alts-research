@@ -16,7 +16,7 @@ const show=(id,open)=>{const f=F[id];if(!f)return;body.replaceChildren();
  document.querySelectorAll('.n').forEach(b=>b.classList.toggle('on',open&&b.dataset.f===id));
  add('h2',f.l);add('p',f.v,'v');if(f.k)add('span',f.k,'src '+(KC[f.k]||'site'));add('p',f.p);
  if(f.c){add('p','How it was calculated','k');add('p',f.c)}
- else{add('p','Where it comes from','k');add('p',f.w?f.d+', '+f.w:f.d);if(f.s){add('p','Search the page for','k');add('p',f.s)}
+ else{add('p','Where it comes from','k');add('p',f.w?f.d+', '+f.w:f.d);if(f.s){add('p',f.top?'Go to that section and look for':'Search the page for','k');add('p',f.s)}
   if(f.u){const a=add('a','Open the source');a.href=f.u;a.target='_blank';a.rel='noopener'}}
  if(open)src.classList.add('open')};
 document.addEventListener('click',e=>{const b=e.target.closest('.n');if(b)show(b.dataset.f,true)});

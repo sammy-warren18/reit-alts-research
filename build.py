@@ -99,6 +99,8 @@ def check(fund, quiet=False):
             problems.append(f"{k}: num must be a plain number")
             missing.append("num")
         usable = usable and "num" not in missing
+        if "|" in str(f.get("find")):
+            problems.append(f"{k}: find must be text that appears in the document, not table cells joined with |")
         if f.get("doc") not in fund["docs"]:
             problems.append(f"{k}: unknown document")
         elif "num" not in missing and "show" not in missing and not matches(f, fund["docs"][f["doc"]]):
@@ -167,8 +169,23 @@ def plain(fund, text):
     return re.sub(r"\{(\w+)\}", lambda m: fund["facts"][m[1]]["show"], text)
 
 
+def exact(f):
+    """Is the search phrase specific enough to jump to?
+
+    A browser jumps to the first match, so "67" or "Other" would land somewhere random.
+    "first": true in the fund file means someone looked, and the first match is the right one.
+    """
+    if "first" in f:
+        return f["first"]
+    t = f["find"]
+    long_number = any(len(re.sub(r"\D", "", n)) >= 4 for n in re.findall(r"\d[\d,.]*", t))
+    return long_number or bool(re.search(r"\d (million|billion)", t)) or len(re.findall(r"[A-Za-z]{2,}", t)) >= 3
+
+
 def link(fund, f):
     """Link that opens the filing and, in most browsers, jumps to the figure."""
+    if not exact(f):
+        return fund["docs"][f["doc"]]["url"]     # better to open at the top than jump to the wrong place
     return fund["docs"][f["doc"]]["url"] + "#:~:text=" + quote(f["find"], safe="").replace("-", "%2D")
 
 
@@ -369,6 +386,8 @@ def main():
                 p["c"] = readable(f, x["calc"])
             else:
                 p |= {"d": f["docs"][x["doc"]]["title"], "w": x["where"], "s": x["find"], "u": link(f, x)}
+                if not exact(x):
+                    p["top"] = True
             panel[f"{f['key']}.{k}"] = p
     models = {}
     for f in funds:

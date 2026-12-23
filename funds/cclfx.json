@@ -32,7 +32,7 @@
    "label": "Net assets",
    "show": "$30.0 billion",
    "num": 30.0,
-   "find": "net assets decreased from $31.5 billion",
+   "find": "to $30.0 billion as of September 30, 2026",
    "doc": "r",
    "where": "Letter to Shareholders",
    "plain": "What the fund owns minus what it owes. This is the investors' slice."
@@ -41,7 +41,7 @@
    "label": "Net assets, September 30, 2025",
    "show": "$31.5 billion",
    "num": 31.5,
-   "find": "net assets decreased from $31.5 billion",
+   "find": "decreased from $31.5 billion as of September 30, 2025",
    "doc": "r",
    "where": "Letter to Shareholders",
    "plain": "Net assets a year earlier."
@@ -56,7 +56,7 @@
    "label": "NAV per share, October 26, 2026",
    "show": "$10.19",
    "num": 10.19,
-   "find": "$10.19",
+   "find": "was $10.19 per share",
    "doc": "o",
    "where": "Repurchase offer, net asset value",
    "plain": "Value of one share. Interval funds have no stock price, so this is the price for buying and selling."
@@ -125,7 +125,7 @@
    "label": "Small holdings accepted in full",
    "show": "under $2,500",
    "num": 2500,
-   "find": "$2,500",
+   "find": "own less than $2,500 worth of shares",
    "doc": "o",
    "where": "Repurchase offer",
    "plain": "Investors with tiny holdings who tender everything may skip the proration."
@@ -134,7 +134,7 @@
    "label": "Withdrawal requests, Q4",
    "show": "about 15%",
    "num": 15,
-   "find": "15% Want Out",
+   "find": "withdrawal requests of roughly 15%",
    "doc": "n",
    "where": "News report citing Bloomberg",
    "plain": "How much of the fund investors asked to take out in the fourth-quarter offer."
@@ -143,7 +143,7 @@
    "label": "S&P credit rating, after a cut",
    "show": "A-",
    "num": 0,
-   "find": "A-",
+   "find": "credit rating one notch to A-",
    "doc": "n",
    "where": "News report citing Bloomberg",
    "plain": "S&P lowered the fund's rating one notch, citing higher leverage."

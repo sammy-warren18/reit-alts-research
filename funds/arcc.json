@@ -30,7 +30,7 @@
    "label": "Net asset value (stockholders' equity)",
    "show": "$13.9 billion",
    "num": 13946,
-   "find": "13,946",
+   "find": "13,946.0",
    "doc": "bs",
    "where": "Balance Sheet, total stockholders' equity",
    "plain": "What the company owns minus what it owes. This is the investors' slice."
@@ -63,7 +63,7 @@
    "label": "Shares outstanding, millions",
    "show": "722 million",
    "num": 722,
-   "find": "722",
+   "find": "Shares outstanding at end of period",
    "doc": "bs",
    "where": "Balance Sheet",
    "plain": "Number of shares at quarter end."
@@ -73,6 +73,7 @@
    "show": "$0.46",
    "num": 0.46,
    "find": "Core EPS",
+   "first": true,
    "doc": "pr",
    "where": "Operating Results table",
    "plain": "Profit per share leaving out gains and losses on the value of loans. It shows what the lending itself earned."
@@ -82,6 +83,7 @@
    "show": "$0.50",
    "num": 0.5,
    "find": "Core EPS",
+   "first": true,
    "doc": "pr",
    "where": "Operating Results table",
    "plain": "The same measure a year earlier."
@@ -90,7 +92,8 @@
    "label": "GAAP earnings per share, Q3 2026",
    "show": "$0.44",
    "num": 0.44,
-   "find": "0.44",
+   "find": "Basic net income per common share",
+   "first": true,
    "doc": "is",
    "where": "Income Statement",
    "plain": "Official profit per share, including changes in the value of loans."
@@ -120,7 +123,7 @@
    "label": "Net investment income, Q3 2026",
    "show": "$328 million",
    "num": 328,
-   "find": "328",
+   "find": "328.0",
    "doc": "is",
    "where": "Income Statement",
    "plain": "Interest and fees collected, minus interest paid, fees and other costs."
@@ -129,7 +132,7 @@
    "label": "Average shares in the quarter, millions",
    "show": "720 million",
    "num": 720,
-   "find": "720",
+   "find": "Basic weighted average shares of common stock outstanding",
    "doc": "is",
    "where": "Income Statement",
    "plain": "Used to turn total profit into profit per share."
@@ -139,6 +142,7 @@
    "show": "$0.46",
    "num": 0.46,
    "find": "Net investment income",
+   "first": true,
    "doc": "pr",
    "where": "Operating Results table",
    "plain": "Net investment income divided by average shares."
@@ -147,7 +151,7 @@
    "label": "Investments at fair value",
    "show": "$29.2 billion",
    "num": 29212.6,
-   "find": "29,21",
+   "find": "29,212.6",
    "doc": "bs",
    "where": "Balance Sheet",
    "plain": "Current estimated value of all loans and stakes."
@@ -174,7 +178,7 @@
    "label": "Loans on non-accrual at cost, December 31, 2025",
    "show": "1.8%",
    "num": 0.018,
-   "find": "represented 2.4% of the total investments at amortized cost",
+   "find": "and 1.8% at amortized cost",
    "doc": "pr",
    "where": "Portfolio quality discussion",
    "plain": "The same measure at the end of last year."
@@ -193,6 +197,7 @@
    "show": "10.6%",
    "num": 0.106,
    "find": "At amortized cost",
+   "first": true,
    "doc": "pr",
    "where": "Portfolio Information table",
    "plain": "The average interest rate its borrowers pay."
@@ -211,6 +216,7 @@
    "show": "$2.1 billion",
    "num": 2109,
    "find": "Gross commitments",
+   "first": true,
    "doc": "pr",
    "where": "Portfolio Activity table",
    "plain": "New lending agreed in the quarter."
@@ -220,6 +226,7 @@
    "show": "$2.5 billion",
    "num": 2473,
    "find": "Exits of commitments",
+   "first": true,
    "doc": "pr",
    "where": "Portfolio Activity table",
    "plain": "Loans repaid or sold in the quarter."
@@ -229,6 +236,7 @@
    "show": "1.11x",
    "num": 1.11,
    "find": "Debt/equity ratio",
+   "first": true,
    "doc": "pr",
    "where": "Balance sheet table",
    "plain": "Dollars borrowed for each dollar of investor money. This is not the same formula as the leverage percentage used by the real estate funds."
@@ -237,7 +245,7 @@
    "label": "Debt owed (principal)",
    "show": "$15.5 billion",
    "num": 15500,
-   "find": "in total aggregate principal amount of debt outstanding",
+   "find": "$15.5 billion in total aggregate principal amount",
    "doc": "pr",
    "where": "Liquidity and Capital Resources",
    "plain": "The face amount the company has to repay. The balance sheet shows a slightly lower accounting value."
@@ -246,7 +254,7 @@
    "label": "Available borrowings",
    "show": "$6.9 billion",
    "num": 6.9,
-   "find": "available for additional borrowings",
+   "find": "approximately $6.9 billion available for additional borrowings",
    "doc": "pr",
    "where": "Liquidity and Capital Resources",
    "plain": "Credit it can still draw, subject to limits in its loan agreements."
@@ -292,6 +300,7 @@
    "show": "8%",
    "num": 8,
    "find": "Preferred equity",
+   "first": true,
    "doc": "pr",
    "where": "Asset class table",
    "plain": "Sits between debt and ordinary ownership."
@@ -310,6 +319,7 @@
    "show": "9%",
    "num": 9,
    "find": "Other equity",
+   "first": true,
    "doc": "pr",
    "where": "Asset class table",
    "plain": "Ownership stakes in companies."
@@ -372,7 +382,8 @@
    "label": "Net realized losses in the 10-Q",
    "show": "$50 million",
    "num": 50,
-   "find": "(50)",
+   "find": "(50.0)",
+   "first": true,
    "doc": "is",
    "where": "Income Statement",
    "plain": "Losses locked in by selling or restructuring investments."

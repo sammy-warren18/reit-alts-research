@@ -150,9 +150,9 @@
    "label": "Distributions from operating cash flow, nine months",
    "show": "$22.4 million",
    "num": 22444,
-   "find": "Cash flows from operating activities",
+   "find": "22,444",
    "doc": "q",
-   "where": "Distributions, sources",
+   "where": "Statements of Cash Flows, also in Distributions, sources",
    "plain": "The part of payouts covered by cash the business produced."
   },
   "oth": {
@@ -177,7 +177,7 @@
    "label": "Distributions funded by operating cash flow, nine months",
    "show": "16%",
    "num": 0.16,
-   "find": "Cash flows from operating activities",
+   "find": "22,444",
    "doc": "q",
    "where": "Distributions, sources",
    "plain": "The share of payouts covered by cash the business produced."
