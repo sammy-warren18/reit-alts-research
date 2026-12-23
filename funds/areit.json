@@ -9,7 +9,8 @@
   "q": {
    "title": "AREIT Form 10-Q, Q3 2026",
    "url": "https://www.sec.gov/Archives/edgar/data/0001327978/000162828026073505/are-20260930.htm",
-   "kind": "sec"
+   "kind": "sec",
+   "units": "thousands"
   }
  },
  "facts": {

@@ -9,7 +9,8 @@
   "q": {
    "title": "BREIT Form 10-Q, Q3 2026",
    "url": "https://www.sec.gov/Archives/edgar/data/0001662972/000166297226000167/breit-20260930.htm",
-   "kind": "sec"
+   "kind": "sec",
+   "units": "thousands"
   }
  },
  "facts": {

@@ -9,7 +9,8 @@
   "q": {
    "title": "BCRED Form 10-Q, Q3 2026",
    "url": "https://www.sec.gov/Archives/edgar/data/1803498/000180349826000063/R2.htm",
-   "kind": "sec"
+   "kind": "sec",
+   "units": "thousands"
   },
   "l": {
    "title": "BCRED Form 8-K portfolio commentary, November 3, 2026",

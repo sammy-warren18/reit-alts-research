@@ -41,6 +41,48 @@ class RulesCatchMistakes(unittest.TestCase):
         _, problems = build.check(fund, quiet=True)
         self.assertTrue(any("nav: missing doc" in p for p in problems))
 
+    def test_rule_one_catches_blank_source_details(self):
+        for field in ("find", "where"):
+            fund = raw("breit")
+            fund["facts"]["nav"][field] = "  "
+            _, problems = build.check(fund, quiet=True)
+            self.assertIn(f"nav: missing {field}", problems)
+
+    def test_rule_one_catches_a_document_with_no_link(self):
+        fund = raw("breit")
+        fund["docs"]["q"]["url"] = ""
+        _, problems = build.check(fund, quiet=True)
+        self.assertIn("document q: missing url", problems)
+
+    def test_a_missing_number_is_reported_not_a_crash(self):
+        fund = raw("breit")
+        del fund["facts"]["affo"]["num"]   # a calculated figure depends on this one
+        _, problems = build.check(fund, quiet=True)
+        self.assertIn("affo: missing num", problems)
+
+    def test_catches_a_displayed_number_that_is_not_the_one_used_in_the_math(self):
+        wrong = [("breit", "nav", "$99.9 billion"),    # wrong digits
+                 ("breit", "nav", "$57.7 million"),    # right digits, wrong size
+                 ("breit", "nav", "$57.8 billion"),    # rounded the wrong way
+                 ("breit", "navps", "$14.56"),         # digits swapped
+                 ("sreit", "ret", "0.2%"),             # lost its minus sign
+                 ("arcc", "nav", "$13.9 million"),
+                 ("ocic", "req_pct", "18.6%"),
+                 ("cclfx", "small", "under $2,000"),
+                 ("cclfx", "nav", "not stated")]
+        for key, name, show in wrong:
+            with self.subTest(fund=key, fact=name, show=show):
+                fund = raw(key)
+                fund["facts"][name]["show"] = show
+                _, problems = build.check(fund, quiet=True)
+                self.assertTrue(any(p.startswith(f"{name}: shows") for p in problems), problems)
+
+    def test_rule_two_catches_a_typed_in_number_in_an_explanation(self):
+        fund = raw("breit")
+        fund["facts"]["nav"]["plain"] = "The fund is worth 57.7 billion dollars."
+        _, problems = build.check(fund, quiet=True)
+        self.assertTrue(any("typed-in number" in p for p in problems))
+
     def test_rule_two_catches_a_typed_in_number(self):
         fund = raw("breit")
         fund["happened"][0] = "Investors redeemed 56 million shares."

@@ -9,7 +9,8 @@
   "pr": {
    "title": "OBDC Q3 2026 earnings release (Form 8-K exhibit)",
    "url": "https://www.sec.gov/Archives/edgar/data/0001655888/000165588826000070/exhibit991pressrelease-ann.htm",
-   "kind": "sec"
+   "kind": "sec",
+   "units": "thousands"
   }
  },
  "facts": {
@@ -196,7 +197,7 @@
   "debtp": {
    "label": "Debt outstanding (principal)",
    "show": "$8.3 billion",
-   "num": 8300,
+   "num": 8.3,
    "find": "As of September 30, 2026, the Company had $373 million",
    "doc": "pr",
    "where": "Liquidity and Capital Resources",
@@ -221,7 +222,7 @@
   ],
   [
    "Debt minus cash, divided by net assets, matches net debt to equity",
-   "(debtp-cash)/(nav/1000)",
+   "(debtp*1000-cash)/(nav/1000)",
    "nde",
    0.01
   ],

@@ -9,7 +9,8 @@
   "pr": {
    "title": "Realty Income Q3 2026 press release (Form 8-K exhibit)",
    "url": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm",
-   "kind": "sec"
+   "kind": "sec",
+   "units": "millions"
   }
  },
  "facts": {
